@@ -22,7 +22,7 @@ def main():
     key = _require_api_key(); parser = argparse.ArgumentParser(description='通达信板块日线')
     parser.add_argument("--start_date", required=True)
     parser.add_argument("--end_date", required=True)
-    parser.add_argument("--ts_code")
+    parser.add_argument("--board_code")
     parser.add_argument("--board_name")
     parser.add_argument("--board_type")
     parser.add_argument("--board_type_code")
@@ -33,7 +33,7 @@ def main():
     params = {}
     if args.start_date is not None: params["start_date"] = args.start_date
     if args.end_date is not None: params["end_date"] = args.end_date
-    if args.ts_code is not None: params["ts_code"] = args.ts_code
+    if args.board_code is not None: params["board_code"] = args.board_code
     if args.board_name is not None: params["board_name"] = args.board_name
     if args.board_type is not None: params["board_type"] = args.board_type
     if args.board_type_code is not None: params["board_type_code"] = args.board_type_code

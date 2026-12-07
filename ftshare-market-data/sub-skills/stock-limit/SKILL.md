@@ -25,7 +25,7 @@ description: "查询每个标的每个交易日的昨收、涨停价、跌停价
 
 - 记录容器：`data.items`
 - 分页字段：`total_items`、`total_pages`、`total_pages`、`page_size`、`total_pages`、`page_size`（`total_pages` 依赖 `page_size`）
-- 记录字段：`trade_date`、`ts_code`、`instrument_type`、`pre_close`、`up_limit`、`down_limit`
+- 记录字段：`trade_date`、`symbol`、`instrument_type`、`pre_close`、`up_limit`、`down_limit`
 
 ## 调用示例
 

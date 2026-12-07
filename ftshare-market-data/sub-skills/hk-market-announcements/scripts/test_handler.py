@@ -60,7 +60,7 @@ def test_filters_are_forwarded(monkeypatch, capsys):
     module.main()
 
     url = urlparse(requests[0].full_url)
-    assert url.path.endswith("/api/v2/market/data/announcements/hk-market-announcements")
+    assert url.path.endswith("/api/v1/market/data/announcements/hk-market-announcements")
     query = parse_qs(url.query)
     assert query["keyword"] == ["业绩"]
     assert query["category"] == ["年报"]
@@ -88,6 +88,30 @@ def test_all_aggregates_pages(monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", ["handler.py", "--all"])
     monkeypatch.setattr(module, "safe_urlopen", opened)
     module.main()
+    payload = json.loads(capsys.readouterr().out)
+    assert [row["stock_code"] for row in payload["records"]] == ["1.HK", "2.HK"]
+
+
+def test_all_forces_first_page(monkeypatch, capsys):
+    module = load_handler()
+    requested_pages = []
+
+    def opened(request, timeout=30):
+        page = int(parse_qs(urlparse(request.full_url).query)["page"][0])
+        requested_pages.append(page)
+        return Response({
+            "code": 200,
+            "message": "success",
+            "data": {"pageNum": page, "pageSize": 20, "total": 2, "pages": 2,
+                     "records": [{"stock_code": f"{page}.HK"}]},
+        })
+
+    monkeypatch.setenv("FTSHARE_API_KEY", "test-key")
+    monkeypatch.setattr(sys, "argv", ["handler.py", "--all", "--page", "2"])
+    monkeypatch.setattr(module, "safe_urlopen", opened)
+    module.main()
+
+    assert requested_pages == [1, 2]
     payload = json.loads(capsys.readouterr().out)
     assert [row["stock_code"] for row in payload["records"]] == ["1.HK", "2.HK"]
 

@@ -50,7 +50,7 @@ def test_report_type_and_stock_are_forwarded(monkeypatch, capsys):
     module.main()
 
     url = urlparse(requests[0].full_url)
-    assert url.path.endswith("/api/v2/market/data/announcements/hk-periodic-announcements")
+    assert url.path.endswith("/api/v1/market/data/announcements/hk-periodic-announcements")
     query = parse_qs(url.query)
     assert query["stock_code"] == ["00700.HK"]
     assert query["report_type"] == ["semi_annual"]
@@ -66,3 +66,27 @@ def test_unknown_report_type_is_rejected(monkeypatch):
     with pytest.raises(SystemExit) as excinfo:
         module.main()
     assert excinfo.value.code == 2
+
+
+def test_all_forces_first_page(monkeypatch, capsys):
+    module = load_handler()
+    requested_pages = []
+
+    def opened(request, timeout=30):
+        page = int(parse_qs(urlparse(request.full_url).query)["page"][0])
+        requested_pages.append(page)
+        return Response({
+            "code": 200,
+            "message": "success",
+            "data": {"pageNum": page, "pageSize": 20, "total": 2, "pages": 2,
+                     "records": [{"report_type": "annual", "page": page}]},
+        })
+
+    monkeypatch.setenv("FTSHARE_API_KEY", "test-key")
+    monkeypatch.setattr(sys, "argv", ["handler.py", "--all", "--page", "2"])
+    monkeypatch.setattr(module, "safe_urlopen", opened)
+    module.main()
+
+    assert requested_pages == [1, 2]
+    payload = json.loads(capsys.readouterr().out)
+    assert [row["page"] for row in payload["records"]] == [1, 2]

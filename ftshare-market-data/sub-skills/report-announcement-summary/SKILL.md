@@ -42,8 +42,8 @@ python <RUN_PY> report-announcement-summary --announcement_id 1225521898
   "message": "success",
   "data": {
     "announcement_id": "1225521898",
-    "sec_code": "600000",
-    "sec_name": "浦发银行",
+    "stock_code": "600000",
+    "stock_name": "浦发银行",
     "announcement_title": "上海浦东发展银行股份有限公司2026年半年度报告",
     "summary": "公告摘要",
     "status": "summarized",
@@ -57,7 +57,7 @@ python <RUN_PY> report-announcement-summary --announcement_id 1225521898
 | 字段 | 类型 | 说明 |
 |------|------|------|
 | announcement_id | string/null | 公告 ID |
-| sec_code / sec_name | string/null | 证券代码 / 证券名称 |
+| stock_code / stock_name | string/null | 证券代码 / 证券名称 |
 | announcement_title | string/null | 公告标题 |
 | summary | string/null | 公告摘要 |
 | status | string/null | 摘要处理状态 |

@@ -1,6 +1,9 @@
 route	doc_title	doc_url	tier	category
 /api/v1/market/data/abnormal-trading-details	龙虎榜明细	https://market.ft.tech/gateway/doc/p/yxmc9f7y	免费版	股票数据
+/api/v1/market/data/abnormal-trading-details-full	龙虎榜个股全量明细	https://market.ft.tech/gateway/doc/p/p2yvau7v	免费版	股票数据
 /api/v1/market/data/abnormal-trading-overview	龙虎榜总览	https://market.ft.tech/gateway/doc/p/9swt9vv8	免费版	股票数据
+/api/v1/market/data/announcements/hk-market-announcements	港股公告列表	https://market.ft.tech/gateway/doc/p/tisql7mv	免费版	港股数据
+/api/v1/market/data/announcements/hk-periodic-announcements	港股定期公告列表	https://market.ft.tech/gateway/doc/p/cek5eg8i	免费版	港股数据
 /api/v1/market/data/block-trades	大宗交易	https://market.ft.tech/gateway/doc/p/h7eun4xp	免费版	股票数据
 /api/v1/market/data/bse-mapping	北交所映射	https://market.ft.tech/gateway/doc/p/dk0d6dqi	免费版	股票数据
 /api/v1/market/data/bullion/price	贵金属价格	https://market.ft.tech/gateway/doc/p/sl79u72x	免费版	现货数据
@@ -107,8 +110,11 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/index/index_weight_summary	指数权重汇总	https://market.ft.tech/gateway/doc/p/vezscfb4	免费版	指数专题
 /api/v1/market/data/intraday-auction-volume/symbol	单标的连续竞价成交量	https://market.ft.tech/gateway/doc/p/bskofshl	免费版	股票数据
 /api/v1/market/data/libor-daily	国际基准利率日度	https://market.ft.tech/gateway/doc/p/pyj0csm9	免费版	宏观经济
+/api/v1/market/data/limit-ladder/daily	连板天梯明细	https://market.ft.tech/gateway/doc/p/a1ewki79	免费版	股票数据
+/api/v1/market/data/limit-ladder/summary	连板天梯汇总	https://market.ft.tech/gateway/doc/p/cefvvhkh	免费版	股票数据
 /api/v1/market/data/limit-list	涨跌停池	https://market.ft.tech/gateway/doc/p/qt0y1loe	免费版	股票数据
 /api/v1/market/data/margin-trading-details	融资融券明细	https://market.ft.tech/gateway/doc/p/sx26v1nk	免费版	股票数据
+/api/v1/market/data/market-sentiment	市场情绪	https://market.ft.tech/gateway/doc/p/9g43i6ex	免费版	股票数据
 /api/v1/market/data/namechange	股票曾用名	https://market.ft.tech/gateway/doc/p/hcone123	免费版	股票数据
 /api/v1/market/data/northbound	北向资金交易	https://market.ft.tech/gateway/doc/p/q89f0uwz	免费版	股票数据
 /api/v1/market/data/pledge/pledge-detail	股权质押明细	https://market.ft.tech/gateway/doc/p/atshpwbu	免费版	股票数据
@@ -168,14 +174,13 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/yzxdr-detail	一致行动人明细	https://market.ft.tech/gateway/doc/p/zpyi79up	免费版	股票数据
 /api/v1/market/security/search	标的搜索			股票数据
 /api/v2/market/data/announcements/etf-announcements	ETF公告列表	https://market.ft.tech/gateway/doc/p/azfxn177	基础版	ETF专题
-/api/v2/market/data/announcements/hk-market-announcements	港股公告列表	https://market.ft.tech/gateway/doc/p/tisql7mv	基础版	港股数据
-/api/v2/market/data/announcements/hk-periodic-announcements	港股定期公告列表	https://market.ft.tech/gateway/doc/p/cek5eg8i	基础版	港股数据
 /api/v2/market/data/announcements/market-announcements	全市场公告列表	https://market.ft.tech/gateway/doc/p/3eyc3hn0	免费版	大模型语料
 /api/v2/market/data/announcements/periodic-reports	定期报告列表	https://market.ft.tech/gateway/doc/p/6ktm9ygz	免费版	大模型语料
 /api/v2/market/data/announcements/stock-announcements	公告列表	https://market.ft.tech/gateway/doc/p/j61mozzt	基础版	大模型语料
 /api/v2/market/data/announcements/stock-prospectuses	招股书列表	https://market.ft.tech/gateway/doc/p/xppnfsz6	免费版	大模型语料
 /api/v2/market/data/ashare-interactions	e互动	https://market.ft.tech/gateway/doc/p/wzxfo6gw	基础版	股票数据
 /api/v2/market/data/auction-results	集合竞价结果	https://market.ft.tech/gateway/doc/p/z7n8ucgi	基础版	股票数据
+/api/v2/market/data/auction-summary	竞价汇总	https://market.ft.tech/gateway/doc/p/si05sytb	基础版	股票数据
 /api/v2/market/data/convertible-bond-candlesticks/batch	批量可转债历史K线	https://market.ft.tech/gateway/doc/p/k8ytss8s	基础版	债券专题
 /api/v2/market/data/convertible-bond-minute-candlesticks	可转债历史分钟K线	https://market.ft.tech/gateway/doc/p/lla0sp86	基础版	债券专题
 /api/v2/market/data/etf-candlesticks/batch	批量ETFK线	https://market.ft.tech/gateway/doc/p/kz0hn1mk	基础版	ETF专题
@@ -204,10 +209,7 @@ route	doc_title	doc_url	tier	category
 /api/v2/market/data/institution/institution-share-holdings	机构股本持股	https://market.ft.tech/gateway/doc/p/9vj4t4f2	基础版	股票数据
 /api/v2/market/data/intraday-auction-volume	连续竞价成交量	https://market.ft.tech/gateway/doc/p/6xp6q54v	基础版	股票数据
 /api/v2/market/data/limit-event-timeline-3s	涨跌停事件时间线	https://market.ft.tech/gateway/doc/p/wykygobl	基础版	股票数据
-/api/v2/market/data/limit-ladder/daily	连板天梯明细	https://market.ft.tech/gateway/doc/p/a1ewki79	基础版	股票数据
-/api/v2/market/data/limit-ladder/summary	连板天梯汇总	https://market.ft.tech/gateway/doc/p/cefvvhkh	基础版	股票数据
 /api/v2/market/data/market-distribution-intraday	市场涨跌分布分时	https://market.ft.tech/gateway/doc/p/c8hl03ku	基础版	股票数据
-/api/v2/market/data/market-sentiment	市场情绪	https://market.ft.tech/gateway/doc/p/9g43i6ex	基础版	股票数据
 /api/v2/market/data/member-build-process	会员建仓过程	https://market.ft.tech/gateway/doc/p/h32opb6k	基础版	期货数据
 /api/v2/market/data/member-position-ranking	会员持仓排名	https://market.ft.tech/gateway/doc/p/aftwyj12	基础版	期货数据
 /api/v2/market/data/price/get-price-change	价格变动	https://market.ft.tech/gateway/doc/p/d953tpbb	基础版	股票数据

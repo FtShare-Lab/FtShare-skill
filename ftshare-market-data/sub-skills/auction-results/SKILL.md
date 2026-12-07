@@ -13,7 +13,7 @@ description: "返回当日所有股票的盘前集合竞价结果（9:25 开盘�
 
 | 参数 | 必填 | 说明 |
 |---|---|---|
-| `--ts_code` | 否 | 股票代码，如 000001.XSHE |
+| `--stock_code` | 否 | 股票代码，如 000001.XSHE |
 | `--trade_date` | 否 | 交易日，格式 YYYYMMDD |
 | `--start_date` | 否 | 起始日期，格式 YYYYMMDD |
 | `--end_date` | 否 | 结束日期，格式 YYYYMMDD |
@@ -29,5 +29,5 @@ description: "返回当日所有股票的盘前集合竞价结果（9:25 开盘�
 ## 调用示例
 
 ```bash
-python <RUN_PY> auction-results --ts_code 600519.SH --page 1
+python <RUN_PY> auction-results --stock_code 600519.SH --trade_date 20261204 --page 1
 ```

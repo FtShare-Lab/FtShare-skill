@@ -1,18 +1,18 @@
 ---
 name: hk-market-announcements
-description: 查询港股全量公告列表（hk_market_announcements，GET /api/v2/market/data/announcements/hk-market-announcements）。用户问港股公告、某只港股最近发了什么公告、按公告分类或标题关键词查港股公告、要港交所原文链接时使用。支持 --keyword、--category、--stock-code、--start-date/--end-date、分页与 --all。
+description: 查询港股全量公告列表（hk_market_announcements，GET /api/v1/market/data/announcements/hk-market-announcements）。用户问港股公告、某只港股最近发了什么公告、按公告分类或标题关键词查港股公告、要港交所原文链接时使用。支持 --keyword、--category、--stock-code、--start-date/--end-date、分页与 --all。
 ---
 
 # 港股公告列表
 
-接口：`GET /api/v2/market/data/announcements/hk-market-announcements`。在线文档：[《港股公告列表》](https://market.ft.tech/gateway/doc/p/tisql7mv)
+接口：`GET /api/v1/market/data/announcements/hk-market-announcements`。在线文档：[《港股公告列表》](https://market.ft.tech/gateway/doc/p/tisql7mv)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
 | 接口名称 | 港股公告列表（hk_market_announcements） |
-| 外部接口 | `GET /api/v2/market/data/announcements/hk-market-announcements` |
+| 外部接口 | `GET /api/v1/market/data/announcements/hk-market-announcements` |
 | 请求方式 | GET |
 | 适用场景 | 按标题关键词、港交所分类、股票代码、公告日期筛选港股全量公告 |
 | 数据范围 | 港交所公告，2007-06-25 起 |

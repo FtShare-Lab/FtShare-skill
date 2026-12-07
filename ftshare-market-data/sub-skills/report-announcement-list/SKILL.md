@@ -23,7 +23,7 @@ description: 按公告日期分页查询报告公告列表，可选按证券代�
 | 参数名 | 类型 | 是否必填 | 描述 | 取值示例 | 备注 |
 |--------|------|----------|------|----------|------|
 | date | string | 是 | 公告日期 | `20260828` | YYYYMMDD 或 YYYY-MM-DD |
-| sec_code | string | 否 | 证券代码 | `600000` | 不传返回当天全部证券公告 |
+| stock_code | string | 否 | 证券代码 | `600000` | 不传返回当天全部证券公告 |
 | page | int | 否 | 页码 | `1` | 从 1 开始，默认 1 |
 | page_size | int | 否 | 每页数量 | `50` | 默认 50，最大 200 |
 
@@ -31,7 +31,7 @@ description: 按公告日期分页查询报告公告列表，可选按证券代�
 
 ```bash
 # 某日某证券公告
-python <RUN_PY> report-announcement-list --date 20260828 --sec_code 600000 --page 1 --page_size 20
+python <RUN_PY> report-announcement-list --date 20260828 --stock_code 600000 --page 1 --page_size 20
 # 某日全部公告并翻全量
 python <RUN_PY> report-announcement-list --date 20260828 --all
 ```
@@ -53,8 +53,8 @@ python <RUN_PY> report-announcement-list --date 20260828 --all
         "id": 12345,
         "announcement_id": "1225521898",
         "url_hash": "...",
-        "sec_code": "600000",
-        "sec_name": "浦发银行",
+        "stock_code": "600000",
+        "stock_name": "浦发银行",
         "announcement_title": "...",
         "announcement_time": "2026-07-14 09:30:00",
         "adjunct_type": "PDF", "adjunct_size": 102400,
@@ -86,7 +86,7 @@ python <RUN_PY> report-announcement-list --date 20260828 --all
 | id | int64/null | 数据库记录 ID |
 | announcement_id | string/null | 公告 ID |
 | url_hash | string/null | 公告附件哈希 |
-| sec_code / sec_name | string/null | 证券代码 / 证券名称 |
+| stock_code / stock_name | string/null | 证券代码 / 证券名称 |
 | announcement_title | string/null | 公告标题 |
 | announcement_time | string/null | 公告时间 |
 | adjunct_type | string/null | 附件类型 |

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""分页查询单个期货会员在指定合约/日期区间的持仓变化，并结合合约行情估算每日及累计盈亏"""
+"""分页查询单个期货会员在指定合约/日期区间的持仓变化，并估算每日及自然年累计盈亏"""
 import argparse
 import json
 import sys
@@ -43,7 +43,7 @@ def main():
     parser = argparse.ArgumentParser(description="查询期货会员建仓过程")
     parser.add_argument("--exchange", required=True, help="交易所代码，如 SHFE/DCE/CZCE")
     parser.add_argument("--member_name", required=True, help="会员名称，如 永安期货")
-    parser.add_argument("--instrument_id", required=True, help="合约代码，如 rb2601")
+    parser.add_argument("--futures_code", required=True, help="期货合约代码，如 rb2601，不带交易所后缀")
     parser.add_argument("--start_date", default=None, help="起始日期 YYYYMMDD 或 YYYY-MM-DD，默认 20260101")
     parser.add_argument("--end_date", default=None, help="结束日期 YYYYMMDD 或 YYYY-MM-DD，默认当天")
     parser.add_argument("--contract_multiplier", type=float, default=None,
@@ -53,23 +53,26 @@ def main():
     parser.add_argument("--all", action="store_true", dest="fetch_all", help="自动翻页获取全量")
     args = parser.parse_args()
 
-    extra = dict(exchange=args.exchange, member_name=args.member_name, instrument_id=args.instrument_id,
+    extra = dict(exchange=args.exchange, member_name=args.member_name, futures_code=args.futures_code,
                  start_date=args.start_date, end_date=args.end_date,
                  contract_multiplier=args.contract_multiplier)
 
     if args.fetch_all:
         first = fetch_page(1, args.page_size, **extra)
-        data = first.get("data") or {}
-        records = list(data.get("records", []))
-        pages = data.get("pages", 1)
-        for p in range(2, pages + 1):
-            d = fetch_page(p, args.page_size, **extra).get("data") or {}
-            records.extend(d.get("records", []))
-        result = {
-            "code": first.get("code"), "message": first.get("message"),
-            "data": {"pageNum": 1, "pageSize": args.page_size,
-                     "total": data.get("total", len(records)), "pages": pages, "records": records},
-        }
+        data = first.get("data")
+        if data is None:
+            result = first
+        else:
+            records = list(data.get("records", []))
+            pages = data.get("pages", 1)
+            for p in range(2, pages + 1):
+                d = fetch_page(p, args.page_size, **extra).get("data") or {}
+                records.extend(d.get("records", []))
+            result = {
+                "code": first.get("code"), "message": first.get("message"),
+                "data": {"pageNum": 1, "pageSize": args.page_size,
+                         "total": data.get("total", len(records)), "pages": pages, "records": records},
+            }
     else:
         result = fetch_page(args.page, args.page_size, **extra)
 

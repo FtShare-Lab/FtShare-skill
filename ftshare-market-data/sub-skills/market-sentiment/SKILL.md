@@ -1,18 +1,18 @@
 ---
 name: market-sentiment
-description: 查询指定交易日的市场情绪汇总（market_sentiment，GET /api/v2/market/data/market-sentiment）。用户问某日涨停/跌停家数、最高连板高度、板位分布、2 板/3 板/最高板晋级率、炸板率、昨日涨停/连板/炸板股今日平均涨跌幅时使用。支持 --trade-date；单日一条记录。
+description: 查询指定交易日的市场情绪汇总（market_sentiment，GET /api/v1/market/data/market-sentiment）。用户问某日涨停/跌停家数、最高连板高度、板位分布、2 板/3 板/最高板晋级率、炸板率、昨日涨停/连板/炸板股今日平均涨跌幅时使用。支持 --trade-date；单日一条记录。
 ---
 
 # 市场情绪
 
-接口：`GET /api/v2/market/data/market-sentiment`。在线文档：[《市场情绪》](https://market.ft.tech/gateway/doc/p/9g43i6ex)
+接口：`GET /api/v1/market/data/market-sentiment`。在线文档：[《市场情绪》](https://market.ft.tech/gateway/doc/p/9g43i6ex)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
 | 接口名称 | 市场情绪（market_sentiment） |
-| 外部接口 | `GET /api/v2/market/data/market-sentiment` |
+| 外部接口 | `GET /api/v1/market/data/market-sentiment` |
 | 请求方式 | GET |
 | 适用场景 | 按交易日查看涨跌停家数、连板分布、晋级率、炸板率及昨日涨停股表现 |
 | 数据范围 | 2024-01-02 起，按交易日查询 |
@@ -32,7 +32,7 @@ description: 查询指定交易日的市场情绪汇总（market_sentiment，GET
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
-| trade_date | string | 交易日 `YYYY-MM-DD` |
+| trade_date | string | 交易日 `YYYYMMDD` |
 | limit_up_count | integer | 涨停家数（非 ST 且收盘封单 > 0，含北交所） |
 | limit_down_count | integer | 跌停家数（非 ST 且跌停封单 > 0） |
 | max_boards | integer | 非北交所、非 ST 涨停股票的最高连板数 |

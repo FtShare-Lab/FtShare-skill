@@ -13,18 +13,18 @@ description: "查询盘前数据（每日股本、昨收、涨跌停价、价格
 ## 查询模式
 
 1. **单日全市场**：`--trade-date 20261113`（约 5500+ 只，需翻页）
-2. **单票历史区间**：`--ts-code 600036.SH --start-date 20250101 --end-date 20261116`
-3. **单票最新一天**：只传 `--ts-code`（等价于该标的最新交易日 1 条）
+2. **单票历史区间**：`--stock-code 600036.SH --start-date 20250101 --end-date 20261116`
+3. **单票最新一天**：只传 `--stock-code`（等价于该标的最新交易日 1 条）
 
-`--trade-date` 与 `--start-date/--end-date` **互斥**；`--start-date/--end-date` 必须**成对**且配合 `--ts-code`。
+`--trade-date` 与 `--start-date/--end-date` **互斥**；`--start-date/--end-date` 必须**成对**且配合 `--stock-code`。
 
 ## 参数
 
 | 参数 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `--ts-code` | string | N | 标的代码，如 `000001.SZ` / `600519.SH`。只传本参数时仅返回最新交易日 1 条 |
+| `--stock-code` | string | N | 标的代码，如 `000001.SZ` / `600519.SH`。只传本参数时仅返回最新交易日 1 条 |
 | `--trade-date` | int | N | 交易日 `YYYYMMDD`，查该日全市场；非交易日返回空数组 |
-| `--start-date` | int | N | 区间起始日 `YYYYMMDD`，须与 `--end-date` 成对、并配合 `--ts-code` |
+| `--start-date` | int | N | 区间起始日 `YYYYMMDD`，须与 `--end-date` 成对、并配合 `--stock-code` |
 | `--end-date` | int | N | 区间结束日 `YYYYMMDD` |
 | `--page` | int | N | 页码，默认 1 |
 | `--page-size` | int | N | 每页条数，默认 50、最大 500；配合 `--all` 时默认 500 |
@@ -41,12 +41,12 @@ description: "查询盘前数据（每日股本、昨收、涨跌停价、价格
 
 | 场景 | 行为 |
 |---|---|
-| 只传 `--ts-code` | 最新交易日 1 条；代码无效/无数据返回空数组（如旧北交所 `830799.BJ`） |
+| 只传 `--stock-code` | 最新交易日 1 条；代码无效/无数据返回空数组（如旧北交所 `830799.BJ`） |
 | 历史起点 | `2022-01-04`；`2022` 以前无数据，跨起点区间**静默截断**（`2021-12-01~2022-06-30` 返回 117 条，从 `20220104` 起，不报错） |
 | 非交易日 `--trade-date` | `200` + `items: []`、`total_items: 0` |
 | `--start-date` 或 `--end-date` 单独给 | 本地拦截；服务端 400 `start_date and end_date must be provided together` |
 | `--trade-date` 与区间同给 | 本地拦截；服务端 400 `trade_date cannot be used with start_date/end_date` |
-| 区间不配 `--ts-code` | 本地拦截；服务端 400 `start_date/end_date must be used with ts_code` |
+| 区间不配 `--stock-code` | 本地拦截；服务端 400 `start_date/end_date must be used with stock_code` |
 | `page_size` 越界（0 / 501 / 1000） | 400 `page_size must be between 1 and 500` |
 | `page=0` | 400 `page must be greater than 0` |
 | 页码超出末页 | `200` + `items: []`，总数照常返回 |
@@ -58,7 +58,7 @@ description: "查询盘前数据（每日股本、昨收、涨跌停价、价格
 | 字段 | 说明 |
 |---|---|
 | `trade_date` | 交易日 `YYYYMMDD`（int） |
-| `ts_code` | 标的代码 |
+| `stock_code` | 标的代码 |
 | `totshare_num` | 总股本（股，string） |
 | `ashare_circ_num` | A 股流通股本（股，string） |
 | `pre_close` / `up_limit` / `down_limit` | 昨收 / 涨停价 / 跌停价 |
@@ -70,10 +70,10 @@ description: "查询盘前数据（每日股本、昨收、涨跌停价、价格
 
 ```bash
 # 单票全历史（452 条，一次拉全）
-python <RUN_PY> stk-premarket --ts-code 600036.SH --start-date 20250101 --end-date 20261116 --all
+python <RUN_PY> stk-premarket --stock-code 600036.SH --start-date 20250101 --end-date 20261116 --all
 
 # 该标的最新一天
-python <RUN_PY> stk-premarket --ts-code 600036.SH
+python <RUN_PY> stk-premarket --stock-code 600036.SH
 
 # 单日全市场（12 页 5580 只）
 python <RUN_PY> stk-premarket --trade-date 20261116 --page-size 500 --all

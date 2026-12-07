@@ -34,25 +34,25 @@ class TestValidation(unittest.TestCase):
     def test_rejects_unpaired_dates(self):
         for argv in (["--start-date", "20260101"], ["--end-date", "20260101"]):
             with self.assertRaises(SystemExit):
-                _run(argv + ["--ts-code", "600036.SH"])
+                _run(argv + ["--stock-code", "600036.SH"])
 
     def test_rejects_trade_date_with_range(self):
         with self.assertRaises(SystemExit):
-            _run(["--ts-code", "600036.SH", "--trade-date", "20261113",
+            _run(["--stock-code", "600036.SH", "--trade-date", "20261113",
                   "--start-date", "20260101", "--end-date", "20261113"])
 
-    def test_rejects_range_without_ts_code(self):
+    def test_rejects_range_without_stock_code(self):
         with self.assertRaises(SystemExit):
             _run(["--start-date", "20260101", "--end-date", "20261113"])
 
     def test_rejects_page_size_out_of_range(self):
         for size in ("0", "501", "1000"):
             with self.assertRaises(SystemExit):
-                _run(["--ts-code", "600036.SH", "--page-size", size])
+                _run(["--stock-code", "600036.SH", "--page-size", size])
 
     def test_rejects_page_zero(self):
         with self.assertRaises(SystemExit):
-            _run(["--ts-code", "600036.SH", "--page", "0"])
+            _run(["--stock-code", "600036.SH", "--page", "0"])
 
     def test_help_does_not_require_api_key(self):
         with patch.dict(os.environ, {"FTSHARE_API_KEY": ""}, clear=False):
@@ -70,11 +70,12 @@ class TestQuery(unittest.TestCase):
     @patch.object(handler, "safe_urlopen")
     def test_query_mapping(self, mock_open):
         mock_open.return_value.__enter__.return_value.read.return_value = _page([], 1)
-        _run(["--ts-code", "600036.SH", "--start-date", "20250101",
+        _run(["--stock-code", "600036.SH", "--start-date", "20250101",
               "--end-date", "20261116", "--page", "2", "--page-size", "20"])
         url = mock_open.call_args[0][0].full_url
         self.assertIn("/api/v2/market/data/stk-premarket", url)
-        self.assertIn("ts_code=600036.SH", url)
+        self.assertIn("stock_code=600036.SH", url)
+        self.assertNotIn("ts_code=", url)
         self.assertIn("start_date=20250101", url)
         self.assertIn("end_date=20261116", url)
         self.assertIn("page=2", url)
@@ -83,8 +84,8 @@ class TestQuery(unittest.TestCase):
     @patch.object(handler, "safe_urlopen")
     def test_pass_through_envelope(self, mock_open):
         mock_open.return_value.__enter__.return_value.read.return_value = _page(
-            [{"ts_code": "600036.SH", "trade_date": 20261116}], 1, 452)
-        result = _run(["--ts-code", "600036.SH"])
+            [{"stock_code": "600036.SH", "trade_date": 20261116}], 1, 452)
+        result = _run(["--stock-code", "600036.SH"])
         self.assertEqual(result["code"], 200)
         self.assertEqual(result["data"]["total_items"], 452)
 
@@ -99,7 +100,7 @@ class TestFetchAll(unittest.TestCase):
             _page([{"trade_date": 20250102}], 2, 2),
             _page([{"trade_date": 20250103}], 2, 2),
         ]
-        result = _run(["--ts-code", "600036.SH", "--start-date", "20250101",
+        result = _run(["--stock-code", "600036.SH", "--start-date", "20250101",
                        "--end-date", "20250103", "--all"])
         self.assertEqual(len(result["data"]["items"]), 2)
         self.assertEqual(result["data"]["total_items"], 2)

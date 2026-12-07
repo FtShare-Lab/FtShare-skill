@@ -1,18 +1,18 @@
 ---
 name: limit-ladder-summary
-description: 查询日期范围内每个已发布交易日的连板天梯汇总（limit_ladder_summary，GET /api/v2/market/data/limit-ladder/summary）。用户问某段时间的涨停家数、炸板率、最高板、各板位分布、一二三板晋级率、昨日涨停股今日表现时使用。支持 --start-date、--end-date；不分页。
+description: 查询日期范围内每个已发布交易日的连板天梯汇总（limit_ladder_summary，GET /api/v1/market/data/limit-ladder/summary）。用户问某段时间的涨停家数、炸板率、最高板、各板位分布、一二三板晋级率、昨日涨停股今日表现时使用。支持 --start-date、--end-date；不分页。
 ---
 
 # 连板天梯汇总
 
-接口：`GET /api/v2/market/data/limit-ladder/summary`。在线文档：[《连板天梯汇总》](https://market.ft.tech/gateway/doc/p/cefvvhkh)
+接口：`GET /api/v1/market/data/limit-ladder/summary`。在线文档：[《连板天梯汇总》](https://market.ft.tech/gateway/doc/p/cefvvhkh)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
 | 接口名称 | 连板天梯汇总（limit_ladder_summary） |
-| 外部接口 | `GET /api/v2/market/data/limit-ladder/summary` |
+| 外部接口 | `GET /api/v1/market/data/limit-ladder/summary` |
 | 请求方式 | GET |
 | 适用场景 | 按日期区间查看每日收盘封板数、炸板率、板位分布、最高板与晋级率、昨日涨停/高板股票今日表现 |
 | 数据范围 | 沪深 A 股日度汇总，2024-01-02 起，每日 23:00 更新，按交易日升序返回 |

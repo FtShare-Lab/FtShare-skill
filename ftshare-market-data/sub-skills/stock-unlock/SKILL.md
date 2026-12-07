@@ -23,7 +23,8 @@ description: "按证券代码查询限售解禁批次及股东明细，或按解
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`stockCode`、`stockName`、`unlockDate`、`holderCount`、`ableFreeShares`、`currentFreeShares`、`nonFreeShares`、`liftMarketCap`、`totalRatio`、`freeRatio`、`newPrice`、`freeSharesType`、`b20Adjchrate`、`a20Adjchrate`、`crawlDate`、`source`、`holders`、`holderName` …共 24 个
+- 记录字段：`stock_code`、`stock_name`、`unlock_date`、`holder_count`、`able_free_shares`、`current_free_shares`、`non_free_shares`、`lift_market_cap`、`total_ratio`、`free_ratio`、`new_price`、`free_shares_type`、`b20_adjchrate`、`a20_adjchrate`、`crawl_date`、`source`、`holders`
+- `holders` 内字段：`holder_name`、`add_listing_shares`、`actual_listed_shares`、`add_listing_cap`、`lock_month`、`residual_limited_shares`、`free_shares_type`、`plan_feature`
 
 ## 调用示例
 

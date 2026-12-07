@@ -39,7 +39,7 @@ def test_trade_date_is_forwarded(monkeypatch, capsys):
 
     def opened(request, timeout=30):
         requests.append(request)
-        return Response({"code": 200, "message": "success", "data": {"trade_date": "2026-12-03"}})
+        return Response({"code": 200, "message": "success", "data": {"trade_date": "20261203"}})
 
     monkeypatch.setenv("FTSHARE_API_KEY", "test-key")
     monkeypatch.setattr(sys, "argv", ["handler.py", "--trade-date", "20261203"])
@@ -47,10 +47,10 @@ def test_trade_date_is_forwarded(monkeypatch, capsys):
     module.main()
 
     url = urlparse(requests[0].full_url)
-    assert url.path.endswith("/api/v2/market/data/market-sentiment")
+    assert url.path.endswith("/api/v1/market/data/market-sentiment")
     assert parse_qs(url.query) == {"trade_date": ["20261203"]}
     payload = json.loads(capsys.readouterr().out)
-    assert payload["data"]["trade_date"] == "2026-12-03"
+    assert payload["data"]["trade_date"] == "20261203"
 
 
 def test_null_data_is_passed_through(monkeypatch, capsys):

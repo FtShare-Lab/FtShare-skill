@@ -15,7 +15,7 @@ description: "按日期范围查询通达信板块日线，返回板块标识、
 |---|---|---|
 | `--start_date` | 是 | 开始日期，格式 YYYYMMDD |
 | `--end_date` | 是 | 结束日期，格式 YYYYMMDD，不能早于 start_date |
-| `--ts_code` | 否 | TDX 板块代码，精确匹配 |
+| `--board_code` | 否 | TDX 板块代码，精确匹配 |
 | `--board_name` | 否 | 板块名称，精确匹配 |
 | `--board_type` | 否 | 板块类型，精确匹配，常见值：`HY`、`HY2`、`GN`、`FG`、`DQ` |
 | `--board_type_code` | 否 | 板块类型枚举原始值，精确匹配，范围 0–255 |
@@ -27,10 +27,11 @@ description: "按日期范围查询通达信板块日线，返回板块标识、
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`trade_date`、`ts_code`、`board_name`、`board_type`、`board_type_code`、`market`、`open`、`high`、`low`、`close`、`vol`、`amount`、`float_shares`
+- 排序：按 `trade_date` 降序、`board_type_code` 升序、`board_code` 升序
+- 记录字段：`trade_date`、`board_code`、`board_name`、`board_type`、`board_type_code`、`market`、`open`、`high`、`low`、`close`、`vol`、`amount`、`float_shares`
 
 ## 调用示例
 
 ```bash
-python <RUN_PY> tdx-board-daily --start_date 20260828 --end_date 20260828 --page 1
+python <RUN_PY> tdx-board-daily --start_date 20260828 --end_date 20260828 --board_code 881002 --page 1
 ```

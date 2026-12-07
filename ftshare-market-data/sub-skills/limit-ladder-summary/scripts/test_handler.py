@@ -47,7 +47,7 @@ def test_date_range_is_forwarded(monkeypatch, capsys):
     module.main()
 
     url = urlparse(requests[0].full_url)
-    assert url.path.endswith("/api/v2/market/data/limit-ladder/summary")
+    assert url.path.endswith("/api/v1/market/data/limit-ladder/summary")
     query = parse_qs(url.query)
     assert query["start_date"] == ["20261119"]
     assert query["end_date"] == ["20261125"]

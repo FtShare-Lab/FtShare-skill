@@ -24,7 +24,7 @@ description: "查询单个申万行业的日频估值/资金/量价指标时间�
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`industryCode`、`industryName`、`tradeDate`、`lyrPe`、`lyrPeQuantile`、`ttmPe`、`ttmPeQuantile`、`pb`、`pbQuantile`、`dvRatio`、`dvRatioQuantile`、`dvTtm`、`dvTtmQuantile`、`addLyrPe`、`addLyrPeQuantile`、`addTtmPe`、`addTtmPeQuantile`、`addPb` …共 42 个
+- 记录字段（共 42 个）：`industry_code`、`industry_name`、`trade_date`、`lyr_pe`、`lyr_pe_quantile`、`ttm_pe`、`ttm_pe_quantile`、`pb`、`pb_quantile`、`dv_ratio`、`dv_ratio_quantile`、`dv_ttm`、`dv_ttm_quantile`、`add_lyr_pe`、`add_lyr_pe_quantile`、`add_ttm_pe`、`add_ttm_pe_quantile`、`add_pb`、`add_pb_quantile`、`add_dv_ratio`、`add_dv_ttm`、`turnover_rate`、`turnover_rate_f`、`add_turnover_rate`、`add_turnover_rate_f`、`turnover_rate_f_quantile`、`total_mv`、`close_price`、`add_close`、`middle_lyr_pe`、`middle_lyr_pe_quantile`、`middle_ttm_pe`、`middle_ttm_pe_quantile`、`middle_pb`、`middle_pb_quantile`、`below_net_asset_percent`、`below_net_asset_count`、`total_count`、`index_close`、`amount`、`amount_congestion`、`amount_congestion_quantile`
 
 ## 调用示例
 

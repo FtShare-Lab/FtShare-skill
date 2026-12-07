@@ -46,7 +46,7 @@ python <RUN_PY> stock-tech-factor --symbol 000001.SZ
     "message": "success",
     "data": {
         "values": {
-            "ts_code": "000001.SZ",
+            "stock_code": "000001.SZ",
             "trade_date": "20261012",
             "open": 11.62,
             "high": 11.83,
@@ -76,7 +76,7 @@ python <RUN_PY> stock-tech-factor --symbol 000001.SZ
 
 | 分类（`category`） | 内容                                                                          |
 |--------------------|-------------------------------------------------------------------------------|
-| quote              | 基础行情（所有分类都会返回）：`ts_code`、`trade_date`、`open/high/low/close`（不复权）、`open_qfq/high_qfq/low_qfq/close_qfq`（前复权）、`pre_close`、`change`、`pct_chg`、`vol`、`amount` |
+| quote              | 基础行情（所有分类都会返回）：`stock_code`、`trade_date`、`open/high/low/close`（不复权）、`open_qfq/high_qfq/low_qfq/close_qfq`（前复权）、`pre_close`、`change`、`pct_chg`、`vol`、`amount` |
 | valuation          | 估值：`pe`、`pe_ttm`、`pb`、`ps`、`ps_ttm`、`dv_ratio`、`dv_ttm`                 |
 | capital            | 股本：`total_share`、`float_share`、`free_share`、`total_mv`、`circ_mv`、`adj_factor` |
 | trend              | 趋势：ASI/ASIT/BBI/DFMA/DMI/EXPMA/MACD，以及 MA、EMA 各周期                     |
