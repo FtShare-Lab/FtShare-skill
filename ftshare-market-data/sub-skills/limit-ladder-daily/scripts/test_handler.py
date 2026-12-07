@@ -71,7 +71,7 @@ def test_filters_and_pagination_are_forwarded(monkeypatch, capsys):
         opened,
     )
     query = parse_qs(urlparse(requests[0].full_url).query)
-    assert urlparse(requests[0].full_url).path.endswith("/api/v2/market/data/limit-ladder/daily")
+    assert urlparse(requests[0].full_url).path.endswith("/api/v1/market/data/limit-ladder/daily")
     assert query["trade_date"] == ["20261125"]
     assert query["status"] == ["limit_up"]
     assert query["sort"] == ["seal_amount_desc"]
@@ -106,6 +106,27 @@ def test_all_aggregates_pages(monkeypatch, capsys):
     payload = json.loads(capsys.readouterr().out)
     assert [row["stock_code"] for row in payload["records"]] == ["A", "B"]
     assert payload["pages"] == 2
+
+
+def test_all_forces_first_page(monkeypatch, capsys):
+    module = load_handler()
+    requested_pages = []
+
+    def opened(request):
+        page = int(parse_qs(urlparse(request.full_url).query)["page"][0])
+        requested_pages.append(page)
+        return Response({
+            "code": 200,
+            "message": "success",
+            "data": {"pageNum": page, "pageSize": 50, "total": 2, "pages": 2,
+                     "records": [{"stock_code": "A" if page == 1 else "B"}]},
+        })
+
+    run_main(module, monkeypatch, ["--trade-date", "20261125", "--all", "--page", "2"], opened)
+
+    assert requested_pages == [1, 2]
+    payload = json.loads(capsys.readouterr().out)
+    assert [row["stock_code"] for row in payload["records"]] == ["A", "B"]
 
 
 def test_page_size_above_limit_is_rejected(monkeypatch):

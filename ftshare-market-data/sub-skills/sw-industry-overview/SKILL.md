@@ -22,7 +22,7 @@ description: "按交易日查询申万行业全部层级（一、二、三级行
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`industryCode`、`industryName`、`level`、`parentIndustryName`、`constituentCount`、`tradeDate`、`lyrPe`、`lyrPePercentile`、`ttmPe`、`ttmPePercentile`、`pb`、`pbPercentile`、`dvRatio`、`dvRatioPercentile`
+- 记录字段：`industry_code`、`industry_name`、`level`、`parent_industry_name`、`constituent_count`、`trade_date`、`lyr_pe`、`lyr_pe_percentile`、`ttm_pe`、`ttm_pe_percentile`、`pb`、`pb_percentile`、`dv_ratio`、`dv_ratio_percentile`
 
 ## 调用示例
 

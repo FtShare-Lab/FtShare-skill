@@ -1,18 +1,18 @@
 ---
 name: limit-ladder-daily
-description: 查询指定交易日的 A 股连板天梯明细（limit_ladder_daily，GET /api/v2/market/data/limit-ladder/daily）。用户问某日涨停梯队、连板股名单、封板/炸板明细、最高板股票、连板数排序、封单金额时使用。支持 --trade-date、--stock-code、--status、--include-st、--include-new、--sort、分页与 --all。
+description: 查询指定交易日的 A 股连板天梯明细（limit_ladder_daily，GET /api/v1/market/data/limit-ladder/daily）。用户问某日涨停梯队、连板股名单、封板/炸板明细、最高板股票、连板数排序、封单金额时使用。支持 --trade-date、--stock-code、--status、--include-st、--include-new、--sort、分页与 --all。
 ---
 
 # 连板天梯明细
 
-接口：`GET /api/v2/market/data/limit-ladder/daily`。在线文档：[《连板天梯明细》](https://market.ft.tech/gateway/doc/p/a1ewki79)
+接口：`GET /api/v1/market/data/limit-ladder/daily`。在线文档：[《连板天梯明细》](https://market.ft.tech/gateway/doc/p/a1ewki79)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
 | 接口名称 | 连板天梯明细（limit_ladder_daily） |
-| 外部接口 | `GET /api/v2/market/data/limit-ladder/daily` |
+| 外部接口 | `GET /api/v1/market/data/limit-ladder/daily` |
 | 请求方式 | GET |
 | 适用场景 | 查询某交易日每只股票的封板状态、连板数、近 20 日涨停天数、盘口与封单信息 |
 | 数据范围 | 沪深 A 股日度快照，2024-01-02 起，每日 23:00 更新 |

@@ -1,18 +1,18 @@
 ---
 name: hk-periodic-announcements
-description: 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v2/market/data/announcements/hk-periodic-announcements）。用户问某只港股的年报/中期报告/季报、要定期报告原文链接时使用。支持 --report-type、--keyword、--stock-code、--start-date/--end-date、分页与 --all。
+description: 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v1/market/data/announcements/hk-periodic-announcements）。用户问某只港股的年报/中期报告/季报、要定期报告原文链接时使用。支持 --report-type、--keyword、--stock-code、--start-date/--end-date、分页与 --all。
 ---
 
 # 港股定期公告列表
 
-接口：`GET /api/v2/market/data/announcements/hk-periodic-announcements`。在线文档：[《港股定期公告列表》](https://market.ft.tech/gateway/doc/p/cek5eg8i)
+接口：`GET /api/v1/market/data/announcements/hk-periodic-announcements`。在线文档：[《港股定期公告列表》](https://market.ft.tech/gateway/doc/p/cek5eg8i)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
 | 接口名称 | 港股定期公告列表（hk_periodic_announcements） |
-| 外部接口 | `GET /api/v2/market/data/announcements/hk-periodic-announcements` |
+| 外部接口 | `GET /api/v1/market/data/announcements/hk-periodic-announcements` |
 | 请求方式 | GET |
 | 适用场景 | 查询港股年报、中期/半年度报告、季度报告，可按股票、报告类型、关键词、日期筛选 |
 | 数据范围 | 港交所定期公告，2013-01-02 起 |

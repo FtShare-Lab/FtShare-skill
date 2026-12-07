@@ -50,7 +50,6 @@ description: 批量查询多个期货合约的历史 K 线（futures_kline_batch
 | amount | number | 成交额 |
 | vwap | number | 成交量加权均价 |
 | open_interest | number | 持仓量 |
-| dominant_contract | string / null | 主力合约；当前接口返回 `null` |
 | forward_factor | number / null | 前复权因子；当前接口返回 `null` |
 | backward_factor | number / null | 后复权因子；当前接口返回 `null` |
 

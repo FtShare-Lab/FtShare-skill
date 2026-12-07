@@ -10,7 +10,7 @@ from urllib.parse import parse_qs, urlparse
 import pytest
 
 HANDLER = Path(__file__).with_name("handler.py")
-REPORT_URL = "http://host/ftshare-stock-reports/stock-reports/0c0e4fcd-7a1f-4919-a806-4aa92a315b33/r2/80fad0f4.zip"
+REPORT_URL = "/stock-reports/0c0e4fcd-7a1f-4919-a806-4aa92a315b33/r2/80fad0f4.zip"
 
 
 def load_handler():
@@ -50,7 +50,7 @@ def test_list_query_contains_documented_params(monkeypatch, capsys):
     monkeypatch.setenv("FTSHARE_API_KEY", "test-key")
     monkeypatch.setattr(sys, "argv",
                         ["handler.py", "--start-date", "20261101", "--end-date", "20261203",
-                         "--stock-code", "000661.SZ", "--report-type", "stock"])
+                         "--stock-code", "000661.SZ"])
     monkeypatch.setattr(module, "safe_urlopen", opened)
     module.main()
 
@@ -60,7 +60,7 @@ def test_list_query_contains_documented_params(monkeypatch, capsys):
     assert query["start_date"] == ["20261101"]
     assert query["end_date"] == ["20261203"]
     assert query["stock_code"] == ["000661.SZ"]
-    assert query["report_type"] == ["stock"]
+    assert "report_type" not in query
     assert json.loads(capsys.readouterr().out)["data"]["records"][0]["report_id"] == "r1"
 
 
@@ -119,5 +119,32 @@ def test_list_requires_both_dates(monkeypatch):
 
 def test_zip_filename_falls_back_when_url_unrecognized():
     module = load_handler()
-    assert module._zip_filename("http://host/file.zip") == "report.zip"
+    assert module._zip_filename("/file.zip") == "report.zip"
     assert module._zip_filename(REPORT_URL) == "0c0e4fcd-7a1f-4919-a806-4aa92a315b33.zip"
+
+def test_all_forces_first_page(monkeypatch, capsys):
+    module = load_handler()
+    requested_pages = []
+
+    def opened(request, timeout=30):
+        page = int(parse_qs(urlparse(request.full_url).query)["page"][0])
+        requested_pages.append(page)
+        return Response({
+            "code": 200,
+            "message": "success",
+            "data": {"pageNum": page, "pageSize": 20, "total": 2, "pages": 2,
+                     "records": [{"report_id": f"r{page}"}]},
+        })
+
+    monkeypatch.setenv("FTSHARE_API_KEY", "test-key")
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["handler.py", "--start-date", "20261101", "--end-date", "20261203", "--all", "--page", "2"],
+    )
+    monkeypatch.setattr(module, "safe_urlopen", opened)
+    module.main()
+
+    assert requested_pages == [1, 2]
+    payload = json.loads(capsys.readouterr().out)
+    assert [row["report_id"] for row in payload["records"]] == ["r1", "r2"]

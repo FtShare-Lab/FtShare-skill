@@ -20,7 +20,7 @@ def safe_urlopen(request, timeout=30):
     return SAFE_URLOPENER.open(request, timeout=timeout)
 def main():
     key = _require_api_key(); parser = argparse.ArgumentParser(description='个股严重异常波动')
-    parser.add_argument("--ts_code")
+    parser.add_argument("--stock_code")
     parser.add_argument("--trade_date")
     parser.add_argument("--start_date")
     parser.add_argument("--end_date")
@@ -28,7 +28,7 @@ def main():
     parser.add_argument("--page_size")
     args = parser.parse_args()
     params = {}
-    if args.ts_code is not None: params["ts_code"] = args.ts_code
+    if args.stock_code is not None: params["stock_code"] = args.stock_code
     if args.trade_date is not None: params["trade_date"] = args.trade_date
     if args.start_date is not None: params["start_date"] = args.start_date
     if args.end_date is not None: params["end_date"] = args.end_date

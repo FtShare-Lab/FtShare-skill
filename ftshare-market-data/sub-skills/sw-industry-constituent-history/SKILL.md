@@ -19,7 +19,8 @@ description: "查询单个申万行业当前有效的成份股归属记录。可
 
 - 记录容器：`data.items`
 - 分页字段：`total`
-- 记录字段：`stockCode`、`stockName`、`inDate`、`outDate`、`swLevel1Code`、`swLevel1Name`、`swLevel2Code`、`swLevel2Name`、`swLevel3Code`、`swLevel3Name`
+- 记录字段：`stock_code`、`stock_name`、`in_date`、`out_date`、`sw_level1_code`、`sw_level1_name`、`sw_level2_code`、`sw_level2_name`、`sw_level3_code`、`sw_level3_name`
+- 当前有效记录的 `out_date` 为 `null`。
 
 ## 调用示例
 

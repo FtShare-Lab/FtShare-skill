@@ -50,22 +50,22 @@ def build_parser():
         epilog=(
             "查询模式：\n"
             "  1) 单日全市场：--trade-date 20261113\n"
-            "  2) 单票历史：  --ts-code 600036.SH --start-date 20250101 --end-date 20261116\n"
+            "  2) 单票历史：  --stock-code 600036.SH --start-date 20250101 --end-date 20261116\n"
             "\n"
             "注意事项：\n"
-            "  - 只传 --ts-code 不传区间时，仅返回该标的最新交易日 1 条；无数据标的返回空数组。\n"
+            "  - 只传 --stock-code 不传区间时，仅返回该标的最新交易日 1 条；无数据标的返回空数组。\n"
             "  - 历史数据起点为 2022-01-04；更早的 --start-date 会被静默截断（不报错）。\n"
             "  - 分页默认 page=1、page_size=50，最大 500；长区间必须翻页或加 --all。\n"
             "  - 非交易日（周末 / 节假日）--trade-date 返回 200 + 空数组。\n"
             "  - 北交所代码为 92xxxx（如 920002.BJ），旧 83xxxx / 43xxxx 返回空。\n"
             "\n"
             "示例：\n"
-            "  stk-premarket --ts-code 600036.SH --start-date 20250101 --end-date 20261116 --all\n"
+            "  stk-premarket --stock-code 600036.SH --start-date 20250101 --end-date 20261116 --all\n"
             "  stk-premarket --trade-date 20261113 --page-size 500\n"
         ),
     )
     parser.add_argument(
-        "--ts-code", "--ts_code", dest="ts_code", default=None,
+        "--stock-code", "--stock_code", dest="stock_code", default=None,
         help="标的代码，如 000001.SZ / 600519.SH。只传本参数时仅返回最新交易日 1 条，查历史须配合 --start-date/--end-date",
     )
     parser.add_argument(
@@ -74,11 +74,11 @@ def build_parser():
     )
     parser.add_argument(
         "--start-date", "--start_date", dest="start_date", default=None,
-        help="区间起始日 YYYYMMDD，必须与 --end-date 成对提供且配合 --ts-code；历史起点 2022-01-04",
+        help="区间起始日 YYYYMMDD，必须与 --end-date 成对提供且配合 --stock-code；历史起点 2022-01-04",
     )
     parser.add_argument(
         "--end-date", "--end_date", dest="end_date", default=None,
-        help="区间结束日 YYYYMMDD，必须与 --start-date 成对提供且配合 --ts-code",
+        help="区间结束日 YYYYMMDD，必须与 --start-date 成对提供且配合 --stock-code",
     )
     parser.add_argument(
         "--page", type=int, default=1,
@@ -131,12 +131,12 @@ def main():
     if args.trade_date is not None and args.start_date is not None:
         print("--trade-date 不能与 --start-date/--end-date 同时使用", file=sys.stderr)
         raise SystemExit(2)
-    if args.start_date is not None and args.ts_code is None:
-        print("--start-date/--end-date 需配合 --ts-code 使用", file=sys.stderr)
+    if args.start_date is not None and args.stock_code is None:
+        print("--start-date/--end-date 需配合 --stock-code 使用", file=sys.stderr)
         raise SystemExit(2)
 
     params = {}
-    for name in ("ts_code", "trade_date", "start_date", "end_date"):
+    for name in ("stock_code", "trade_date", "start_date", "end_date"):
         value = getattr(args, name)
         if value is not None:
             params[name] = value

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """解析后个股研报：列表查询 / 单篇预览 / 下载 ZIP 解析包。
 
-- 列表模式：按披露日期范围分页查询，可按股票代码、研报类型、download_url 筛选。
+- 列表模式：按披露日期范围分页查询，可按股票代码、download_url 筛选。
 - 预览模式：--preview 配合 --download-url，返回摘要、正文预览与解析包规模。
 - 下载模式：--download 配合 --download-url，落盘 {report_id}.zip。
 """
@@ -52,7 +52,7 @@ def safe_urlopen(req_or_url, timeout=30):
 
 def build_params(args):
     params = {"page": args.page, "page_size": args.page_size}
-    for name in ("stock_code", "start_date", "end_date", "report_type", "download_url"):
+    for name in ("stock_code", "start_date", "end_date", "download_url"):
         value = getattr(args, name)
         if value is not None:
             params[name] = value
@@ -139,7 +139,6 @@ def main():
     parser.add_argument("--stock-code", dest="stock_code", default=None, help="股票代码，支持裸六码、.SH/.SZ/.BJ 或长后缀")
     parser.add_argument("--start-date", dest="start_date", default=None, help="披露日期起点 YYYYMMDD（列表模式必填）")
     parser.add_argument("--end-date", dest="end_date", default=None, help="披露日期终点 YYYYMMDD，跨度不超过一年（列表模式必填）")
-    parser.add_argument("--report-type", dest="report_type", default=None, help="研报类型，当前只支持 stock")
     parser.add_argument("--download-url", dest="download_url", default=None,
                         help="解析包地址；列表模式为精确匹配筛选，预览/下载模式为定位参数")
     parser.add_argument("--page", type=int, default=1, help="页码，从 1 开始，默认 1")
@@ -175,18 +174,21 @@ def main():
 
     params = build_params(args)
     if args.fetch_all:
-        first = fetch_json(ENDPOINT, params)
-        data = first.get("data") or {}
-        records = list(data.get("records", []))
-        total_pages = data.get("pages") or 1
-        for page in range(2, total_pages + 1):
-            page_data = fetch_json(ENDPOINT, {**params, "page": page})
-            records.extend((page_data.get("data") or {}).get("records", []))
-        result = {
-            "records": records,
-            "pages": total_pages,
-            "total": data.get("total", len(records)),
-        }
+        first = fetch_json(ENDPOINT, {**params, "page": 1})
+        data = first.get("data")
+        if data is None:
+            result = first
+        else:
+            records = list(data.get("records", []))
+            total_pages = data.get("pages") or 1
+            for page in range(2, total_pages + 1):
+                page_data = fetch_json(ENDPOINT, {**params, "page": page})
+                records.extend((page_data.get("data") or {}).get("records", []))
+            result = {
+                "records": records,
+                "pages": total_pages,
+                "total": data.get("total", len(records)),
+            }
     else:
         result = fetch_json(ENDPOINT, params)
 

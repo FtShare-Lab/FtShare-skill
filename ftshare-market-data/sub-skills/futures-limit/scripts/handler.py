@@ -19,7 +19,7 @@ def safe_urlopen(request, timeout=30):
     return SAFE_URLOPENER.open(request, timeout=timeout)
 def main():
     key=_require_api_key(); parser=argparse.ArgumentParser(description='期货合约涨跌停价')
-    parser.add_argument("--ts-code", dest="ts_code")
+    parser.add_argument("--futures-code", dest="futures_code")
     parser.add_argument("--trade-date", dest="trade_date", type=int)
     parser.add_argument("--start-date", dest="start_date", type=int)
     parser.add_argument("--end-date", dest="end_date", type=int)

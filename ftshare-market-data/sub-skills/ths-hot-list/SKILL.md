@@ -22,7 +22,8 @@ description: "查询同花顺股票、ETF、债券、港股、美股、公募基
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`rank`、`name`、`hotValue`、`riseAndFall`
+- 记录字段：`rank`、`code`、`name`、`hot_value`（条件显示）、`rise_and_fall`
+- 公募基金榜的 `hot_value` 字段整体省略，不返回固定的 `null`；其他榜单可能返回数值或 `null`。
 
 ## 调用示例
 

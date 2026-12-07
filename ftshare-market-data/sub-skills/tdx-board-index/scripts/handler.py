@@ -20,7 +20,7 @@ def safe_urlopen(request, timeout=30):
     return SAFE_URLOPENER.open(request, timeout=timeout)
 def main():
     key = _require_api_key(); parser = argparse.ArgumentParser(description='通达信板块指数最新快照')
-    parser.add_argument("--ts_code")
+    parser.add_argument("--index_code")
     parser.add_argument("--board_name")
     parser.add_argument("--board_type")
     parser.add_argument("--board_type_code")
@@ -29,7 +29,7 @@ def main():
     parser.add_argument("--page_size")
     args = parser.parse_args()
     params = {}
-    if args.ts_code is not None: params["ts_code"] = args.ts_code
+    if args.index_code is not None: params["index_code"] = args.index_code
     if args.board_name is not None: params["board_name"] = args.board_name
     if args.board_type is not None: params["board_type"] = args.board_type
     if args.board_type_code is not None: params["board_type_code"] = args.board_type_code

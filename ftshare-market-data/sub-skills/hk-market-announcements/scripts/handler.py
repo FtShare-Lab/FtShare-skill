@@ -12,7 +12,7 @@ SAFE_URLOPENER = urllib.request.build_opener()
 
 BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://market.ft.tech/gateway").rstrip("/")
 _REQUEST_HEADERS = {"FTSHARE_API_KEY": os.environ["FTSHARE_API_KEY"], "Content-Type": "application/json"} if os.environ.get("FTSHARE_API_KEY") else {}
-ENDPOINT = "/api/v2/market/data/announcements/hk-market-announcements"
+ENDPOINT = "/api/v1/market/data/announcements/hk-market-announcements"
 DEFAULT_PAGE_SIZE = 20
 MAX_PAGE_SIZE = 500
 
@@ -91,18 +91,21 @@ def main():
 
     params = build_params(args)
     if args.fetch_all:
-        first = fetch_page(params)
-        data = first.get("data") or {}
-        records = list(data.get("records", []))
-        total_pages = data.get("pages") or 1
-        for page in range(2, total_pages + 1):
-            page_data = fetch_page({**params, "page": page})
-            records.extend((page_data.get("data") or {}).get("records", []))
-        result = {
-            "records": records,
-            "pages": total_pages,
-            "total": data.get("total", len(records)),
-        }
+        first = fetch_page({**params, "page": 1})
+        data = first.get("data")
+        if data is None:
+            result = first
+        else:
+            records = list(data.get("records", []))
+            total_pages = data.get("pages") or 1
+            for page in range(2, total_pages + 1):
+                page_data = fetch_page({**params, "page": page})
+                records.extend((page_data.get("data") or {}).get("records", []))
+            result = {
+                "records": records,
+                "pages": total_pages,
+                "total": data.get("total", len(records)),
+            }
     else:
         result = fetch_page(params)
 

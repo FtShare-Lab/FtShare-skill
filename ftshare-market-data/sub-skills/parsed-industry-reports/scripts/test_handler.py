@@ -9,7 +9,7 @@ from urllib.parse import parse_qs, urlparse
 import pytest
 
 HANDLER = Path(__file__).with_name("handler.py")
-REPORT_URL = "http://host/ftshare-industry-reports/industry-reports/8cbe24d8-d6fb-48eb-bd70-e7cd24cd31e6/r1/43256612.zip"
+REPORT_URL = "/industry-reports/8cbe24d8-d6fb-48eb-bd70-e7cd24cd31e6/r1/43256612.zip"
 
 
 def load_handler():
@@ -110,3 +110,30 @@ def test_preview_and_download_are_mutually_exclusive(monkeypatch):
     with pytest.raises(SystemExit) as excinfo:
         module.main()
     assert excinfo.value.code == 2
+
+def test_all_forces_first_page(monkeypatch, capsys):
+    module = load_handler()
+    requested_pages = []
+
+    def opened(request, timeout=30):
+        page = int(parse_qs(urlparse(request.full_url).query)["page"][0])
+        requested_pages.append(page)
+        return Response({
+            "code": 200,
+            "message": "success",
+            "data": {"pageNum": page, "pageSize": 20, "total": 2, "pages": 2,
+                     "records": [{"report_id": f"r{page}"}]},
+        })
+
+    monkeypatch.setenv("FTSHARE_API_KEY", "test-key")
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["handler.py", "--start-date", "20261101", "--end-date", "20261203", "--all", "--page", "2"],
+    )
+    monkeypatch.setattr(module, "safe_urlopen", opened)
+    module.main()
+
+    assert requested_pages == [1, 2]
+    payload = json.loads(capsys.readouterr().out)
+    assert [row["report_id"] for row in payload["records"]] == ["r1", "r2"]

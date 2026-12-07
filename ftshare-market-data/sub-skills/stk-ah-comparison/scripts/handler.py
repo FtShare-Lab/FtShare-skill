@@ -47,7 +47,7 @@ def fetch(params):
 def main():
     parser = argparse.ArgumentParser(description="查询 AH 股比价")
     parser.add_argument("--hk-code", dest="hk_code")
-    parser.add_argument("--ts-code", dest="ts_code")
+    parser.add_argument("--stock-code", dest="stock_code")
     parser.add_argument("--trade-date", dest="trade_date", type=int)
     parser.add_argument("--start-date", dest="start_date", type=int)
     parser.add_argument("--end-date", dest="end_date", type=int)
@@ -58,7 +58,7 @@ def main():
     if args.page < 1 or args.page_size < 1 or args.page_size > 1000:
         parser.error("page 须大于等于 1，page-size 须在 1～1000 之间")
     params = {k: v for k, v in vars(args).items() if k in {
-        "hk_code", "ts_code", "trade_date", "start_date", "end_date"
+        "hk_code", "stock_code", "trade_date", "start_date", "end_date"
     } and v is not None}
     if args.fetch_all:
         first = fetch({**params, "page": 1, "page_size": args.page_size})

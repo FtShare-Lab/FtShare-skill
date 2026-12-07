@@ -42,13 +42,13 @@ def fetch_page(page: int, page_size: int, **extra) -> dict:
 def main():
     parser = argparse.ArgumentParser(description="查询报告公告列表")
     parser.add_argument("--date", required=True, help="公告日期 YYYYMMDD 或 YYYY-MM-DD")
-    parser.add_argument("--sec_code", default=None, help="证券代码；不传返回当天全部证券公告")
+    parser.add_argument("--stock_code", default=None, help="证券代码；不传返回当天全部证券公告")
     parser.add_argument("--page", type=int, default=1, help="页码，从 1 开始，默认 1")
     parser.add_argument("--page_size", type=int, default=50, help="每页数量，默认 50，最大 200")
     parser.add_argument("--all", action="store_true", dest="fetch_all", help="自动翻页获取全量")
     args = parser.parse_args()
 
-    extra = dict(date=args.date, sec_code=args.sec_code)
+    extra = dict(date=args.date, stock_code=args.stock_code)
 
     if args.fetch_all:
         first = fetch_page(1, args.page_size, **extra)
