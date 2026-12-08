@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 263 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 267 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -322,3 +322,12 @@
 | `stock-announcements` | 公告列表 | `/api/v2/market/data/announcements/stock-announcements` | 查询 A 股公告列表，或按 url_hash 下载公告正文 PDF。用户问某只股票的公告、按日期查全市场公告、要公告原文 PDF 时使用。 | 基础版 | [公告列表](https://market.ft.tech/gateway/doc/pages/j61mozzt.md) |
 | `stock-prospectuses` | 招股书列表 | `/api/v2/market/data/announcements/stock-prospectuses` | 查询 A 股招股书及相关发行公告列表（stock_prospectuses，GET /api/v2/market/data/announc… | 免费版 | [招股书列表](https://market.ft.tech/gateway/doc/pages/xppnfsz6.md) |
 | `stock-reports` | 研报列表 | `/api/v2/market/data/report/stock-reports` | 查询 A 股研报列表。按 stock-code 查询个股历史，或按 type 与日期范围查询；page 和 page-size 必填。 | 基础版 | [研报列表](https://market.ft.tech/gateway/doc/pages/g7615auf.md) |
+
+## 暗盘数据（4）
+
+| 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
+|---|---|---|---|---|---|
+| `usdark-stock-candlesticks` | 暗盘历史日K线 | `/api/v1/market/data/usdark/stock-candlesticks` | 查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks，GET /api/v1/market/data/usd… | — | 暗盘历史日K线 |
+| `usdark-stock-intraday` | 暗盘分时 | `/api/v4/market/data/usdark/stock-intraday` | 查询单只暗盘标的分钟分时数据（usdark_stock_intraday，GET /api/v4/market/data/usdark/s… | — | 暗盘分时 |
+| `usdark-stock-minutes` | 暗盘历史分钟K线 | `/api/v2/market/data/usdark/stock_minutes` | 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes，GET /api/v2/market/data/usdark/… | — | 暗盘历史分钟K线 |
+| `usdark-symbols` | 暗盘标的列表 | `/api/v1/market/data/usdark/symbols` | 分页查询暗盘支持的 USDT 永续合约目录（usdark_symbols，GET /api/v1/market/data/usdark/s… | — | 暗盘标的列表 |

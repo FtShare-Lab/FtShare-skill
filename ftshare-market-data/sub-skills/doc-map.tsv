@@ -262,3 +262,7 @@ route	doc_title	doc_url	tier	category
 /api/v3/market/data/sector-knowledge/sectors	板块描述列表			股票数据
 /api/v3/market/data/sector-knowledge/search-options	板块知识检索选项			股票数据
 /api/v1/market/data/futures/dominant-mapping	期货主力合约映射			期货数据
+/api/v1/market/data/usdark/symbols	暗盘标的列表			暗盘数据
+/api/v4/market/data/usdark/stock-intraday	暗盘分时			暗盘数据
+/api/v1/market/data/usdark/stock-candlesticks	暗盘历史日K线			暗盘数据
+/api/v2/market/data/usdark/stock_minutes	暗盘历史分钟K线			暗盘数据

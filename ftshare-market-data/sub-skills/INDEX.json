@@ -2591,6 +2591,46 @@
       "description": "查询中国内地（cn）或香港（hk）市场在指定闭区间内的交易日列表。用户提到「交易日历」「A 股交易日」「港股交易日」「某区间内的交易日」「trading calendar」时使用。返回裸 JSON 对象（market/start_date/end_date/trade_dates），不使用通用 code/message/data 信封。"
     },
     {
+      "skill": "usdark-stock-candlesticks",
+      "route": "/api/v1/market/data/usdark/stock-candlesticks",
+      "doc_title": "暗盘历史日K线",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "暗盘数据",
+      "description": "查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks，GET /api/v1/market/data/usdark/stock-candlesticks）。用户问暗盘日 K、历史开高低收、日成交量或日成交额时使用。必填 --symbol、--interval-unit day、--until-ts-millis；可选 --since-ts-millis、--adjust-kind、--limit，原样输出日 K 数组。"
+    },
+    {
+      "skill": "usdark-stock-intraday",
+      "route": "/api/v4/market/data/usdark/stock-intraday",
+      "doc_title": "暗盘分时",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "暗盘数据",
+      "description": "查询单只暗盘标的分钟分时数据（usdark_stock_intraday，GET /api/v4/market/data/usdark/stock-intraday）。用户问暗盘分时走势、分钟价格、当日累计均价、累计成交量或累计成交额时使用。必填 --symbol，可选 --range、--days、--ts-ms；无分页，原样输出分时点数组。"
+    },
+    {
+      "skill": "usdark-stock-minutes",
+      "route": "/api/v2/market/data/usdark/stock_minutes",
+      "doc_title": "暗盘历史分钟K线",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "暗盘数据",
+      "description": "查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes，GET /api/v2/market/data/usdark/stock_minutes）。用户问暗盘 1/5/15/30/60 分钟 K 线、分钟开高低收、成交量或成交额时使用。必填 --symbol、--since-ts-millis、--until-ts-millis；可选 --interval-value、--adjust-kind、--limit，原样输出含 items 的分组数组。"
+    },
+    {
+      "skill": "usdark-symbols",
+      "route": "/api/v1/market/data/usdark/symbols",
+      "doc_title": "暗盘标的列表",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "暗盘数据",
+      "description": "分页查询暗盘支持的 USDT 永续合约目录（usdark_symbols，GET /api/v1/market/data/usdark/symbols）。用户问暗盘有哪些标的、按市场筛选暗盘标的、按代码前缀搜索，或查询标的上线日期与首末分钟行情时间时使用。支持 --page、--page-size、--market、--q 与 --all 自动翻页。"
+    },
+    {
       "skill": "wallstreetcn-financial-calendar",
       "route": "/api/v1/market/data/finance/financial-calendar/wallstreetcn",
       "doc_title": "华尔街见闻财经日历",
