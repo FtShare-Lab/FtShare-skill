@@ -5,7 +5,7 @@ description: 查询股票复权因子。支持 --symbol、--trade-date、--start
 
 # 股票复权因子
 
-接口：`GET /api/v1/market/data/stock-adjust-factor`。在线文档：[《股票复权因子》](https://market.ft.tech/gateway/doc/pages/1eu6rgc8.md)
+接口：`GET /api/v1/market/data/stock-adjust-factor`。在线文档：[《股票复权因子》](https://ftai.chat/ftshare-gateway/doc/pages/1eu6rgc8.md)
 
 查询股票复权因子。支持 --symbol、--trade-date、--start-date、--end-date、--page、--page-size。接口：GET /api/v1/market/data/stock-adjust-factor。
 

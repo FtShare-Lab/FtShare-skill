@@ -5,7 +5,7 @@ description: Get China PPI monthly data (中国 PPI 工业品出厂价格指数 
 
 # 中国经济 - PPI（月度）
 
-接口：`GET /api/v1/market/data/economic/china-ppi`。在线文档：[《PPI》](https://market.ft.tech/gateway/doc/pages/n6lijleg.md)
+接口：`GET /api/v1/market/data/economic/china-ppi`。在线文档：[《PPI》](https://ftai.chat/ftshare-gateway/doc/pages/n6lijleg.md)
 
 ## 1. 接口描述
 

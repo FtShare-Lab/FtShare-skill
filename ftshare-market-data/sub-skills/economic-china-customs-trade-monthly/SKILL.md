@@ -5,7 +5,7 @@ description: Get China customs import/export monthly data (海关进出口 月�
 
 # 中国经济 - 海关进出口（月度）
 
-接口：`GET /api/v1/market/data/economic/china-customs-trade`。在线文档：[《进出口》](https://market.ft.tech/gateway/doc/pages/n6bu5izh.md)
+接口：`GET /api/v1/market/data/economic/china-customs-trade`。在线文档：[《进出口》](https://ftai.chat/ftshare-gateway/doc/pages/n6bu5izh.md)
 
 ## 1. 接口描述
 

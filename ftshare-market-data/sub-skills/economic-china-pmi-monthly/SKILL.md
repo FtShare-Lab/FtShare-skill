@@ -5,7 +5,7 @@ description: Get China PMI monthly data (中国 PMI 月度). Use when user asks 
 
 # 中国经济 - PMI（月度）
 
-接口：`GET /api/v1/market/data/economic/china-pmi`。在线文档：[《PMI》](https://market.ft.tech/gateway/doc/pages/s4xvqnu0.md)
+接口：`GET /api/v1/market/data/economic/china-pmi`。在线文档：[《PMI》](https://ftai.chat/ftshare-gateway/doc/pages/s4xvqnu0.md)
 
 ## 1. 接口描述
 

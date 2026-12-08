@@ -5,7 +5,7 @@ description: "查询深交所可转债协议成交公开信息。可用参数：
 
 # 深交所可转债协议成交
 
-接口：`GET /api/v1/market/data/convertible-bond/szse/negotiated-trades`。在线文档：[《深交所可转债协议成交》](https://market.ft.tech/gateway/doc/pages/s3qatfk2.md)
+接口：`GET /api/v1/market/data/convertible-bond/szse/negotiated-trades`。在线文档：[《深交所可转债协议成交》](https://ftai.chat/ftshare-gateway/doc/pages/s3qatfk2.md)
 
 外部接口：`GET /api/v1/market/data/convertible-bond/szse/negotiated-trades`。
 

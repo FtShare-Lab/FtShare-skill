@@ -5,7 +5,7 @@ description: "查询单个申万行业的日频估值/资金/量价指标时间�
 
 # 申万行业日度指标
 
-接口：GET `/api/v1/market/data/sw-industry/daily-metrics`。参数和响应以 [《申万行业日度指标》](https://market.ft.tech/gateway/doc/pages/9p19gdz0.md) 为准。
+接口：GET `/api/v1/market/data/sw-industry/daily-metrics`。参数和响应以 [《申万行业日度指标》](https://ftai.chat/ftshare-gateway/doc/pages/9p19gdz0.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

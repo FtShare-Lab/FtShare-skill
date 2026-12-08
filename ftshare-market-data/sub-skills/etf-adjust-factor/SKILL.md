@@ -5,7 +5,7 @@ description: 查询 ETF 复权因子。支持 --symbol、--trade-date 或带 sym
 
 # ETF复权因子
 
-接口：`GET /api/v1/market/data/etf-adjust-factor`。在线文档：[《ETF复权因子》](https://market.ft.tech/gateway/doc/pages/wj8y3my9.md)
+接口：`GET /api/v1/market/data/etf-adjust-factor`。在线文档：[《ETF复权因子》](https://ftai.chat/ftshare-gateway/doc/pages/wj8y3my9.md)
 
 查询 ETF 复权因子。支持 --symbol、--trade-date 或带 symbol 的 --start-date/--end-date 区间查询，以及 --page/--page-size。接口：GET /api/v1/market/data/etf-adjust-factor。
 

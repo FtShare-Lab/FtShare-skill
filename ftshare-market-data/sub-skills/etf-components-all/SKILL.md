@@ -5,7 +5,7 @@ description: 查询全部或单只 ETF 成份列表。可选 --symbol；不传�
 
 # ETF成份列表
 
-接口：`GET /api/v2/market/data/etf-components-all`。在线文档：[《ETF成份列表》](https://market.ft.tech/gateway/doc/pages/cksew5iy.md)
+接口：`GET /api/v2/market/data/etf-components-all`。在线文档：[《ETF成份列表》](https://ftai.chat/ftshare-gateway/doc/pages/cksew5iy.md)
 
 查询全部或单只 ETF 成份列表。可选 --symbol；不传返回全部 ETF。接口：GET /api/v2/market/data/etf-components-all。
 

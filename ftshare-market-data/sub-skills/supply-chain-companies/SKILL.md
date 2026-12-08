@@ -5,7 +5,7 @@ description: "查询指定 A 股公司的上游或下游行业及其公司候选
 
 # 供应链公司候选
 
-接口：GET `/api/v3/market/data/supply-chain/company-supply-chain-companies`。参数和响应以 [《供应链公司候选》](https://market.ft.tech/gateway/doc/pages/jhcd4x3y.md) 为准。
+接口：GET `/api/v3/market/data/supply-chain/company-supply-chain-companies`。参数和响应以 [《供应链公司候选》](https://ftai.chat/ftshare-gateway/doc/pages/jhcd4x3y.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

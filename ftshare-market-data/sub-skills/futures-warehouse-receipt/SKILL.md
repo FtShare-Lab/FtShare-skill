@@ -5,7 +5,7 @@ description: "查询商品期货交易所发布的仓单日报明细。接口：
 
 # 期货仓单日报
 
-接口：`GET /api/v1/market/data/futures/fut-wsr`。在线文档：[《期货仓单日报》](https://market.ft.tech/gateway/doc/pages/btn0gr4b.md)
+接口：`GET /api/v1/market/data/futures/fut-wsr`。在线文档：[《期货仓单日报》](https://ftai.chat/ftshare-gateway/doc/pages/btn0gr4b.md)
 
 外部接口：`GET /api/v1/market/data/futures/fut-wsr`。
 

@@ -5,7 +5,7 @@ description: 单只指数历史日/周/月/年 K 线 GET 接口（market.ft.tech
 
 # 指数 K 线 - 查询单只指数 K 线（index-candlesticks）
 
-接口：`GET /api/v1/market/data/index-candlesticks`。在线文档：[《指数K线》](https://market.ft.tech/gateway/doc/pages/gr2q0bjx.md)
+接口：`GET /api/v1/market/data/index-candlesticks`。在线文档：[《指数K线》](https://ftai.chat/ftshare-gateway/doc/pages/gr2q0bjx.md)
 
 ## 1. 接口描述
 

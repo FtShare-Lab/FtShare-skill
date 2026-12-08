@@ -5,7 +5,7 @@ description: "获取市场涨跌分布的日内分时序列。接口：GET /api/
 
 # 市场涨跌分布分时
 
-接口：GET `/api/v2/market/data/market-distribution-intraday`。参数和响应以 [《市场涨跌分布分时》](https://market.ft.tech/gateway/doc/pages/c8hl03ku.md) 为准。
+接口：GET `/api/v2/market/data/market-distribution-intraday`。参数和响应以 [《市场涨跌分布分时》](https://ftai.chat/ftshare-gateway/doc/pages/c8hl03ku.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

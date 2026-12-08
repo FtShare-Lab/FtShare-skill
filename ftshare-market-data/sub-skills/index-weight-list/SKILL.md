@@ -5,7 +5,7 @@ description: 分页查询指数成份权重明细（market.ft.tech）。必填 i
 
 # 分页查询指数权重列表（index-weight-list）
 
-接口：`GET /api/v1/market/data/index/index_weight`。在线文档：[《指数权重列表》](https://market.ft.tech/gateway/doc/pages/xym4pwjo.md)
+接口：`GET /api/v1/market/data/index/index_weight`。在线文档：[《指数权重列表》](https://ftai.chat/ftshare-gateway/doc/pages/xym4pwjo.md)
 
 ## 1. 接口描述
 

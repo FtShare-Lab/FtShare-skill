@@ -5,7 +5,7 @@ description: Get China LPR (Loan Prime Rate) monthly data (LPR 贷款市场报�
 
 # 中国经济 - LPR 贷款市场报价利率（月度）
 
-接口：`GET /api/v1/market/data/economic/china-lpr`。在线文档：[《LPR》](https://market.ft.tech/gateway/doc/pages/wg95club.md)
+接口：`GET /api/v1/market/data/economic/china-lpr`。在线文档：[《LPR》](https://ftai.chat/ftshare-gateway/doc/pages/wg95club.md)
 
 ## 1. 接口描述
 

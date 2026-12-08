@@ -5,7 +5,7 @@ description: 查询董监高减持排行。可选 --time-range（1m/3m/6m/1y/2y�
 
 # 董监高减持排名
 
-接口：`GET /api/v2/market/data/holder/stock-ggmx-sell-ranking`。在线文档：[《董监高减持排名》](https://market.ft.tech/gateway/doc/pages/sqg80974.md)
+接口：`GET /api/v2/market/data/holder/stock-ggmx-sell-ranking`。在线文档：[《董监高减持排名》](https://ftai.chat/ftshare-gateway/doc/pages/sqg80974.md)
 
 查询董监高减持排行。可选 --time-range（1m/3m/6m/1y/2y）、--page、--page-size。接口：GET /api/v2/market/data/holder/stock-ggmx-sell-ranking。
 

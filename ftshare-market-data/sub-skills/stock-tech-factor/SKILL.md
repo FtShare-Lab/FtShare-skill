@@ -85,7 +85,7 @@ python <RUN_PY> stock-tech-factor --symbol 000001.SZ
 | volume             | 量价：`turnover_rate`、`turnover_rate_f`、`volume_ratio`、EMV、MFI、OBV、VR       |
 | sentiment          | 情绪：`updays`、`downdays`、`topdays`、`lowdays`，以及 BRAR、CR、PSY             |
 
-完整字段清单（共 183 个）以在线文档 [《股票技术面因子》](https://market.ft.tech/gateway/doc/pages/6dkil79o.md) 为准。
+完整字段清单（共 183 个）以在线文档 [《股票技术面因子》](https://ftai.chat/ftshare-gateway/doc/pages/6dkil79o.md) 为准。
 
 ## 注意事项
 

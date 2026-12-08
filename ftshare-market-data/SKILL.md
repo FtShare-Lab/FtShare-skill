@@ -87,7 +87,7 @@ python <RUN_PY> periodic-reports --url-hash 37801609...68090432 --output ./repor
 
 ## 能力范围
 
-接口详细参数、响应字段和限制以对应子目录的 `SKILL.md` 及其链接的在线文档为准（文档首页：`https://market.ft.tech/gateway/doc/`）。
+接口详细参数、响应字段和限制以对应子目录的 `SKILL.md` 及其链接的在线文档为准（文档首页：`https://ftai.chat/ftshare-gateway/doc/`）。
 
 ## 子技能索引与路由
 

@@ -5,7 +5,7 @@ description: "按日期范围查询中债收益率曲线日度数据。接口：
 
 # 中债收益率曲线日度
 
-接口：GET `/api/v1/market/data/chinabond-yield-daily`。参数和响应以 [《中债收益率曲线日度》](https://market.ft.tech/gateway/doc/pages/fubopatp.md) 为准。
+接口：GET `/api/v1/market/data/chinabond-yield-daily`。参数和响应以 [《中债收益率曲线日度》](https://ftai.chat/ftshare-gateway/doc/pages/fubopatp.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

@@ -5,7 +5,7 @@ description: "查询全市场或单个交易所的行情快照，返回市场状
 
 # 市场行情快照
 
-接口：GET `/api/v1/market/data/daec/market/snapshot`。参数和响应以 [《市场行情快照》](https://market.ft.tech/gateway/doc/pages/6fn39pnw.md) 为准。
+接口：GET `/api/v1/market/data/daec/market/snapshot`。参数和响应以 [《市场行情快照》](https://ftai.chat/ftshare-gateway/doc/pages/6fn39pnw.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

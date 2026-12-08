@@ -5,7 +5,7 @@ description: Get China CPI monthly data (居民消费价格指数 月度). Use w
 
 # 中国经济 - 居民消费价格指数（月度）
 
-接口：`GET /api/v1/market/data/economic/china-cpi`。在线文档：[《CPI》](https://market.ft.tech/gateway/doc/pages/0v982m8z.md)
+接口：`GET /api/v1/market/data/economic/china-cpi`。在线文档：[《CPI》](https://ftai.chat/ftshare-gateway/doc/pages/0v982m8z.md)
 
 ## 1. 接口描述
 

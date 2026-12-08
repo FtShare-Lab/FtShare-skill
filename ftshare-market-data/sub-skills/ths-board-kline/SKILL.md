@@ -5,7 +5,7 @@ description: "获取单个同花顺板块的历史日 K 线（开高低收 + 成
 
 # 同花顺板块K线
 
-接口：GET `/api/v1/market/data/ths-board-kline`。参数和响应以 [《同花顺板块K线》](https://market.ft.tech/gateway/doc/pages/ck1zehfw.md) 为准。
+接口：GET `/api/v1/market/data/ths-board-kline`。参数和响应以 [《同花顺板块K线》](https://ftai.chat/ftshare-gateway/doc/pages/ck1zehfw.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

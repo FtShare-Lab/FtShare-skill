@@ -5,7 +5,7 @@ description: Get China retail sales of consumer goods monthly data (社会消费
 
 # 中国经济 - 社会消费品零售总额（月度）
 
-接口：`GET /api/v1/market/data/economic/china-retail-sales`。在线文档：[《社零》](https://market.ft.tech/gateway/doc/pages/hped3tpp.md)
+接口：`GET /api/v1/market/data/economic/china-retail-sales`。在线文档：[《社零》](https://ftai.chat/ftshare-gateway/doc/pages/hped3tpp.md)
 
 ## 1. 接口描述
 

@@ -38,7 +38,7 @@ python <RUN_PY> fund-share-single-fund-paginated --fund_code 000001 --stati_perd
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金份额》](https://market.ft.tech/gateway/doc/pages/0vi7kat2.md)。
+JSON 对象或数组，结构见 [《基金份额》](https://ftai.chat/ftshare-gateway/doc/pages/0vi7kat2.md)。
 
 ## 注意事项
 

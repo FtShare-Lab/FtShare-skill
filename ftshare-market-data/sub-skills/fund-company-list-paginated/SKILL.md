@@ -35,7 +35,7 @@ python <RUN_PY> fund-company-list-paginated --fund_company 华夏基金 --page 1
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金公司》](https://market.ft.tech/gateway/doc/pages/iuy3vkyw.md)。
+JSON 对象或数组，结构见 [《基金公司》](https://ftai.chat/ftshare-gateway/doc/pages/iuy3vkyw.md)。
 
 ## 注意事项
 

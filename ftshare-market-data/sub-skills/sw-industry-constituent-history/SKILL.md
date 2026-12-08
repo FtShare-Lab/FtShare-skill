@@ -5,7 +5,7 @@ description: "查询单个申万行业当前有效的成份股归属记录。可
 
 # 申万行业成份股历史
 
-接口：GET `/api/v1/market/data/sw-industry/constituent-history`。参数和响应以 [《申万行业成份股历史》](https://market.ft.tech/gateway/doc/pages/os0w8opk.md) 为准。
+接口：GET `/api/v1/market/data/sw-industry/constituent-history`。参数和响应以 [《申万行业成份股历史》](https://ftai.chat/ftshare-gateway/doc/pages/os0w8opk.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

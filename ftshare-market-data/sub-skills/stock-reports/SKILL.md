@@ -5,7 +5,7 @@ description: 查询 A 股研报列表。按 stock-code 查询个股历史，或�
 
 # 研报列表
 
-接口：`GET /api/v2/market/data/report/stock-reports`。在线文档：[《研报列表》](https://market.ft.tech/gateway/doc/pages/g7615auf.md)
+接口：`GET /api/v2/market/data/report/stock-reports`。在线文档：[《研报列表》](https://ftai.chat/ftshare-gateway/doc/pages/g7615auf.md)
 
 外部接口：`GET /api/v2/market/data/report/stock-reports`。
 

@@ -5,7 +5,7 @@ description: "查询期货主要品种的周成交量、成交额、持仓量和
 
 # 期货主要品种交易周报
 
-接口：`GET /api/v1/market/data/futures/fut-weekly-detail`。在线文档：[《期货主要品种交易周报》](https://market.ft.tech/gateway/doc/pages/wao8q91z.md)
+接口：`GET /api/v1/market/data/futures/fut-weekly-detail`。在线文档：[《期货主要品种交易周报》](https://ftai.chat/ftshare-gateway/doc/pages/wao8q91z.md)
 
 外部接口：`GET /api/v1/market/data/futures/fut-weekly-detail`。
 

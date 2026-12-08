@@ -5,7 +5,7 @@ description: "查询交易所重点提示证券及提示有效期间。接口：
 
 # 交易所重点提示证券
 
-接口：GET `/api/v2/market/data/stk-alert-broker`。参数和响应以 [《交易所重点提示证券》](https://market.ft.tech/gateway/doc/pages/pp359u6x.md) 为准。
+接口：GET `/api/v2/market/data/stk-alert-broker`。参数和响应以 [《交易所重点提示证券》](https://ftai.chat/ftshare-gateway/doc/pages/pp359u6x.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

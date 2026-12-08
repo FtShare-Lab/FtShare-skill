@@ -5,7 +5,7 @@ description: 查询恒生系列指数成份股权重（HSI 恒生指数 / HSCEI 
 
 # 查询恒生系列指数成份股权重
 
-接口：`GET /api/v1/market/data/hk/hsi-daily-weight`。在线文档：[《恒生指数每日权重》](https://market.ft.tech/gateway/doc/pages/99ty9ak0.md)
+接口：`GET /api/v1/market/data/hk/hsi-daily-weight`。在线文档：[《恒生指数每日权重》](https://ftai.chat/ftshare-gateway/doc/pages/99ty9ak0.md)
 
 ## 接口说明
 

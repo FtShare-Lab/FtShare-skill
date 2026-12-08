@@ -5,7 +5,7 @@ description: "查询 A 股个股严重异常波动记录，返回证券、市场
 
 # 个股严重异常波动
 
-接口：GET `/api/v2/market/data/stk-surv`。参数和响应以 [《个股严重异常波动》](https://market.ft.tech/gateway/doc/pages/hflud05f.md) 为准。
+接口：GET `/api/v2/market/data/stk-surv`。参数和响应以 [《个股严重异常波动》](https://ftai.chat/ftshare-gateway/doc/pages/hflud05f.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

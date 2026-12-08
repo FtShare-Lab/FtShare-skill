@@ -5,7 +5,7 @@ description: 查询、预览与下载已解析入库的 A 股个股研报（stoc
 
 # 解析后个股研报
 
-接口：`GET /api/v3/market/data/stock-reports`（列表）、`/preview`（预览）、`/download`（下载）。在线文档：[《解析后个股研报》](https://market.ft.tech/gateway/doc/p/md67yfpo)
+接口：`GET /api/v3/market/data/stock-reports`（列表）、`/preview`（预览）、`/download`（下载）。在线文档：[《解析后个股研报》](https://ftai.chat/ftshare-gateway/doc/p/md67yfpo)
 
 ## 1. 接口描述
 

@@ -5,7 +5,7 @@ description: Get China reserve requirement ratio monthly data (存款准备金�
 
 # 中国经济 - 存款准备金率（月度）
 
-接口：`GET /api/v1/market/data/economic/china-reserve-ratio`。在线文档：[《存款准备金率》](https://market.ft.tech/gateway/doc/pages/cl9tjf4p.md)
+接口：`GET /api/v1/market/data/economic/china-reserve-ratio`。在线文档：[《存款准备金率》](https://ftai.chat/ftshare-gateway/doc/pages/cl9tjf4p.md)
 
 ## 1. 接口描述
 

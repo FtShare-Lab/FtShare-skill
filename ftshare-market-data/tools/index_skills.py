@@ -58,7 +58,7 @@ def load_doc_map() -> dict[str, dict]:
             result[route] = {
                 "title": (row.get("doc_title") or "").strip(),
                 "url": url,
-                "md": f"https://market.ft.tech/gateway/doc/pages/{slug}.md" if slug else "",
+                "md": f"https://ftai.chat/ftshare-gateway/doc/pages/{slug}.md" if slug else "",
                 "tier": (row.get("tier") or "").strip(),
                 "category": (row.get("category") or "").strip(),
             }

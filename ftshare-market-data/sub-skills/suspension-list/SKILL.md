@@ -5,7 +5,7 @@ description: 查询停牌股票列表。可选 --trade-date。接口：GET /api/
 
 # 停牌列表
 
-接口：`GET /api/v1/market/data/suspension-list`。在线文档：[《停牌列表》](https://market.ft.tech/gateway/doc/pages/e42u4fqk.md)
+接口：`GET /api/v1/market/data/suspension-list`。在线文档：[《停牌列表》](https://ftai.chat/ftshare-gateway/doc/pages/e42u4fqk.md)
 
 查询停牌股票列表。可选 --trade-date。接口：GET /api/v1/market/data/suspension-list。
 

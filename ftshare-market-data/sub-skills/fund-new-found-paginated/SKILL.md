@@ -37,7 +37,7 @@ python <RUN_PY> fund-new-found-paginated --fund_type 混合型 --page 1 --page_s
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金新发》](https://market.ft.tech/gateway/doc/pages/nfbnt3tz.md)。
+JSON 对象或数组，结构见 [《基金新发》](https://ftai.chat/ftshare-gateway/doc/pages/nfbnt3tz.md)。
 
 ## 注意事项
 

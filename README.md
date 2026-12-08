@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ftai.chat/ftshare"><strong>FTShare 官网</strong></a>
-  · <a href="https://ftai.chat/me/profile">获取 API Key</a>
+  <a href="https://ftai.chat/"><strong>FTShare 官网</strong></a>
+  · <a href="https://ftai.chat/api-keys">获取 API Key</a>
   · <a href="#快速开始">快速开始</a>
   · <a href="https://github.com/FTShare-Lab/FTShare-skill/issues">问题反馈</a>
 </p>
@@ -34,7 +34,7 @@
 FTShare Skill 是 FTShare 面向 Agent 运行时提供的金融数据接入方式。将 `ftshare-market-data` 加载到 Claude Code、Codex、OpenClaw 等运行时后，用户可以直接用自然语言提出数据问题，由 Agent 完成接口选择、参数组织和结果读取。
 
 <p align="center">
-  <a href="https://ftai.chat/ftshare"><img src="./docs/assets/readme/ftshare-website.png" width="100%" alt="FTShare 官网横幅，展示金融数据服务及 SDK、MCP、Skills 接入入口"></a>
+  <a href="https://ftai.chat/"><img src="./docs/assets/readme/ftshare-website.png" width="100%" alt="FtShare 官网首页，展示 FtShare 与 FtAi 双产品入口及金融数据能力"></a>
 </p>
 
 <p align="center"><sub>FTShare 官网。点击图片进入产品与套餐页面。</sub></p>
@@ -65,7 +65,7 @@ npx skills add FTShare-Lab/FTShare-skill
 
 ### 2. 配置 API Key
 
-登录 [FTShare 账号中心](https://ftai.chat/me/profile) 获取 API Key，然后设置环境变量：
+登录 [FTShare 账号中心](https://ftai.chat/api-keys) 获取 API Key，然后设置环境变量：
 
 ```bash
 export FTSHARE_API_KEY="YOUR_FTSHARE_API_KEY"
@@ -158,7 +158,7 @@ python3 <SKILL_DIR>/run.py
 
 最新接口、参数、字段、数据权限和更新状态，请查看：
 
-**[FTShare 最新数据接口文档](https://market.ft.tech/gateway/doc)**
+**[FTShare 最新数据接口文档](https://ftai.chat/ftshare-gateway/doc)**
 
 仓库内每个子 Skill 的说明位于：
 
@@ -207,8 +207,8 @@ FTShare-skill/
 ## 社区与反馈
 
 - 使用问题与功能建议：[GitHub Issues](https://github.com/FTShare-Lab/FTShare-skill/issues)
-- 正式产品与套餐：[FTShare](https://ftai.chat/ftshare)
-- API Key 管理：[账号中心](https://ftai.chat/me/profile)
+- 正式产品与套餐：[FTShare](https://ftai.chat/)
+- API Key 管理：[账号中心](https://ftai.chat/api-keys)
 - Python SDK：[FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk)
 - MCP 接入：[FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP)
 

@@ -34,7 +34,7 @@ python <RUN_PY> fund-risk-level-single-fund --fund_code 000001 --history
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金风险等级》](https://market.ft.tech/gateway/doc/pages/ws3whvws.md)。
+JSON 对象或数组，结构见 [《基金风险等级》](https://ftai.chat/ftshare-gateway/doc/pages/ws3whvws.md)。
 
 ## 注意事项
 

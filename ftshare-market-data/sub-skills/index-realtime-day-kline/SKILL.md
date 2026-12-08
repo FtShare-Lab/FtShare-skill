@@ -5,7 +5,7 @@ description: 查询指数当前交易日实时日 K 线。必填 --symbols，按
 
 # 指数实时日K线
 
-接口：`GET /api/v4/market/data/index-realtime-day-kline`。在线文档：[《指数实时日K线》](https://market.ft.tech/gateway/doc/pages/g4mvoo8c.md)
+接口：`GET /api/v4/market/data/index-realtime-day-kline`。在线文档：[《指数实时日K线》](https://ftai.chat/ftshare-gateway/doc/pages/g4mvoo8c.md)
 
 查询指数当前交易日实时日 K 线。必填 `--symbols`，CLI 按空格分隔；接口侧以逗号分隔发送（如 `000300.CSI,000905.CSI`），也兼容旧的 JSON 字符串数组格式，支持 `.SH`/`.XSHG`、`.SZ`/`.XSHE`、`.BJ`/`.BJSE`、`.CSI` 后缀和可推断市场的六码裸代码。接口：GET /api/v4/market/data/index-realtime-day-kline。
 

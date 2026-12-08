@@ -5,7 +5,7 @@ description: 查询单个期货合约的历史分钟 K 线（futures_minutes_sin
 
 # 期货历史分钟K线单合约
 
-接口：`GET /api/v2/market/data/futures_minutes/single`。在线文档：[《期货历史分钟K线单合约》](https://market.ft.tech/gateway/doc/pages/1r54drig.md)
+接口：`GET /api/v2/market/data/futures_minutes/single`。在线文档：[《期货历史分钟K线单合约》](https://ftai.chat/ftshare-gateway/doc/pages/1r54drig.md)
 
 查询单个期货合约的历史分钟 K 线。必填 `--symbol`、`--start`、`--end`；`--interval` 默认 `1min`，`--limit` 默认 500（范围 1～10000）。
 

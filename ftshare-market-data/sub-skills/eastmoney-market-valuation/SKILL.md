@@ -5,7 +5,7 @@ description: "查询东财市场日估值。当用户需要查询 A 股主要市
 
 # 查询东财市场日估值
 
-接口：`GET /api/v1/market/data/eastmoney-market-valuation`。在线文档：[《东方财富市场估值》](https://market.ft.tech/gateway/doc/pages/t4ewt2c8.md)
+接口：`GET /api/v1/market/data/eastmoney-market-valuation`。在线文档：[《东方财富市场估值》](https://ftai.chat/ftshare-gateway/doc/pages/t4ewt2c8.md)
 
 ## 接口说明
 

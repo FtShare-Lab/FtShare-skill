@@ -5,7 +5,7 @@ description: "查询 A 股单票机构持仓详细信息。接口：GET /api/v2/
 
 # 机构持股明细
 
-接口：GET `/api/v2/market/data/share/stock-institution-holdings-detail`。参数和响应以 [《机构持股明细》](https://market.ft.tech/gateway/doc/pages/ov1vnlsg.md) 为准。
+接口：GET `/api/v2/market/data/share/stock-institution-holdings-detail`。参数和响应以 [《机构持股明细》](https://ftai.chat/ftshare-gateway/doc/pages/ov1vnlsg.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

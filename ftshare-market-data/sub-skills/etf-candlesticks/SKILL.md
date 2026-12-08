@@ -5,7 +5,7 @@ description: 单只 ETF 历史日/周/月/年 K 线 GET 接口（market.ft.tech�
 
 # ETF K 线 - 查询单只 ETF 历史 K 线（etf-candlesticks）
 
-接口：`GET /api/v1/market/data/etf-candlesticks`。在线文档：[《ETFK线》](https://market.ft.tech/gateway/doc/pages/c3s30whl.md)
+接口：`GET /api/v1/market/data/etf-candlesticks`。在线文档：[《ETFK线》](https://ftai.chat/ftshare-gateway/doc/pages/c3s30whl.md)
 
 ## 1. 接口描述
 

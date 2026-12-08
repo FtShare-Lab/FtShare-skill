@@ -5,7 +5,7 @@ description: "查询期货合约每日结算价、手续费和保证金参数。
 
 # 期货每日结算参数
 
-接口：`GET /api/v1/market/data/futures/fut-settle`。在线文档：[《期货每日结算参数》](https://market.ft.tech/gateway/doc/pages/hvux2jh0.md)
+接口：`GET /api/v1/market/data/futures/fut-settle`。在线文档：[《期货每日结算参数》](https://ftai.chat/ftshare-gateway/doc/pages/hvux2jh0.md)
 
 外部接口：`GET /api/v1/market/data/futures/fut-settle`。
 

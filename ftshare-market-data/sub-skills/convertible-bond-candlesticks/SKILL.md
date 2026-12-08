@@ -5,7 +5,7 @@ description: 单只可转债历史日/周/月/年 K 线（convertible_bond_candl
 
 # 可转债历史K线 - 查询单只可转债日/周/月/年 K 线（convertible_bond_candlesticks）
 
-接口：`GET /api/v1/market/data/convertible-bond-candlesticks`。在线文档：[《可转债历史K线》](https://market.ft.tech/gateway/doc/pages/g1c884ww.md)
+接口：`GET /api/v1/market/data/convertible-bond-candlesticks`。在线文档：[《可转债历史K线》](https://ftai.chat/ftshare-gateway/doc/pages/g1c884ww.md)
 
 ## 1. 接口描述
 

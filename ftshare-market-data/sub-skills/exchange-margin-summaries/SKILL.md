@@ -5,7 +5,7 @@ description: "查询交易所融资融券汇总日度数据。用户询问沪深
 
 # 交易所融资融券汇总日度
 
-接口：`GET /api/v1/market/data/exchange-margin-summaries`。在线文档：[《交易所融资融券汇总日度》](https://market.ft.tech/gateway/doc/pages/1gb9y7b9.md)
+接口：`GET /api/v1/market/data/exchange-margin-summaries`。在线文档：[《交易所融资融券汇总日度》](https://ftai.chat/ftshare-gateway/doc/pages/1gb9y7b9.md)
 
 外部接口：`GET /api/v1/market/data/exchange-margin-summaries`
 

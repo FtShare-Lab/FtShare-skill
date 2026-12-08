@@ -5,7 +5,7 @@ description: "查询东财概念板块列表。当用户需要查询东财概念
 
 # 查询东财概念板块列表
 
-接口：`GET /api/v1/market/data/eastmoney-concept-boards`。在线文档：[《东方财富概念板块》](https://market.ft.tech/gateway/doc/pages/i21jsfx7.md)
+接口：`GET /api/v1/market/data/eastmoney-concept-boards`。在线文档：[《东方财富概念板块》](https://ftai.chat/ftshare-gateway/doc/pages/i21jsfx7.md)
 
 ## 接口说明
 

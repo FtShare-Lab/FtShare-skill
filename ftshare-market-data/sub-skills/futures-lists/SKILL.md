@@ -5,7 +5,7 @@ description: "查询指定交易日的期货合约列表，包括合约代码、
 
 # 中国期货列表
 
-接口：`GET /api/v1/market/data/futures/futures-lists`。在线文档：[《中国期货列表》](https://market.ft.tech/gateway/doc/pages/rffbd7ih.md)
+接口：`GET /api/v1/market/data/futures/futures-lists`。在线文档：[《中国期货列表》](https://ftai.chat/ftshare-gateway/doc/pages/rffbd7ih.md)
 
 外部接口：`GET /api/v1/market/data/futures/futures-lists`。
 

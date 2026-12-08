@@ -5,7 +5,7 @@ description: 查询、预览与下载已解析入库的行业研报（industry_r
 
 # 解析后行业研报
 
-接口：`GET /api/v3/market/data/industry-reports`（列表）、`/preview`（预览）、`/download`（下载）。在线文档：[《解析后行业研报》](https://market.ft.tech/gateway/doc/p/gpmyqo4l)
+接口：`GET /api/v3/market/data/industry-reports`（列表）、`/preview`（预览）、`/download`（下载）。在线文档：[《解析后行业研报》](https://ftai.chat/ftshare-gateway/doc/p/gpmyqo4l)
 
 ## 1. 接口描述
 

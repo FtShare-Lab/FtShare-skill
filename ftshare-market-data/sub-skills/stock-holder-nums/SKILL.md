@@ -5,7 +5,7 @@ description: "查询 A 股股东人数。当用户需要获取 A 股股东人数
 
 # 查询 A 股股东人数
 
-接口：`GET /api/v1/market/data/holder/stock-holder-nums`。在线文档：[《股东人数》](https://market.ft.tech/gateway/doc/pages/oecit8qn.md)
+接口：`GET /api/v1/market/data/holder/stock-holder-nums`。在线文档：[《股东人数》](https://ftai.chat/ftshare-gateway/doc/pages/oecit8qn.md)
 
 ## 接口说明
 

@@ -37,7 +37,7 @@ python <RUN_PY> fund-fee-single-fund-paginated --fund_code 000001 --charge_type 
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金费率》](https://market.ft.tech/gateway/doc/pages/gnzc5tcq.md)。
+JSON 对象或数组，结构见 [《基金费率》](https://ftai.chat/ftshare-gateway/doc/pages/gnzc5tcq.md)。
 
 ## 注意事项
 

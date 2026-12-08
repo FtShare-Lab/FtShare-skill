@@ -5,7 +5,7 @@ description: "查询东财个股日估值。当用户需要查询全部 A 股个
 
 # 查询东财个股日估值
 
-接口：`GET /api/v1/market/data/eastmoney-stock-valuation`。在线文档：[《东方财富个股估值》](https://market.ft.tech/gateway/doc/pages/z885d6r1.md)
+接口：`GET /api/v1/market/data/eastmoney-stock-valuation`。在线文档：[《东方财富个股估值》](https://ftai.chat/ftshare-gateway/doc/pages/z885d6r1.md)
 
 ## 接口说明
 

@@ -5,7 +5,7 @@ description: Get China industrial added value growth monthly data (工业增加�
 
 # 中国经济 - 工业增加值（月度）
 
-接口：`GET /api/v1/market/data/economic/china-industrial-added-value`。在线文档：[《工业增加值》](https://market.ft.tech/gateway/doc/pages/2tsc1z6m.md)
+接口：`GET /api/v1/market/data/economic/china-industrial-added-value`。在线文档：[《工业增加值》](https://ftai.chat/ftshare-gateway/doc/pages/2tsc1z6m.md)
 
 ## 1. 接口描述
 

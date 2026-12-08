@@ -5,7 +5,7 @@ description: "按互联互通方向和交易通道查询沪股通、深股通、
 
 # 互联互通成份
 
-接口：GET `/api/v1/market/data/stock-connect-members`。参数和响应以 [《互联互通成份》](https://market.ft.tech/gateway/doc/pages/vu1fxtpg.md) 为准。
+接口：GET `/api/v1/market/data/stock-connect-members`。参数和响应以 [《互联互通成份》](https://ftai.chat/ftshare-gateway/doc/pages/vu1fxtpg.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

@@ -5,7 +5,7 @@ description: "获取 A 股分红记录（派息、送股、转增）分页视图
 
 # 股票分红记录
 
-接口：GET `/api/v1/market/data/stock-dividends`。参数和响应以 [《股票分红记录》](https://market.ft.tech/gateway/doc/pages/0fxhla7v.md) 为准。
+接口：GET `/api/v1/market/data/stock-dividends`。参数和响应以 [《股票分红记录》](https://ftai.chat/ftshare-gateway/doc/pages/0fxhla7v.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

@@ -5,7 +5,7 @@ description: "查询指定行业的上游或下游相邻行业名称。可用参
 
 # 供应链一跳关系
 
-接口：GET `/api/v3/market/data/supply-chain/subindustry-supply-chain`。参数和响应以 [《供应链一跳关系》](https://market.ft.tech/gateway/doc/pages/6q0txaos.md) 为准。
+接口：GET `/api/v3/market/data/supply-chain/subindustry-supply-chain`。参数和响应以 [《供应链一跳关系》](https://ftai.chat/ftshare-gateway/doc/pages/6q0txaos.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

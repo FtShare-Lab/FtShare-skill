@@ -5,7 +5,7 @@ description: Get income statement (利润表) for all stocks in a specific repor
 
 # 查询单报告期全市场利润表（分页）
 
-接口：`GET /api/v1/market/data/finance/income`。在线文档：[《A股利润表》](https://market.ft.tech/gateway/doc/pages/dv3kxyb2.md)
+接口：`GET /api/v1/market/data/finance/income`。在线文档：[《A股利润表》](https://ftai.chat/ftshare-gateway/doc/pages/dv3kxyb2.md)
 
 ## 接口说明
 

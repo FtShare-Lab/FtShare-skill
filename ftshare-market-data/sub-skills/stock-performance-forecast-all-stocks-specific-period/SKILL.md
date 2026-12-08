@@ -5,7 +5,7 @@ description: Get performance forecast (业绩预告) for all stocks in a specifi
 
 # 查询指定报告期全市场业绩预告（分页）
 
-接口：`GET /api/v1/market/data/finance/stock-performance-forecast`。在线文档：[《业绩预告》](https://market.ft.tech/gateway/doc/pages/zl1f9z4u.md)
+接口：`GET /api/v1/market/data/finance/stock-performance-forecast`。在线文档：[《业绩预告》](https://ftai.chat/ftshare-gateway/doc/pages/zl1f9z4u.md)
 
 ## 参数
 

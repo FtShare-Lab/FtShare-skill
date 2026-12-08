@@ -5,7 +5,7 @@ description: 指数历史分钟行情。必填 --symbol；可选日期和分页�
 
 # 指数历史分钟行情
 
-接口：`GET /api/v2/market/data/index_minutes`。在线文档：[《指数历史分钟行情》](https://market.ft.tech/gateway/doc/pages/ls85mq5n.md)
+接口：`GET /api/v2/market/data/index_minutes`。在线文档：[《指数历史分钟行情》](https://ftai.chat/ftshare-gateway/doc/pages/ls85mq5n.md)
 
 外部接口：`GET /api/v2/market/data/index_minutes`。
 

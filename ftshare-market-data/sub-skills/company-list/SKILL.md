@@ -5,7 +5,7 @@ description: 查询公司列表。可选 --page、--page-size。接口：GET /ap
 
 # 公司列表
 
-接口：`GET /api/v1/market/data/company-list`。在线文档：[《公司列表》](https://market.ft.tech/gateway/doc/pages/92awt2dx.md)
+接口：`GET /api/v1/market/data/company-list`。在线文档：[《公司列表》](https://ftai.chat/ftshare-gateway/doc/pages/92awt2dx.md)
 
 查询公司列表。可选 --page、--page-size。接口：GET /api/v1/market/data/company-list。
 

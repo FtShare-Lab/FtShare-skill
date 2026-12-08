@@ -5,7 +5,7 @@ description: "获取指定交易日的全部 ETF 盘前信息（申赎单位、�
 
 # ETF盘前数据
 
-接口：GET `/api/v2/market/data/etf-pre-data`。参数和响应以 [《ETF盘前数据》](https://market.ft.tech/gateway/doc/pages/gzgewm9p.md) 为准。
+接口：GET `/api/v2/market/data/etf-pre-data`。参数和响应以 [《ETF盘前数据》](https://ftai.chat/ftshare-gateway/doc/pages/gzgewm9p.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

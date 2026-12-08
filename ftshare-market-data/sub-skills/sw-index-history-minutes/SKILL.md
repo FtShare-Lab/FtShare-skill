@@ -5,7 +5,7 @@ description: "按指数代码与日期区间查询申万指数的一分钟 K 线
 
 # 申万指数历史分钟 K 线
 
-接口：`GET /api/v1/market/data/sw-index/history-minutes`。必填 `--index-code`、`--start-date`、`--end-date`；可选 `--page` 和 `--page-size`（最大 200），支持 `--all` 自动翻页。在线文档：[《申万指数历史分钟K线》](https://market.ft.tech/gateway/doc/pages/vltgbxfw.md)
+接口：`GET /api/v1/market/data/sw-index/history-minutes`。必填 `--index-code`、`--start-date`、`--end-date`；可选 `--page` 和 `--page-size`（最大 200），支持 `--all` 自动翻页。在线文档：[《申万指数历史分钟K线》](https://ftai.chat/ftshare-gateway/doc/pages/vltgbxfw.md)
 
 ```bash
 python <RUN_PY> sw-index-history-minutes --index-code 801001 --start-date 20260811 --end-date 20260811 --page 1 --page-size 50

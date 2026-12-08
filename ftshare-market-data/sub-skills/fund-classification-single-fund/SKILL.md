@@ -34,7 +34,7 @@ python <RUN_PY> fund-classification-single-fund --fund_code 000001 --classify_st
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金分类》](https://market.ft.tech/gateway/doc/pages/j00607zo.md)。
+JSON 对象或数组，结构见 [《基金分类》](https://ftai.chat/ftshare-gateway/doc/pages/j00607zo.md)。
 
 ## 注意事项
 

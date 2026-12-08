@@ -49,7 +49,7 @@ python <RUN_PY> stock-realtime-minute-kline --symbols 600519.SH 000001.SZ
 python <RUN_PY> hk-candlesticks --trade-code 00700.HK --interval-unit day --until-date 2026-03-24
 ```
 
-`<RUN_PY>` 是本目录下 `run.py` 的绝对路径。当前子 skill 仅对应《FTShare 四档套餐全量接口表》及其在线文档（`https://market.ft.tech/gateway/doc/`）；已下线、未发布和暂不支持的接口不在范围内。
+`<RUN_PY>` 是本目录下 `run.py` 的绝对路径。当前子 skill 仅对应《FTShare 四档套餐全量接口表》及其在线文档（`https://ftai.chat/ftshare-gateway/doc/`）；已下线、未发布和暂不支持的接口不在范围内。
 
 ```json
 {
@@ -123,7 +123,7 @@ python run.py stock-ipos --all
 
 ## 能力总览
 
-子 skill 按股票、ETF、指数、基金、可转债、期货、港股、板块、资金流、财务、公司治理、新闻公告研报和宏观经济等领域组织。每个接口的参数、响应字段和限制见对应子目录的 `SKILL.md`，以及其中链接的在线文档（<https://market.ft.tech/gateway/doc/>）。
+子 skill 按股票、ETF、指数、基金、可转债、期货、港股、板块、资金流、财务、公司治理、新闻公告研报和宏观经济等领域组织。每个接口的参数、响应字段和限制见对应子目录的 `SKILL.md`，以及其中链接的在线文档（<https://ftai.chat/ftshare-gateway/doc/>）。
 
 
 <!-- BEGIN: skills-table -->

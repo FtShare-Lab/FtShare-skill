@@ -5,7 +5,7 @@ description: "查询个股涨跌停事件 3 秒级时间线。可用参数：--s
 
 # 涨跌停事件时间线
 
-接口：GET `/api/v2/market/data/limit-event-timeline-3s`。参数和响应以 [《涨跌停事件时间线》](https://market.ft.tech/gateway/doc/pages/wykygobl.md) 为准。
+接口：GET `/api/v2/market/data/limit-event-timeline-3s`。参数和响应以 [《涨跌停事件时间线》](https://ftai.chat/ftshare-gateway/doc/pages/wykygobl.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

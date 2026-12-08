@@ -5,7 +5,7 @@ description: "查询东财美股历史日 K 线。当用户需要查询东财美
 
 # 查询东财美股历史 OHLC
 
-接口：`GET /api/v1/market/data/eastmoney-us-stock-daily-ohlc`。在线文档：[《东方财富美股日OHLC》](https://market.ft.tech/gateway/doc/pages/q4fuvuxi.md)
+接口：`GET /api/v1/market/data/eastmoney-us-stock-daily-ohlc`。在线文档：[《东方财富美股日OHLC》](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md)
 
 ## 接口说明
 

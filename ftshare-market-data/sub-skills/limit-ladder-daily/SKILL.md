@@ -5,7 +5,7 @@ description: 查询指定交易日的 A 股连板天梯明细（limit_ladder_dai
 
 # 连板天梯明细
 
-接口：`GET /api/v1/market/data/limit-ladder/daily`。在线文档：[《连板天梯明细》](https://market.ft.tech/gateway/doc/p/a1ewki79)
+接口：`GET /api/v1/market/data/limit-ladder/daily`。在线文档：[《连板天梯明细》](https://ftai.chat/ftshare-gateway/doc/p/a1ewki79)
 
 ## 1. 接口描述
 

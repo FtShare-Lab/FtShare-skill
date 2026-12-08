@@ -5,7 +5,7 @@ description: 查询 A/H 股比价、涨跌幅和溢价率。用户询问港股�
 
 # AH 股对比
 
-接口：`GET /api/v1/market/data/hk/stk-ah-comparison`。可按 `--hk-code`、`--stock-code`、`--trade-date` 或日期区间 `--start-date`/`--end-date` 过滤；日期区间最多 30 个自然日。分页参数为 `--page`（默认 1）和 `--page-size`（默认 50，最大 1000），支持 `--all` 自动翻页。在线文档：[《AH股对比》](https://market.ft.tech/gateway/doc/pages/8fr77co1.md)
+接口：`GET /api/v1/market/data/hk/stk-ah-comparison`。可按 `--hk-code`、`--stock-code`、`--trade-date` 或日期区间 `--start-date`/`--end-date` 过滤；日期区间最多 30 个自然日。分页参数为 `--page`（默认 1）和 `--page-size`（默认 50，最大 1000），支持 `--all` 自动翻页。在线文档：[《AH股对比》](https://ftai.chat/ftshare-gateway/doc/pages/8fr77co1.md)
 
 ```bash
 python <RUN_PY> stk-ah-comparison --hk-code 00038.HK --trade-date 20260918 --page 1 --page-size 20

@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ftai.chat/ftshare"><strong>FTShare</strong></a>
-  · <a href="https://ftai.chat/me/profile">Get an API key</a>
+  <a href="https://ftai.chat/"><strong>FTShare</strong></a>
+  · <a href="https://ftai.chat/api-keys">Get an API key</a>
   · <a href="#get-started">Get started</a>
   · <a href="https://github.com/FTShare-Lab/FTShare-skill/issues">Issues</a>
 </p>
@@ -34,7 +34,7 @@
 FTShare Skill is FTShare's financial-data access method for agent runtimes. Load `ftshare-market-data` into Claude Code, Codex, OpenClaw, or another compatible runtime, then ask data questions in natural language. The agent handles interface selection, parameter construction, and result reading.
 
 <p align="center">
-  <a href="https://ftai.chat/ftshare"><img src="./docs/assets/readme/ftshare-website.png" width="100%" alt="FTShare product banner showing SDK, MCP, and Skills access"></a>
+  <a href="https://ftai.chat/"><img src="./docs/assets/readme/ftshare-website.png" width="100%" alt="FtShare homepage showing the FtShare and FtAi product entry points"></a>
 </p>
 
 <p align="center"><sub>FTShare's public product page is currently in Chinese. Click the image to open it.</sub></p>
@@ -64,7 +64,7 @@ See the [skills CLI docs](https://github.com/vercel-labs/skills#supported-agents
 
 ### 2. Configure the API key
 
-Get an API key from the [FTShare account center](https://ftai.chat/me/profile), then set:
+Get an API key from the [FTShare account center](https://ftai.chat/api-keys), then set:
 
 ```bash
 export FTSHARE_API_KEY="YOUR_FTSHARE_API_KEY"
@@ -156,7 +156,7 @@ The A-share section includes capital flows, financial statements, reference data
 
 For current interfaces, parameters, fields, entitlements, and update status, use:
 
-**[Latest FTShare data documentation](https://market.ft.tech/gateway/doc)**
+**[Latest FTShare data documentation](https://ftai.chat/ftshare-gateway/doc)**
 
 Each repository sub-skill documents its own contract at:
 
@@ -205,8 +205,8 @@ Contributions for new data sub-skills, interface adapters, tests, and documentat
 ## Community and support
 
 - Questions and feature requests: [GitHub Issues](https://github.com/FTShare-Lab/FTShare-skill/issues)
-- Product and plans: [FTShare](https://ftai.chat/ftshare)
-- API key management: [Account center](https://ftai.chat/me/profile)
+- Product and plans: [FTShare](https://ftai.chat/)
+- API key management: [Account center](https://ftai.chat/api-keys)
 - Python SDK: [FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk)
 - MCP: [FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP)
 

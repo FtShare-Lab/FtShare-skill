@@ -5,7 +5,7 @@ description: 查询指定交易日的市场情绪汇总（market_sentiment，GET
 
 # 市场情绪
 
-接口：`GET /api/v1/market/data/market-sentiment`。在线文档：[《市场情绪》](https://market.ft.tech/gateway/doc/p/9g43i6ex)
+接口：`GET /api/v1/market/data/market-sentiment`。在线文档：[《市场情绪》](https://ftai.chat/ftshare-gateway/doc/p/9g43i6ex)
 
 ## 1. 接口描述
 

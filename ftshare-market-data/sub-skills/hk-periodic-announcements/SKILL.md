@@ -5,7 +5,7 @@ description: 查询港股定期公告列表，覆盖年报、中期/半年度报
 
 # 港股定期公告列表
 
-接口：`GET /api/v1/market/data/announcements/hk-periodic-announcements`。在线文档：[《港股定期公告列表》](https://market.ft.tech/gateway/doc/p/cek5eg8i)
+接口：`GET /api/v1/market/data/announcements/hk-periodic-announcements`。在线文档：[《港股定期公告列表》](https://ftai.chat/ftshare-gateway/doc/p/cek5eg8i)
 
 ## 1. 接口描述
 

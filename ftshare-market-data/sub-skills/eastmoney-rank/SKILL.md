@@ -5,7 +5,7 @@ description: "查询东方财富股票排行榜最新一期快照。可用参数
 
 # 东方财富股票排名
 
-接口：GET `/api/v1/market/data/eastmoney-rank`。参数和响应以 [《东方财富股票排名》](https://market.ft.tech/gateway/doc/pages/178klizp.md) 为准。
+接口：GET `/api/v1/market/data/eastmoney-rank`。参数和响应以 [《东方财富股票排名》](https://ftai.chat/ftshare-gateway/doc/pages/178klizp.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

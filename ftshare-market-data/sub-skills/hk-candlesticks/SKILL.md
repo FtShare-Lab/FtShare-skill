@@ -5,7 +5,7 @@ description: 按港股代码查询日/月/季/年 K 线。用户问港股 K 线�
 
 # 查询港股 K 线（hk-candlesticks）
 
-接口：`GET /api/v2/market/data/hk/hk-candlesticks`。在线文档：[《港股K线》](https://market.ft.tech/gateway/doc/pages/k4v3vd8x.md)
+接口：`GET /api/v2/market/data/hk/hk-candlesticks`。在线文档：[《港股K线》](https://ftai.chat/ftshare-gateway/doc/pages/k4v3vd8x.md)
 
 > 口径提醒：
 > - `until_date` 为必填；若**不传 `since_date`**，返回的是该标的**最早**一段数据（实测 00700.HK 从 2010-01-04 开始），不是最近数据。取最新区间请同时传 `since_date`。

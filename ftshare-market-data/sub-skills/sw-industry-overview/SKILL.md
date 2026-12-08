@@ -5,7 +5,7 @@ description: "按交易日查询申万行业全部层级（一、二、三级行
 
 # 申万行业总览
 
-接口：GET `/api/v1/market/data/sw-industry/overview`。参数和响应以 [《申万行业总览》](https://market.ft.tech/gateway/doc/pages/x1q1shn7.md) 为准。
+接口：GET `/api/v1/market/data/sw-industry/overview`。参数和响应以 [《申万行业总览》](https://ftai.chat/ftshare-gateway/doc/pages/x1q1shn7.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 
