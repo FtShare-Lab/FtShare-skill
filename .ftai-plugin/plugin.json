@@ -6,8 +6,8 @@
   "author": {
     "name": "FtShare Lab"
   },
-  "homepage": "https://github.com/FTShare-Lab/FTShare-skill",
-  "repository": "https://github.com/FTShare-Lab/FTShare-skill",
+  "homepage": "https://github.com/FtShare-Lab/FtShare-skill",
+  "repository": "https://github.com/FtShare-Lab/FtShare-skill",
   "license": "MIT",
   "skills": [
     "./ftshare-market-data"

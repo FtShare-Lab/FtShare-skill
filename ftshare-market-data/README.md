@@ -26,13 +26,13 @@ Claude Code / Codex / OpenClaw   # Agent 运行时加载本 Skill
 本目录已包含标准 Skill 描述文件 `SKILL.md`（带 `name` / `description` frontmatter），推荐使用 [`skills`](https://github.com/vercel-labs/skills) CLI 安装：
 
 ```bash
-npx skills add FTShare-Lab/FTShare-skill
+npx skills add FtShare-Lab/FtShare-skill
 ```
 
 CLI 会自动检测本机 Agent（Claude Code、Codex、OpenCode、OpenClaw、Cursor 等），并把本目录完整安装到对应的 skills 路径。非交互安装示例：
 
 ```bash
-npx skills add FTShare-Lab/FTShare-skill --skill ftshare-market-data -g -a claude-code -y
+npx skills add FtShare-Lab/FtShare-skill --skill ftshare-market-data -g -a claude-code -y
 ```
 
 也可以手动把本目录放进 Agent 的 skills 路径，例如 Claude Code 项目级 `.claude/skills/ftshare-market-data/` 或用户级 `~/.claude/skills/ftshare-market-data/`。

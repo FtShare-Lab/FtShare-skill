@@ -8,10 +8,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Agent_Skill-ftshare--market--data-3563E9" alt="ftshare-market-data Agent Skill">
-  <a href="https://skills.sh/FTShare-Lab/FTShare-skill"><img src="https://skills.sh/b/FTShare-Lab/FTShare-skill" alt="skills.sh"></a>
+  <a href="https://skills.sh/FtShare-Lab/FtShare-skill"><img src="https://skills.sh/b/FtShare-Lab/FtShare-skill" alt="skills.sh"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-111827" alt="Python 3.9 or later">
   <img src="https://img.shields.io/badge/dependencies-standard_library_only-667085" alt="Python standard library only">
-  <a href="https://github.com/FTShare-Lab/FTShare-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-667085" alt="MIT License"></a>
+  <a href="https://github.com/FtShare-Lab/FtShare-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-667085" alt="MIT License"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
   <a href="https://ftai.chat/"><strong>FtShare</strong></a>
   · <a href="https://ftai.chat/api-keys">Get an API key</a>
   · <a href="#get-started">Get started</a>
-  · <a href="https://github.com/FTShare-Lab/FTShare-skill/issues">Issues</a>
+  · <a href="https://github.com/FtShare-Lab/FtShare-skill/issues">Issues</a>
 </p>
 
 > [!IMPORTANT]
@@ -46,7 +46,7 @@ Requirements: Node.js (for `npx`) to install, and Python 3.9+ (standard library 
 ### 1. Install the Skill
 
 ```bash
-npx skills add FTShare-Lab/FTShare-skill
+npx skills add FtShare-Lab/FtShare-skill
 ```
 
 The [`skills`](https://github.com/vercel-labs/skills) CLI detects the agents installed on your machine and interactively asks for the install scope (project / user) and target agents.
@@ -82,8 +82,8 @@ npx skills remove ftshare-market-data
 ### Manual install (without npx)
 
 ```bash
-git clone https://github.com/FTShare-Lab/FTShare-skill.git
-cp -r FTShare-skill/ftshare-market-data ~/.claude/skills/ # or another agent runtime's Skill directory
+git clone https://github.com/FtShare-Lab/FtShare-skill.git
+cp -r FtShare-skill/ftshare-market-data ~/.claude/skills/ # or another agent runtime's Skill directory
 ```
 
 Place the complete `ftshare-market-data` directory in your agent runtime's Skill directory.
@@ -142,8 +142,8 @@ python3 <SKILL_DIR>/run.py
 
 | Access method | Best for | Interaction | Repository |
 |---|---|---|---|
-| **Python SDK** | Python apps, data analysis, quantitative research | pandas `DataFrame`, Python rows, raw JSON | [FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk) |
-| **MCP** | MCP-compatible AI clients and agents | Standard MCP tools and structured results | [FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP) |
+| **Python SDK** | Python apps, data analysis, quantitative research | pandas `DataFrame`, Python rows, raw JSON | [FtShare-python-sdk](https://github.com/FtShare-Lab/FtShare-python-sdk) |
+| **MCP** | MCP-compatible AI clients and agents | Standard MCP tools and structured results | [FtShare-MCP](https://github.com/FtShare-Lab/FtShare-MCP) |
 | **Skill** | Agent runtimes such as Claude Code, Codex, and OpenClaw | Natural-language routing to data interfaces | This repository |
 
 All three connect to the same FtShare financial-data service. Use the SDK for direct Python programming, MCP for standard AI-client tools, and Skill when an agent should select interfaces from a natural-language request.
@@ -184,7 +184,7 @@ ftshare-market-data/sub-skills/<sub-skill-name>/SKILL.md
 ## Project structure
 
 ```text
-FTShare-skill/
+FtShare-skill/
 ├── README.md
 ├── README_EN.md
 └── ftshare-market-data/
@@ -204,11 +204,11 @@ Contributions for new data sub-skills, interface adapters, tests, and documentat
 
 ## Community and support
 
-- Questions and feature requests: [GitHub Issues](https://github.com/FTShare-Lab/FTShare-skill/issues)
+- Questions and feature requests: [GitHub Issues](https://github.com/FtShare-Lab/FtShare-skill/issues)
 - Product and plans: [FtShare](https://ftai.chat/)
 - API key management: [Account center](https://ftai.chat/api-keys)
-- Python SDK: [FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk)
-- MCP: [FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP)
+- Python SDK: [FtShare-python-sdk](https://github.com/FtShare-Lab/FtShare-python-sdk)
+- MCP: [FtShare-MCP](https://github.com/FtShare-Lab/FtShare-MCP)
 
 ### Join the FtShare community
 

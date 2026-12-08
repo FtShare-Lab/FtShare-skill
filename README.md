@@ -8,10 +8,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Agent_Skill-ftshare--market--data-3563E9" alt="ftshare-market-data Agent Skill">
-  <a href="https://skills.sh/FTShare-Lab/FTShare-skill"><img src="https://skills.sh/b/FTShare-Lab/FTShare-skill" alt="skills.sh"></a>
+  <a href="https://skills.sh/FtShare-Lab/FtShare-skill"><img src="https://skills.sh/b/FtShare-Lab/FtShare-skill" alt="skills.sh"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-111827" alt="Python 3.9 or later">
   <img src="https://img.shields.io/badge/dependencies-standard_library_only-667085" alt="Python standard library only">
-  <a href="https://github.com/FTShare-Lab/FTShare-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-667085" alt="MIT License"></a>
+  <a href="https://github.com/FtShare-Lab/FtShare-skill/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-667085" alt="MIT License"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
   <a href="https://ftai.chat/"><strong>FtShare 官网</strong></a>
   · <a href="https://ftai.chat/api-keys">获取 API Key</a>
   · <a href="#快速开始">快速开始</a>
-  · <a href="https://github.com/FTShare-Lab/FTShare-skill/issues">问题反馈</a>
+  · <a href="https://github.com/FtShare-Lab/FtShare-skill/issues">问题反馈</a>
 </p>
 
 > [!IMPORTANT]
@@ -46,7 +46,7 @@ FtShare Skill 是 FtShare 面向 Agent 运行时提供的金融数据接入方�
 ### 1. 安装 Skill
 
 ```bash
-npx skills add FTShare-Lab/FTShare-skill
+npx skills add FtShare-Lab/FtShare-skill
 ```
 
 [`skills`](https://github.com/vercel-labs/skills) CLI 会自动检测本机已安装的 Agent，并以交互方式询问安装范围（项目级 / 用户级）和目标 Agent。
@@ -83,8 +83,8 @@ npx skills remove ftshare-market-data
 ### 手动安装（不使用 npx）
 
 ```bash
-git clone https://github.com/FTShare-Lab/FTShare-skill.git
-cp -r FTShare-skill/ftshare-market-data ~/.claude/skills/ # 或其它 Agent 运行时的 Skill 目录
+git clone https://github.com/FtShare-Lab/FtShare-skill.git
+cp -r FtShare-skill/ftshare-market-data ~/.claude/skills/ # 或其它 Agent 运行时的 Skill 目录
 ```
 
 将完整的 `ftshare-market-data` 目录放入 Agent 运行时的 Skill 目录即可。
@@ -144,8 +144,8 @@ python3 <SKILL_DIR>/run.py
 
 | 接入方式 | 适合场景 | 调用形态 | 仓库 |
 |---|---|---|---|
-| **Python SDK** | Python 程序、数据分析、量化研究 | pandas `DataFrame`、Python rows、原始 JSON | [FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk) |
-| **MCP** | 支持 MCP 的 AI 客户端与 Agent | 标准 MCP 工具、结构化结果 | [FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP) |
+| **Python SDK** | Python 程序、数据分析、量化研究 | pandas `DataFrame`、Python rows、原始 JSON | [FtShare-python-sdk](https://github.com/FtShare-Lab/FtShare-python-sdk) |
+| **MCP** | 支持 MCP 的 AI 客户端与 Agent | 标准 MCP 工具、结构化结果 | [FtShare-MCP](https://github.com/FtShare-Lab/FtShare-MCP) |
 | **Skill** | Claude Code、Codex、OpenClaw 等 Agent 运行时 | 自然语言到数据接口的路由 | 当前仓库 |
 
 三种方式连接同一套 FtShare 金融数据服务。需要在 Python 程序中稳定调用时使用 SDK；需要标准 MCP 工具时使用 MCP；需要 Agent 根据问题自动选择数据接口时使用 Skill。
@@ -186,7 +186,7 @@ ftshare-market-data/sub-skills/<子 Skill 名称>/SKILL.md
 ## 项目结构
 
 ```text
-FTShare-skill/
+FtShare-skill/
 ├── README.md
 ├── README_EN.md
 └── ftshare-market-data/
@@ -206,11 +206,11 @@ FTShare-skill/
 
 ## 社区与反馈
 
-- 使用问题与功能建议：[GitHub Issues](https://github.com/FTShare-Lab/FTShare-skill/issues)
+- 使用问题与功能建议：[GitHub Issues](https://github.com/FtShare-Lab/FtShare-skill/issues)
 - 正式产品与套餐：[FtShare](https://ftai.chat/)
 - API Key 管理：[账号中心](https://ftai.chat/api-keys)
-- Python SDK：[FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk)
-- MCP 接入：[FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP)
+- Python SDK：[FtShare-python-sdk](https://github.com/FtShare-Lab/FtShare-python-sdk)
+- MCP 接入：[FtShare-MCP](https://github.com/FtShare-Lab/FtShare-MCP)
 
 ### 加入 FtShare 社区交流群
 
