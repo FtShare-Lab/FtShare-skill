@@ -7,10 +7,10 @@
 
 ## 在 ftshare 生态中的位置
 
-`ftshare-market-data` 处于 ftshare 生态的数据 Skill 层。它连接 FTShare 数据服务 `market.ft.tech`，为投研任务、MCP 工具和 Agent 应用提供结构化、可直接调用的行情、财报和宏观数据。
+`ftshare-market-data` 处于 ftshare 生态的数据 Skill 层。它连接 FtShare 数据服务 `market.ft.tech`，为投研任务、MCP 工具和 Agent 应用提供结构化、可直接调用的行情、财报和宏观数据。
 
 ```text
-FTShare 数据服务 (market.ft.tech)
+FtShare 数据服务 (market.ft.tech)
     ↓  HTTP GET（Python 标准库 urllib）
 ftshare-market-data        # run.py 统一路由 + sub-skills 目录中的实际子 skill
     ↓
@@ -49,7 +49,7 @@ python <RUN_PY> stock-realtime-minute-kline --symbols 600519.SH 000001.SZ
 python <RUN_PY> hk-candlesticks --trade-code 00700.HK --interval-unit day --until-date 2026-03-24
 ```
 
-`<RUN_PY>` 是本目录下 `run.py` 的绝对路径。当前子 skill 仅对应《FTShare 四档套餐全量接口表》及其在线文档（`https://ftai.chat/ftshare-gateway/doc/`）；已下线、未发布和暂不支持的接口不在范围内。
+`<RUN_PY>` 是本目录下 `run.py` 的绝对路径。当前子 skill 仅对应《FtShare 四档套餐全量接口表》及其在线文档（`https://ftai.chat/ftshare-gateway/doc/`）；已下线、未发布和暂不支持的接口不在范围内。
 
 ```json
 {
@@ -204,7 +204,7 @@ ftshare-market-data/
 
 ## 与 ftshare-python-sdk 的关系
 
-本仓库是 **Skill（命令行驱动，给 Agent 运行时）**；`ftshare-python-sdk` 是 **Python 库（给开发者编程）**。两者覆盖同一批 FTShare 数据接口，按使用形态区分：
+本仓库是 **Skill（命令行驱动，给 Agent 运行时）**；`ftshare-python-sdk` 是 **Python 库（给开发者编程）**。两者覆盖同一批 FtShare 数据接口，按使用形态区分：
 
 | | ftshare-market-data（本仓库） | ftshare-python-sdk |
 |---|---|---|

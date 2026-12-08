@@ -1,9 +1,9 @@
 ---
 name: ftshare-market-data
-description: FTShare 市场数据技能集。根据用户对股票、ETF、指数、基金、可转债、期货、港股、美股、资金流、财务数据或宏观数据的查询意图，匹配并执行对应子 skill。
+description: FtShare 市场数据技能集。根据用户对股票、ETF、指数、基金、可转债、期货、港股、美股、资金流、财务数据或宏观数据的查询意图，匹配并执行对应子 skill。
 ---
 
-# FTShare Market Data Skills
+# FtShare Market Data Skills
 
 本 skill 是统一路由入口。子 skill 位于 `sub-skills/`，由同目录的 `run.py` 动态发现和执行。
 

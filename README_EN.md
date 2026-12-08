@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./docs/assets/readme/hero-en.svg" width="100%" alt="FTShare Skill routes natural-language questions to financial data and factor interfaces">
+  <img src="./docs/assets/readme/hero-en.svg" width="100%" alt="FtShare Skill routes natural-language questions to financial data and factor interfaces">
 </p>
 
 <p align="center">
@@ -16,11 +16,11 @@
 
 <p align="center">
   <strong>Reliable financial context for AI.</strong><br>
-  FTShare Skill lets an agent route natural-language questions to financial data and FTShare factor interfaces.
+  FtShare Skill lets an agent route natural-language questions to financial data and FtShare factor interfaces.
 </p>
 
 <p align="center">
-  <a href="https://ftai.chat/"><strong>FTShare</strong></a>
+  <a href="https://ftai.chat/"><strong>FtShare</strong></a>
   · <a href="https://ftai.chat/api-keys">Get an API key</a>
   · <a href="#get-started">Get started</a>
   · <a href="https://github.com/FTShare-Lab/FTShare-skill/issues">Issues</a>
@@ -29,15 +29,15 @@
 > [!IMPORTANT]
 > This repository provides one installable parent Skill: `ftshare-market-data`. The agent reads the parent Skill, selects a matching data sub-skill, runs the request through `run.py`, and consumes JSON. Every request requires the `FTSHARE_API_KEY` environment variable.
 
-## What is FTShare Skill?
+## What is FtShare Skill?
 
-FTShare Skill is FTShare's financial-data access method for agent runtimes. Load `ftshare-market-data` into Claude Code, Codex, OpenClaw, or another compatible runtime, then ask data questions in natural language. The agent handles interface selection, parameter construction, and result reading.
+FtShare Skill is FtShare's financial-data access method for agent runtimes. Load `ftshare-market-data` into Claude Code, Codex, OpenClaw, or another compatible runtime, then ask data questions in natural language. The agent handles interface selection, parameter construction, and result reading.
 
 <p align="center">
   <a href="https://ftai.chat/"><img src="./docs/assets/readme/ftshare-website.png" width="100%" alt="FtShare homepage showing the FtShare and FtAi product entry points"></a>
 </p>
 
-<p align="center"><sub>FTShare's public product page is currently in Chinese. Click the image to open it.</sub></p>
+<p align="center"><sub>FtShare's public product page is currently in Chinese. Click the image to open it.</sub></p>
 
 ## Get started
 
@@ -64,7 +64,7 @@ See the [skills CLI docs](https://github.com/vercel-labs/skills#supported-agents
 
 ### 2. Configure the API key
 
-Get an API key from the [FTShare account center](https://ftai.chat/api-keys), then set:
+Get an API key from the [FtShare account center](https://ftai.chat/api-keys), then set:
 
 ```bash
 export FTSHARE_API_KEY="YOUR_FTSHARE_API_KEY"
@@ -93,7 +93,7 @@ Place the complete `ftshare-market-data` directory in your agent runtime's Skill
 Ask the agent:
 
 ```text
-Use FTShare to query news sentiment factors for Kweichow Moutai in August 2026.
+Use FtShare to query news sentiment factors for Kweichow Moutai in August 2026.
 ```
 
 The agent routes the request to this real sub-skill:
@@ -127,7 +127,7 @@ Selects sub-skills/<name>/SKILL.md
     ↓
 run.py validates and executes scripts/handler.py
     ↓
-FTShare returns JSON
+FtShare returns JSON
     ↓
 Agent organizes the answer
 ```
@@ -138,7 +138,7 @@ List currently available routes with:
 python3 <SKILL_DIR>/run.py
 ```
 
-## Three ways to use FTShare
+## Three ways to use FtShare
 
 | Access method | Best for | Interaction | Repository |
 |---|---|---|---|
@@ -146,7 +146,7 @@ python3 <SKILL_DIR>/run.py
 | **MCP** | MCP-compatible AI clients and agents | Standard MCP tools and structured results | [FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP) |
 | **Skill** | Agent runtimes such as Claude Code, Codex, and OpenClaw | Natural-language routing to data interfaces | This repository |
 
-All three connect to the same FTShare financial-data service. Use the SDK for direct Python programming, MCP for standard AI-client tools, and Skill when an agent should select interfaces from a natural-language request.
+All three connect to the same FtShare financial-data service. Use the SDK for direct Python programming, MCP for standard AI-client tools, and Skill when an agent should select interfaces from a natural-language request.
 
 ## Data coverage
 
@@ -156,7 +156,7 @@ The A-share section includes capital flows, financial statements, reference data
 
 For current interfaces, parameters, fields, entitlements, and update status, use:
 
-**[Latest FTShare data documentation](https://ftai.chat/ftshare-gateway/doc)**
+**[Latest FtShare data documentation](https://ftai.chat/ftshare-gateway/doc)**
 
 Each repository sub-skill documents its own contract at:
 
@@ -205,15 +205,15 @@ Contributions for new data sub-skills, interface adapters, tests, and documentat
 ## Community and support
 
 - Questions and feature requests: [GitHub Issues](https://github.com/FTShare-Lab/FTShare-skill/issues)
-- Product and plans: [FTShare](https://ftai.chat/)
+- Product and plans: [FtShare](https://ftai.chat/)
 - API key management: [Account center](https://ftai.chat/api-keys)
 - Python SDK: [FTShare-python-sdk](https://github.com/FTShare-Lab/FTShare-python-sdk)
 - MCP: [FTShare-MCP](https://github.com/FTShare-Lab/FTShare-MCP)
 
-### Join the FTShare community
+### Join the FtShare community
 
 <p align="center">
-  <img src="./docs/assets/wechat-group-20261009.jpg" width="320" alt="FTShare WeChat community QR code">
+  <img src="./docs/assets/wechat-group-20261009.jpg" width="320" alt="FtShare WeChat community QR code">
 </p>
 
 Use GitHub Issues for bugs, feature requests, and Skill documentation problems so they remain trackable. If the QR code expires, please open an Issue.
@@ -224,4 +224,4 @@ Code and Skill implementations in this repository use the MIT License. The licen
 
 ---
 
-<p align="center"><strong>FTShare</strong> · Reliable financial context for AI</p>
+<p align="center"><strong>FtShare</strong> · Reliable financial context for AI</p>

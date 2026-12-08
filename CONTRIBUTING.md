@@ -1,8 +1,8 @@
-# Contributing to FTShare Skills
+# Contributing to FtShare Skills
 
 感谢你关注 `FTShare-skills`。
 
-本仓库是 FTShare 面向 Agent 运行时提供的金融数据 Skill 接入项目。贡献内容围绕 `ftshare-market-data` 展开，包括金融数据子 Skill、接口适配、测试、文档和使用示例。
+本仓库是 FtShare 面向 Agent 运行时提供的金融数据 Skill 接入项目。贡献内容围绕 `ftshare-market-data` 展开，包括金融数据子 Skill、接口适配、测试、文档和使用示例。
 
 ## 开发准备
 
