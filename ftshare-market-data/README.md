@@ -140,6 +140,7 @@ python run.py stock-ipos --all
 | **美股数据** | 2 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list` |
 | **宏观经济** | 23 | `chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly`、`economic-china-industrial-added-value-monthly` 等 23 个 |
 | **大模型语料** | 9 | `market-announcements`、`parsed-industry-reports`、`parsed-stock-reports`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses` 等 9 个 |
+| **暗盘数据** | 4 | `usdark-stock-candlesticks`、`usdark-stock-intraday`、`usdark-stock-minutes`、`usdark-symbols` |
 <!-- END: skills-table -->
 
 ## 名称 → 代码映射
