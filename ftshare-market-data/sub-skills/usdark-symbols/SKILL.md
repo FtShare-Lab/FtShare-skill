@@ -5,7 +5,7 @@ description: 分页查询暗盘支持的标的目录（usdark_symbols，GET /api
 
 # 暗盘标的列表
 
-接口：`GET /api/v1/market/data/usdark/symbols`。在线文档：[《暗盘标的列表》](https://market.ft.tech/gateway/doc/pages/rdjcadn9.md)
+接口：`GET /api/v1/market/data/usdark/symbols`。在线文档：[《暗盘标的列表》](https://ftai.chat/ftshare-gateway/doc/pages/rdjcadn9.md)
 
 ## 1. 接口描述
 

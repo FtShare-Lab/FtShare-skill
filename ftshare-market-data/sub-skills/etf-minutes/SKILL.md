@@ -5,7 +5,7 @@ description: ETF历史分钟行情。必填 --symbol；可选日期和分页参�
 
 # ETF历史分钟行情
 
-接口：`GET /api/v2/market/data/etf_minutes`。在线文档：[《ETF历史分钟行情》](https://market.ft.tech/gateway/doc/pages/oj78iq7k.md)
+接口：`GET /api/v2/market/data/etf_minutes`。在线文档：[《ETF历史分钟行情》](https://ftai.chat/ftshare-gateway/doc/pages/oj78iq7k.md)
 
 外部接口：`GET /api/v2/market/data/etf_minutes`。
 

@@ -5,7 +5,7 @@ description: "查询指定机构在指定报告期的持股汇总。可用参数
 
 # 机构股本持股
 
-接口：GET `/api/v2/market/data/institution/institution-share-holdings`。参数和响应以 [《机构股本持股》](https://market.ft.tech/gateway/doc/pages/9vj4t4f2.md) 为准。
+接口：GET `/api/v2/market/data/institution/institution-share-holdings`。参数和响应以 [《机构股本持股》](https://ftai.chat/ftshare-gateway/doc/pages/9vj4t4f2.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

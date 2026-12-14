@@ -5,7 +5,7 @@ description: Get balance sheet (资产负债表) for all stocks in a specific re
 
 # 查询单报告期全市场资产负债表（分页）
 
-接口：`GET /api/v1/market/data/finance/balance`。在线文档：[《A股资产负债表》](https://market.ft.tech/gateway/doc/pages/qf2a0ocw.md)
+接口：`GET /api/v1/market/data/finance/balance`。在线文档：[《A股资产负债表》](https://ftai.chat/ftshare-gateway/doc/pages/qf2a0ocw.md)
 
 ## 接口说明
 

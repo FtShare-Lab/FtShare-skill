@@ -5,7 +5,7 @@ description: "查询指定交易日的期货合约要素，包括交易单位、
 
 # 中国期货基础数据
 
-接口：`GET /api/v1/market/data/futures/futures-base-data`。在线文档：[《中国期货基础数据》](https://market.ft.tech/gateway/doc/pages/qd32szq6.md)
+接口：`GET /api/v1/market/data/futures/futures-base-data`。在线文档：[《中国期货基础数据》](https://ftai.chat/ftshare-gateway/doc/pages/qd32szq6.md)
 
 外部接口：`GET /api/v1/market/data/futures/futures-base-data`。
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
-  <title id="title">FTShare Skill</title>
-  <desc id="desc">FTShare Skill 首页视觉，展示 Agent 将自然语言问题路由到 A股新闻情绪因子子 Skill 并返回 JSON。</desc>
+  <title id="title">FtShare Skill</title>
+  <desc id="desc">FtShare Skill 首页视觉，展示 Agent 将自然语言问题路由到 A股新闻情绪因子子 Skill 并返回 JSON。</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9FBFF"/><stop offset="0.6" stop-color="#F3F7FF"/><stop offset="1" stop-color="#EAF3FF"/></linearGradient>
     <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3157E8"/><stop offset="1" stop-color="#58A6FF"/></linearGradient>
@@ -12,7 +12,7 @@
   <g id="title-block" transform="translate(64 54)">
     <rect width="176" height="34" rx="17" fill="#E7EEFF"/><circle cx="20" cy="17" r="5" fill="#3563E9"/>
     <text x="34" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" fill="#3157E8">FTSHARE · SKILL</text>
-    <text x="0" y="94" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="58" font-weight="760" fill="#111827">FTShare Skill</text>
+    <text x="0" y="94" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="58" font-weight="760" fill="#111827">FtShare Skill</text>
     <text x="0" y="140" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="27" font-weight="600" fill="#263244">让 Agent 理解问题并调用金融数据</text>
     <text x="0" y="182" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="20" fill="#667085">自然语言路由 · 特色因子 · JSON 结果 · 零第三方依赖</text>
     <g transform="translate(0 222)">
@@ -45,6 +45,6 @@
   </g>
 
   <g transform="translate(64 355)">
-    <text font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#667085">FTShare 特色因子</text><circle cx="184" cy="-5" r="3" fill="#3563E9"/><text x="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#667085">动态发现子 Skill</text><circle cx="360" cy="-5" r="3" fill="#3563E9"/><text x="376" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#667085">Agent 原生接入</text>
+    <text font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#667085">FtShare 特色因子</text><circle cx="184" cy="-5" r="3" fill="#3563E9"/><text x="200" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#667085">动态发现子 Skill</text><circle cx="360" cy="-5" r="3" fill="#3563E9"/><text x="376" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#667085">Agent 原生接入</text>
   </g>
 </svg>

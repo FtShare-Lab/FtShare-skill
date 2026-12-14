@@ -5,7 +5,7 @@ description: "查询深交所可转债定向成交公开信息。可用参数：
 
 # 深交所可转债定向成交
 
-接口：`GET /api/v1/market/data/convertible-bond/szse/directed-trades`。在线文档：[《深交所可转债定向成交》](https://market.ft.tech/gateway/doc/pages/axi47i8h.md)
+接口：`GET /api/v1/market/data/convertible-bond/szse/directed-trades`。在线文档：[《深交所可转债定向成交》](https://ftai.chat/ftshare-gateway/doc/pages/axi47i8h.md)
 
 外部接口：`GET /api/v1/market/data/convertible-bond/szse/directed-trades`。
 

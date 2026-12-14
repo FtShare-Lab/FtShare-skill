@@ -5,7 +5,7 @@ description: Get cash flow statement (现金流量表) for all stocks in a speci
 
 # 查询单报告期全市场现金流量表（分页）
 
-接口：`GET /api/v1/market/data/finance/cashflow`。在线文档：[《A股现金流量表》](https://market.ft.tech/gateway/doc/pages/6ch0qd83.md)
+接口：`GET /api/v1/market/data/finance/cashflow`。在线文档：[《A股现金流量表》](https://ftai.chat/ftshare-gateway/doc/pages/6ch0qd83.md)
 
 ## 接口说明
 

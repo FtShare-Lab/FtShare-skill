@@ -5,7 +5,7 @@ description: "Get all THS board list (同花顺板块列表). Use when user asks
 
 # 同花顺板块列表
 
-接口：`GET /api/v1/market/data/ths-board-list`。在线文档：[《同花顺板块列表》](https://market.ft.tech/gateway/doc/pages/o11ndmcf.md)
+接口：`GET /api/v1/market/data/ths-board-list`。在线文档：[《同花顺板块列表》](https://ftai.chat/ftshare-gateway/doc/pages/o11ndmcf.md)
 
 ## 1. 接口描述
 

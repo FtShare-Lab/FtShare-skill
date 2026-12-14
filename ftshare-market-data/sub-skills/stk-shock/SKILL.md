@@ -5,7 +5,7 @@ description: "查询个股异常波动及买卖营业部明细。接口：GET /a
 
 # 个股异常波动
 
-接口：GET `/api/v2/market/data/stk-shock`。参数和响应以 [《个股异常波动》](https://market.ft.tech/gateway/doc/pages/d66clwan.md) 为准。
+接口：GET `/api/v2/market/data/stk-shock`。参数和响应以 [《个股异常波动》](https://ftai.chat/ftshare-gateway/doc/pages/d66clwan.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

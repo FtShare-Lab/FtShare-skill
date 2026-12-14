@@ -5,7 +5,7 @@ description: 查询指定交易日/交易所/合约/方向的期货会员成交�
 
 # 查询期货会员成交量与持仓排名
 
-接口：`GET /api/v2/market/data/member-position-ranking`。在线文档：[《会员持仓排名》](https://market.ft.tech/gateway/doc/pages/aftwyj12.md)
+接口：`GET /api/v2/market/data/member-position-ranking`。在线文档：[《会员持仓排名》](https://ftai.chat/ftshare-gateway/doc/pages/aftwyj12.md)
 
 ## 接口说明
 

@@ -6,7 +6,7 @@ description: "查询盘前数据（每日股本、昨收、涨跌停价、价格
 # 盘前数据
 
 接口：`GET /api/v2/market/data/stk-premarket`
-在线文档：<https://market.ft.tech/gateway/doc/pages/q1zs7bsw.md>
+在线文档：<https://ftai.chat/ftshare-gateway/doc/pages/q1zs7bsw.md>
 
 返回每个标的每个交易日的总股本、A 股流通股本、昨收、涨跌停价、价格（当日为预测开盘价、历史为收盘价）及据此计算的总市值与流通市值。
 

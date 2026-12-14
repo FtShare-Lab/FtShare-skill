@@ -5,7 +5,7 @@ description: Get US economic indicator time series by type (美国经济指标�
 
 # 美国经济指标 - 按类型查询
 
-接口：`GET /api/v1/market/data/economic/us-economic`。在线文档：[《美国经济指标》](https://market.ft.tech/gateway/doc/pages/vatd7paf.md)
+接口：`GET /api/v1/market/data/economic/us-economic`。在线文档：[《美国经济指标》](https://ftai.chat/ftshare-gateway/doc/pages/vatd7paf.md)
 
 ## 1. 接口描述
 

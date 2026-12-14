@@ -5,7 +5,7 @@ description: "获取东方财富期货每日成交持仓排行榜数据，按合
 
 # 东方财富期货持仓
 
-接口：`GET /api/v1/market/data/eastmoney-futures-position`。在线文档：[《东方财富期货持仓》](https://market.ft.tech/gateway/doc/pages/7al9wvew.md)
+接口：`GET /api/v1/market/data/eastmoney-futures-position`。在线文档：[《东方财富期货持仓》](https://ftai.chat/ftshare-gateway/doc/pages/7al9wvew.md)
 
 外部接口：`GET /api/v1/market/data/eastmoney-futures-position`。
 

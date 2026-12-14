@@ -5,7 +5,7 @@ description: 查询港股全量公告列表（hk_market_announcements，GET /api
 
 # 港股公告列表
 
-接口：`GET /api/v1/market/data/announcements/hk-market-announcements`。在线文档：[《港股公告列表》](https://market.ft.tech/gateway/doc/p/tisql7mv)
+接口：`GET /api/v1/market/data/announcements/hk-market-announcements`。在线文档：[《港股公告列表》](https://ftai.chat/ftshare-gateway/doc/p/tisql7mv)
 
 ## 1. 接口描述
 

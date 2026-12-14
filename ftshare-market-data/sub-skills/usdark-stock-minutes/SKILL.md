@@ -5,7 +5,7 @@ description: 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes�
 
 # 暗盘历史分钟 K 线
 
-接口：`GET /api/v2/market/data/usdark/stock_minutes`。在线文档：[《暗盘历史分钟K线》](https://market.ft.tech/gateway/doc/pages/uu1j0o4n.md)
+接口：`GET /api/v2/market/data/usdark/stock_minutes`。在线文档：[《暗盘历史分钟K线》](https://ftai.chat/ftshare-gateway/doc/pages/uu1j0o4n.md)
 
 ## 1. 接口描述
 

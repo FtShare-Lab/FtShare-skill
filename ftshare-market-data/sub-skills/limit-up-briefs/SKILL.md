@@ -5,7 +5,7 @@ description: "查询指定交易日全部涨停简报，每条为一段 Markdown
 
 # 涨停简报
 
-接口：GET `/api/v3/market/data/limit-up-reports/briefs`。参数和响应以 [《涨停简报》](https://market.ft.tech/gateway/doc/pages/ycngxjlu.md) 为准。
+接口：GET `/api/v3/market/data/limit-up-reports/briefs`。参数和响应以 [《涨停简报》](https://ftai.chat/ftshare-gateway/doc/pages/ycngxjlu.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

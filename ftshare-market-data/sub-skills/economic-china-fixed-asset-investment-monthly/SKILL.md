@@ -5,7 +5,7 @@ description: Get China urban fixed asset investment monthly data (城镇固定�
 
 # 中国经济 - 城镇固定资产投资（月度）
 
-接口：`GET /api/v1/market/data/economic/china-fixed-asset-investment`。在线文档：[《固定资产投资》](https://market.ft.tech/gateway/doc/pages/vp2bmxs5.md)
+接口：`GET /api/v1/market/data/economic/china-fixed-asset-investment`。在线文档：[《固定资产投资》](https://ftai.chat/ftshare-gateway/doc/pages/vp2bmxs5.md)
 
 ## 1. 接口描述
 

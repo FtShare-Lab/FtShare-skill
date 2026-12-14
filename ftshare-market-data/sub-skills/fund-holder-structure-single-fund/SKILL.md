@@ -36,7 +36,7 @@ python <RUN_PY> fund-holder-structure-single-fund --fund_code 000001 --report_ty
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金持有人结构》](https://market.ft.tech/gateway/doc/pages/c8538o8n.md)。
+JSON 对象或数组，结构见 [《基金持有人结构》](https://ftai.chat/ftshare-gateway/doc/pages/c8538o8n.md)。
 
 ## 注意事项
 

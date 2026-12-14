@@ -5,7 +5,7 @@ description: 查询期货真实合约或 9999 主连的官方日 K（futures_dai
 
 # 期货官方日K与9999主连
 
-接口：`GET /api/v1/market/data/futures/daily-kline`。在线文档：[《期货官方日K与9999主连》](https://market.ft.tech/gateway/doc/pages/g7x1q4wp.md)
+接口：`GET /api/v1/market/data/futures/daily-kline`。在线文档：[《期货官方日K与9999主连》](https://ftai.chat/ftshare-gateway/doc/pages/g7x1q4wp.md)
 
 查询单个期货真实合约或 9999 主连的官方日 K。每次只查询一个 `symbol`，返回带分页信息的 `{items,total,page,page_size}` 对象。
 

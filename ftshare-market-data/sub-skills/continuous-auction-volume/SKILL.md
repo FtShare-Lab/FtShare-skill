@@ -5,7 +5,7 @@ description: 查询全市场连续竞价成交量和成交额占比。用户询�
 
 # 连续竞价成交量
 
-接口：`GET /api/v2/market/data/intraday-auction-volume`。可选 `--trade-date`（YYYYMMDD）、`--page` 和 `--page-size`，每页最多 200 条；支持 `--all` 自动翻页。在线文档：[《连续竞价成交量》](https://market.ft.tech/gateway/doc/pages/6xp6q54v.md)
+接口：`GET /api/v2/market/data/intraday-auction-volume`。可选 `--trade-date`（YYYYMMDD）、`--page` 和 `--page-size`，每页最多 200 条；支持 `--all` 自动翻页。在线文档：[《连续竞价成交量》](https://ftai.chat/ftshare-gateway/doc/pages/6xp6q54v.md)
 
 ```bash
 python <RUN_PY> continuous-auction-volume --trade-date 20260918 --page 1 --page-size 50

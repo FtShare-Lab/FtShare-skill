@@ -5,7 +5,7 @@ description: "查询深交所披露的可转债匹配成交公开信息。可用
 
 # 深交所可转债匹配成交
 
-接口：`GET /api/v1/market/data/convertible-bond/szse/matching-trades`。在线文档：[《深交所可转债匹配成交》](https://market.ft.tech/gateway/doc/pages/yww4hh2l.md)
+接口：`GET /api/v1/market/data/convertible-bond/szse/matching-trades`。在线文档：[《深交所可转债匹配成交》](https://ftai.chat/ftshare-gateway/doc/pages/yww4hh2l.md)
 
 外部接口：`GET /api/v1/market/data/convertible-bond/szse/matching-trades`。
 

@@ -5,7 +5,7 @@ description: 查询 A 股代码变更历史。Use when user asks about 股票代
 
 # A 股代码变更
 
-接口：`GET /api/v1/market/data/stk-code-change`。`trade_code` 必填，支持逗号分隔多个带市场后缀的代码；不分页，返回全部变更记录。在线文档：[《A股代码变更》](https://market.ft.tech/gateway/doc/pages/yuzopjw5.md)
+接口：`GET /api/v1/market/data/stk-code-change`。`trade_code` 必填，支持逗号分隔多个带市场后缀的代码；不分页，返回全部变更记录。在线文档：[《A股代码变更》](https://ftai.chat/ftshare-gateway/doc/pages/yuzopjw5.md)
 
 ```bash
 python <RUN_PY> ashare-code-change --trade-code 001872.SZ

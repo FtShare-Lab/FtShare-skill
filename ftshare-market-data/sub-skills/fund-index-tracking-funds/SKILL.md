@@ -34,7 +34,7 @@ python <RUN_PY> fund-index-tracking-funds --index_code 000300 --scope etf
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《指数跟踪基金》](https://market.ft.tech/gateway/doc/pages/vfl9rnr6.md)。
+JSON 对象或数组，结构见 [《指数跟踪基金》](https://ftai.chat/ftshare-gateway/doc/pages/vfl9rnr6.md)。
 
 ## 注意事项
 

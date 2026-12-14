@@ -5,7 +5,7 @@ description: 查询申万指数日行情（sw_index_daily_quotes，GET /api/v1/m
 
 # 申万指数日行情
 
-接口：`GET /api/v1/market/data/sw-index/daily-quotes`。在线文档：[《申万指数日行情》](https://market.ft.tech/gateway/doc/pages/59aeqfx9.md)
+接口：`GET /api/v1/market/data/sw-index/daily-quotes`。在线文档：[《申万指数日行情》](https://ftai.chat/ftshare-gateway/doc/pages/59aeqfx9.md)
 
 查询申万指数日行情，支持单指数历史序列、单日全市场截面与按指数分类过滤，返回分页结构。
 

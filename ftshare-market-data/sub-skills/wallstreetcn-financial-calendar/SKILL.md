@@ -5,7 +5,7 @@ description: "查询华尔街见闻（wallstreetcn）财经日历，按日期范
 
 # 华尔街见闻财经日历
 
-接口：GET `/api/v1/market/data/finance/financial-calendar/wallstreetcn`。参数和响应以 [《华尔街见闻财经日历》](https://market.ft.tech/gateway/doc/pages/jvg7kkmv.md) 为准。
+接口：GET `/api/v1/market/data/finance/financial-calendar/wallstreetcn`。参数和响应以 [《华尔街见闻财经日历》](https://ftai.chat/ftshare-gateway/doc/pages/jvg7kkmv.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

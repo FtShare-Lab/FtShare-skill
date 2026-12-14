@@ -5,7 +5,7 @@ description: "查询指定标的在一段日期区间内每个交易日的昨收
 
 # 标的昨收价
 
-接口：GET `/api/v1/market/data/daec/history/prev-closes`。参数和响应以 [《标的昨收价》](https://market.ft.tech/gateway/doc/pages/0tati78l.md) 为准。
+接口：GET `/api/v1/market/data/daec/history/prev-closes`。参数和响应以 [《标的昨收价》](https://ftai.chat/ftshare-gateway/doc/pages/0tati78l.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

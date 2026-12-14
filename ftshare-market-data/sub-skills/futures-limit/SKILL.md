@@ -5,7 +5,7 @@ description: "查询期货合约每日涨停价、跌停价。接口：GET /api/
 
 # 期货合约涨跌停价
 
-接口：`GET /api/v1/market/data/futures/ft-limit`。在线文档：[《期货合约涨跌停价》](https://market.ft.tech/gateway/doc/pages/5nbz5zdb.md)
+接口：`GET /api/v1/market/data/futures/ft-limit`。在线文档：[《期货合约涨跌停价》](https://ftai.chat/ftshare-gateway/doc/pages/5nbz5zdb.md)
 
 外部接口：`GET /api/v1/market/data/futures/ft-limit`。
 

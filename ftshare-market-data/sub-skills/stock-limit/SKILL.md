@@ -5,7 +5,7 @@ description: "查询每个标的每个交易日的昨收、涨停价、跌停价
 
 # 涨跌停价
 
-接口：GET `/api/v1/market/data/stk-limit`。参数和响应以 [《涨跌停价》](https://market.ft.tech/gateway/doc/pages/vh0xsf7t.md) 为准。
+接口：GET `/api/v1/market/data/stk-limit`。参数和响应以 [《涨跌停价》](https://ftai.chat/ftshare-gateway/doc/pages/vh0xsf7t.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

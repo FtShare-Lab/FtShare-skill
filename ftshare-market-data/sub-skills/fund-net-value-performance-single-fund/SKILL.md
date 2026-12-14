@@ -38,7 +38,7 @@ python <RUN_PY> fund-net-value-performance-single-fund --fund_code 000001 --star
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金净值收益表现》](https://market.ft.tech/gateway/doc/pages/u3nr8qes.md)。
+JSON 对象或数组，结构见 [《基金净值收益表现》](https://ftai.chat/ftshare-gateway/doc/pages/u3nr8qes.md)。
 
 ## 注意事项
 

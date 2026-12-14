@@ -5,7 +5,7 @@ description: Get China money supply monthly data (货币供应量 M0/M1/M2 月�
 
 # 中国经济 - 货币供应量（月度）
 
-接口：`GET /api/v1/market/data/economic/china-money-supply`。在线文档：[《货币供应》](https://market.ft.tech/gateway/doc/pages/twl6t7h1.md)
+接口：`GET /api/v1/market/data/economic/china-money-supply`。在线文档：[《货币供应》](https://ftai.chat/ftshare-gateway/doc/pages/twl6t7h1.md)
 
 ## 1. 接口描述
 

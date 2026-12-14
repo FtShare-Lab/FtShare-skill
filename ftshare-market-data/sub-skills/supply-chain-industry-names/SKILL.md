@@ -5,7 +5,7 @@ description: "查询供应链行业名称全集。接口：GET /api/v3/market/da
 
 # 供应链行业名称
 
-接口：GET `/api/v3/market/data/supply-chain/industry-names`。参数和响应以 [《供应链行业名称》](https://market.ft.tech/gateway/doc/pages/z5k1xvhk.md) 为准。
+接口：GET `/api/v3/market/data/supply-chain/industry-names`。参数和响应以 [《供应链行业名称》](https://ftai.chat/ftshare-gateway/doc/pages/z5k1xvhk.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

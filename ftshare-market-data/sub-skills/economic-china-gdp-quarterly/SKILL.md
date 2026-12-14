@@ -5,7 +5,7 @@ description: Get China GDP quarterly data (中国 GDP 季度数据). Use when us
 
 # 中国经济 - GDP（季度）
 
-接口：`GET /api/v1/market/data/economic/china-gdp`。在线文档：[《GDP》](https://market.ft.tech/gateway/doc/pages/egodfcdg.md)
+接口：`GET /api/v1/market/data/economic/china-gdp`。在线文档：[《GDP》](https://ftai.chat/ftshare-gateway/doc/pages/egodfcdg.md)
 
 ## 参数
 

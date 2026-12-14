@@ -5,7 +5,7 @@ description: Get China credit/loans monthly data (中国信贷数据 月度). Us
 
 # 中国经济 - 信贷（月度）
 
-接口：`GET /api/v1/market/data/economic/china-credit-loans`。在线文档：[《社融信贷》](https://market.ft.tech/gateway/doc/pages/89eo4u6b.md)
+接口：`GET /api/v1/market/data/economic/china-credit-loans`。在线文档：[《社融信贷》](https://ftai.chat/ftshare-gateway/doc/pages/89eo4u6b.md)
 
 ## 1. 接口描述
 

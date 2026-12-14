@@ -5,7 +5,7 @@ description: 查询 A 股相关性快照。用户询问股票相关性、相关�
 
 # A股相关性 Top-K
 
-接口：`GET /api/v3/market/data/ashare-rating-factor-snapshot`。在线文档：[《A股相关性 Top-K》](https://market.ft.tech/gateway/doc/pages/hdns2u7u.md)
+接口：`GET /api/v3/market/data/ashare-rating-factor-snapshot`。在线文档：[《A股相关性 Top-K》](https://ftai.chat/ftshare-gateway/doc/pages/hdns2u7u.md)
 
 指定股票时返回该股票的相关公司列表，不指定时返回当日全市场股票的相关公司列表。每个交易日更新一份快照。
 

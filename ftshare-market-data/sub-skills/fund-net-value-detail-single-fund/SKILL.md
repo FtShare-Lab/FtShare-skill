@@ -38,7 +38,7 @@ python <RUN_PY> fund-net-value-detail-single-fund --fund_code 000001 --start_dat
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金净值明细》](https://market.ft.tech/gateway/doc/pages/6b5i2aid.md)。
+JSON 对象或数组，结构见 [《基金净值明细》](https://ftai.chat/ftshare-gateway/doc/pages/6b5i2aid.md)。
 
 ## 注意事项
 

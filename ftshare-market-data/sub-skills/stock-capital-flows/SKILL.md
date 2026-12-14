@@ -5,7 +5,7 @@ description: 查询 A 股股票资金流向（主力净流入）。支持当前�
 
 # 查询 A 股股票资金流向（实时快照 / 15 分钟切片）
 
-接口：`GET /api/v1/market/data/stock-capital-flows`。在线文档：[《股票资金流向》](https://market.ft.tech/gateway/doc/pages/rt2hibwf.md)
+接口：`GET /api/v1/market/data/stock-capital-flows`。在线文档：[《股票资金流向》](https://ftai.chat/ftshare-gateway/doc/pages/rt2hibwf.md)
 
 ## 接口说明
 

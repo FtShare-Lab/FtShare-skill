@@ -5,7 +5,7 @@ description: Get goodwill impairment prediction data (商誉减值预期) for st
 
 # 查询商誉减值预期明细
 
-接口：`GET /api/v1/market/data/goodwill/predict`。在线文档：[《商誉预测》](https://market.ft.tech/gateway/doc/pages/p5g2tkdk.md)
+接口：`GET /api/v1/market/data/goodwill/predict`。在线文档：[《商誉预测》](https://ftai.chat/ftshare-gateway/doc/pages/p5g2tkdk.md)
 
 ## 接口说明
 

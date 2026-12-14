@@ -5,7 +5,7 @@ description: 查询指定 A 股的新闻情绪因子。用户询问个股新闻�
 
 # A股新闻情绪因子
 
-接口：`GET /api/v3/market/data/ashare-news-sentiment-factors`。在线文档：[《A股新闻情绪因子》](https://market.ft.tech/gateway/doc/pages/zdxwn9lx.md)
+接口：`GET /api/v3/market/data/ashare-news-sentiment-factors`。在线文档：[《A股新闻情绪因子》](https://ftai.chat/ftshare-gateway/doc/pages/zdxwn9lx.md)
 
 查询指定 A 股的新闻情绪因子，结果按预测日升序排列。
 

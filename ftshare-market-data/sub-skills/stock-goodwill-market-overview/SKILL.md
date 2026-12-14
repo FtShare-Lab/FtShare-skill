@@ -5,7 +5,7 @@ description: Get A-share market-wide goodwill overview (A股商誉市场概况) 
 
 # 查询A股商誉市场概况
 
-接口：`GET /api/v1/market/data/goodwill/market-overview`。在线文档：[《商誉市场总览》](https://market.ft.tech/gateway/doc/pages/20nmy527.md)
+接口：`GET /api/v1/market/data/goodwill/market-overview`。在线文档：[《商誉市场总览》](https://ftai.chat/ftshare-gateway/doc/pages/20nmy527.md)
 
 ## 接口说明
 

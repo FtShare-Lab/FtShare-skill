@@ -37,7 +37,7 @@ python <RUN_PY> fund-manager-relationship --fund_code 000001 --is_inoffice 1
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金经理任职关系》](https://market.ft.tech/gateway/doc/pages/xju0x2mx.md)。
+JSON 对象或数组，结构见 [《基金经理任职关系》](https://ftai.chat/ftshare-gateway/doc/pages/xju0x2mx.md)。
 
 ## 注意事项
 

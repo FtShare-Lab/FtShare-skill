@@ -5,7 +5,7 @@ description: 含指数代码（纯 6 位 `index_code`）、名称、简介及其
 
 # 分页查询指数描述列表（index-description-paginated）
 
-接口：`GET /api/v1/market/data/index/index_description`。在线文档：[《中证指数描述列表》](https://market.ft.tech/gateway/doc/pages/y648z1s3.md)
+接口：`GET /api/v1/market/data/index/index_description`。在线文档：[《中证指数描述列表》](https://ftai.chat/ftshare-gateway/doc/pages/y648z1s3.md)
 
 ## 1. 接口描述
 

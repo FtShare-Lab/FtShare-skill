@@ -39,7 +39,7 @@ python <RUN_PY> fund-asset-allocation-single-fund-paginated --fund_code 000001 -
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金资产配置》](https://market.ft.tech/gateway/doc/pages/b5wgtw9m.md)。
+JSON 对象或数组，结构见 [《基金资产配置》](https://ftai.chat/ftshare-gateway/doc/pages/b5wgtw9m.md)。
 
 ## 注意事项
 

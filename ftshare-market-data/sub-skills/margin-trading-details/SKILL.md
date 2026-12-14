@@ -5,7 +5,7 @@ description: "获取融资融券明细。当用户需要获取 A 股融资融券
 
 # 获取融资融券明细
 
-接口：`GET /api/v1/market/data/margin-trading-details`。在线文档：[《融资融券明细》](https://market.ft.tech/gateway/doc/pages/sx26v1nk.md)
+接口：`GET /api/v1/market/data/margin-trading-details`。在线文档：[《融资融券明细》](https://ftai.chat/ftshare-gateway/doc/pages/sx26v1nk.md)
 
 ## 接口说明
 

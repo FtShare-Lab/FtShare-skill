@@ -5,7 +5,7 @@ description: "查询雪球股票排行榜最新一期快照，支持按榜单组
 
 # 雪球股票排名
 
-接口：GET `/api/v1/market/data/xueqiu-rank`。参数和响应以 [《雪球股票排名》](https://market.ft.tech/gateway/doc/pages/kwt0flpu.md) 为准。
+接口：GET `/api/v1/market/data/xueqiu-rank`。参数和响应以 [《雪球股票排名》](https://ftai.chat/ftshare-gateway/doc/pages/kwt0flpu.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

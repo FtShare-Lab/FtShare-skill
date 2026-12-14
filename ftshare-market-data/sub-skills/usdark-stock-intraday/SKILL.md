@@ -5,7 +5,7 @@ description: 查询单只暗盘标的分钟分时数据（usdark_stock_intraday�
 
 # 暗盘分时
 
-接口：`GET /api/v4/market/data/usdark/stock-intraday`。在线文档：[《暗盘分时》](https://market.ft.tech/gateway/doc/pages/e8oqv9ko.md)
+接口：`GET /api/v4/market/data/usdark/stock-intraday`。在线文档：[《暗盘分时》](https://ftai.chat/ftshare-gateway/doc/pages/e8oqv9ko.md)
 
 ## 1. 接口描述
 

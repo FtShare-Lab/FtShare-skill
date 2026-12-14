@@ -5,7 +5,7 @@ description: 查询日期范围内每个已发布交易日的连板天梯汇总�
 
 # 连板天梯汇总
 
-接口：`GET /api/v1/market/data/limit-ladder/summary`。在线文档：[《连板天梯汇总》](https://market.ft.tech/gateway/doc/p/cefvvhkh)
+接口：`GET /api/v1/market/data/limit-ladder/summary`。在线文档：[《连板天梯汇总》](https://ftai.chat/ftshare-gateway/doc/p/cefvvhkh)
 
 ## 1. 接口描述
 

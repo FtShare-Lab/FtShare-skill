@@ -5,7 +5,7 @@ description: "查询龙虎榜总览，按交易日返回上榜标的的代码、
 
 # 龙虎榜总览
 
-接口：GET `/api/v1/market/data/abnormal-trading-overview`。参数和响应以 [《龙虎榜总览》](https://market.ft.tech/gateway/doc/pages/9swt9vv8.md) 为准。
+接口：GET `/api/v1/market/data/abnormal-trading-overview`。参数和响应以 [《龙虎榜总览》](https://ftai.chat/ftshare-gateway/doc/pages/9swt9vv8.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

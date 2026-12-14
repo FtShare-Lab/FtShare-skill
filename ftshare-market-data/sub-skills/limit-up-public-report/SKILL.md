@@ -5,7 +5,7 @@ description: "查询指定标的的对外涨停归因报告，成功时 `data.te
 
 # 涨停对外归因报告
 
-接口：GET `/api/v3/market/data/limit-up-reports/public-report`。参数和响应以 [《涨停对外归因报告》](https://market.ft.tech/gateway/doc/pages/thz9lvyg.md) 为准。
+接口：GET `/api/v3/market/data/limit-up-reports/public-report`。参数和响应以 [《涨停对外归因报告》](https://ftai.chat/ftshare-gateway/doc/pages/thz9lvyg.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

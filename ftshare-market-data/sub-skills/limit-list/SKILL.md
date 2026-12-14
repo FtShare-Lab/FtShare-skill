@@ -5,7 +5,7 @@ description: "统一查询涨停、跌停或炸板股票池。可用参数：--l
 
 # 涨跌停池
 
-接口：GET `/api/v1/market/data/limit-list`。参数和响应以 [《涨跌停池》](https://market.ft.tech/gateway/doc/pages/qt0y1loe.md) 为准。
+接口：GET `/api/v1/market/data/limit-list`。参数和响应以 [《涨跌停池》](https://ftai.chat/ftshare-gateway/doc/pages/qt0y1loe.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

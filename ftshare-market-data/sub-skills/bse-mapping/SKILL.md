@@ -5,7 +5,7 @@ description: 查询北交所代码映射。可选 --o-code。接口：GET /api/v
 
 # 北交所映射
 
-接口：`GET /api/v1/market/data/bse-mapping`。在线文档：[《北交所映射》](https://market.ft.tech/gateway/doc/pages/dk0d6dqi.md)
+接口：`GET /api/v1/market/data/bse-mapping`。在线文档：[《北交所映射》](https://ftai.chat/ftshare-gateway/doc/pages/dk0d6dqi.md)
 
 查询北交所代码映射。可选 --o-code。接口：GET /api/v1/market/data/bse-mapping。
 

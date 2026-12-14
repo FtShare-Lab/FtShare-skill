@@ -5,7 +5,7 @@ description: 查询东方财富股东增减持。Use when user asks about 股东
 
 # 东方财富股东增减持
 
-接口：`GET /api/v1/market/data/holder/stock-ggcg-em`。通过 `symbol` 筛选全部、股东增持或股东减持，返回分页明细。在线文档：[《东方财富股东增减持》](https://market.ft.tech/gateway/doc/pages/t9hrpidk.md)
+接口：`GET /api/v1/market/data/holder/stock-ggcg-em`。通过 `symbol` 筛选全部、股东增持或股东减持，返回分页明细。在线文档：[《东方财富股东增减持》](https://ftai.chat/ftshare-gateway/doc/pages/t9hrpidk.md)
 
 ```bash
 python <RUN_PY> eastmoney-shareholder-changes --symbol 全部 --page 1 --page-size 20

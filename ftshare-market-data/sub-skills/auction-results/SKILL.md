@@ -5,7 +5,7 @@ description: "返回当日所有股票的盘前集合竞价结果（9:25 开盘�
 
 # 集合竞价结果
 
-接口：GET `/api/v2/market/data/auction-results`。参数和响应以 [《集合竞价结果》](https://market.ft.tech/gateway/doc/pages/z7n8ucgi.md) 为准。
+接口：GET `/api/v2/market/data/auction-results`。参数和响应以 [《集合竞价结果》](https://ftai.chat/ftshare-gateway/doc/pages/z7n8ucgi.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

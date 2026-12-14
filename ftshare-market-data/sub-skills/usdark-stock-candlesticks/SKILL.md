@@ -5,7 +5,7 @@ description: 查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks
 
 # 暗盘历史日 K 线
 
-接口：`GET /api/v1/market/data/usdark/stock-candlesticks`。在线文档：[《暗盘历史日K线》](https://market.ft.tech/gateway/doc/pages/ipormkux.md)
+接口：`GET /api/v1/market/data/usdark/stock-candlesticks`。在线文档：[《暗盘历史日K线》](https://ftai.chat/ftshare-gateway/doc/pages/ipormkux.md)
 
 ## 1. 接口描述
 

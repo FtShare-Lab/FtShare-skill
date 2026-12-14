@@ -5,7 +5,7 @@ description: 查询全部 ETF 基础信息（market.ft.tech）。用户问 ETF �
 
 # ETF-查询全部ETF基础信息
 
-接口：`GET /api/v2/market/data/etf-description-all`。在线文档：[《ETF基础信息》](https://market.ft.tech/gateway/doc/pages/r31kkjvb.md)
+接口：`GET /api/v2/market/data/etf-description-all`。在线文档：[《ETF基础信息》](https://ftai.chat/ftshare-gateway/doc/pages/r31kkjvb.md)
 
 ## 1. 接口描述
 

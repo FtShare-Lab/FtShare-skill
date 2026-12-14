@@ -5,7 +5,7 @@ description: "按证券代码查询限售解禁批次及股东明细，或按解
 
 # 限售解禁
 
-接口：GET `/api/v1/market/data/unlock/stock_unlock`。参数和响应以 [《限售解禁》](https://market.ft.tech/gateway/doc/pages/a3qlyxpp.md) 为准。
+接口：GET `/api/v1/market/data/unlock/stock_unlock`。参数和响应以 [《限售解禁》](https://ftai.chat/ftshare-gateway/doc/pages/a3qlyxpp.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

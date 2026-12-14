@@ -5,7 +5,7 @@ description: "查询单只标的的连续竞价成交量/成交额占比分时�
 
 # 单标的连续竞价成交量
 
-接口：`GET /api/v1/market/data/intraday-auction-volume/symbol`。必填 `--symbol`；可选 `--trade-date`（YYYYMMDD）、`--page` 和 `--page-size`，每页最多 200 条。在线文档：[《单标的连续竞价成交量》](https://market.ft.tech/gateway/doc/pages/bskofshl.md)
+接口：`GET /api/v1/market/data/intraday-auction-volume/symbol`。必填 `--symbol`；可选 `--trade-date`（YYYYMMDD）、`--page` 和 `--page-size`，每页最多 200 条。在线文档：[《单标的连续竞价成交量》](https://ftai.chat/ftshare-gateway/doc/pages/bskofshl.md)
 
 ```bash
 python <RUN_PY> intraday-auction-volume --symbol 600000.SH --page 1 --page-size 50

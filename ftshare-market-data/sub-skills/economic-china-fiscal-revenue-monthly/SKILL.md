@@ -5,7 +5,7 @@ description: Get China fiscal revenue monthly data (中国财政收入月度). U
 
 # 中国经济 - 财政收入（月度）
 
-接口：`GET /api/v1/market/data/economic/china-fiscal-revenue`。在线文档：[《财政收入》](https://market.ft.tech/gateway/doc/pages/w515ivba.md)
+接口：`GET /api/v1/market/data/economic/china-fiscal-revenue`。在线文档：[《财政收入》](https://ftai.chat/ftshare-gateway/doc/pages/w515ivba.md)
 
 ## 参数
 

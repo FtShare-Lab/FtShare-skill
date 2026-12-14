@@ -5,7 +5,7 @@ description: Get performance express (业绩快报) for all stocks in a specific
 
 # 查询指定报告期全市场业绩快报（分页）
 
-接口：`GET /api/v1/market/data/finance/stock-performance-express`。在线文档：[《业绩快报》](https://market.ft.tech/gateway/doc/pages/ny95bwo1.md)
+接口：`GET /api/v1/market/data/finance/stock-performance-express`。在线文档：[《业绩快报》](https://ftai.chat/ftshare-gateway/doc/pages/ny95bwo1.md)
 
 ## 参数
 

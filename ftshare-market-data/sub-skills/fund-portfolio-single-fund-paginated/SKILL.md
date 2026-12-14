@@ -39,7 +39,7 @@ python <RUN_PY> fund-portfolio-single-fund-paginated --fund_code 000001 --report
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金持仓明细》](https://market.ft.tech/gateway/doc/pages/u3ixazhq.md)。
+JSON 对象或数组，结构见 [《基金持仓明细》](https://ftai.chat/ftshare-gateway/doc/pages/u3ixazhq.md)。
 
 ## 注意事项
 

@@ -5,7 +5,7 @@ description: 查询 A 股状态变更记录。Use when user asks about 上市、
 
 # A 股状态变更
 
-接口：`GET /api/v1/market/data/stk-status-change`。支持代码、变更日期和变更类型任意组合过滤，不分页。在线文档：[《A股状态变更》](https://market.ft.tech/gateway/doc/pages/2zhtv2q3.md)
+接口：`GET /api/v1/market/data/stk-status-change`。支持代码、变更日期和变更类型任意组合过滤，不分页。在线文档：[《A股状态变更》](https://ftai.chat/ftshare-gateway/doc/pages/2zhtv2q3.md)
 
 ```bash
 python <RUN_PY> ashare-status-change --trade-code 600848.SH

@@ -36,7 +36,7 @@ python <RUN_PY> fund-list-paginated --fund_type 股票型 --page 1 --page_size 5
 
 ## 响应结构
 
-JSON 对象或数组，结构见 [《基金列表》](https://market.ft.tech/gateway/doc/pages/vct97ek2.md)。
+JSON 对象或数组，结构见 [《基金列表》](https://ftai.chat/ftshare-gateway/doc/pages/vct97ek2.md)。
 
 ## 注意事项
 

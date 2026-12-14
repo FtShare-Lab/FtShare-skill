@@ -5,7 +5,7 @@ description: Get goodwill data by industry (行业商誉). Use when user asks ab
 
 # 查询行业商誉
 
-接口：`GET /api/v1/market/data/goodwill/industry`。在线文档：[《商誉行业》](https://market.ft.tech/gateway/doc/pages/v4l12equ.md)
+接口：`GET /api/v1/market/data/goodwill/industry`。在线文档：[《商誉行业》](https://ftai.chat/ftshare-gateway/doc/pages/v4l12equ.md)
 
 ## 接口说明
 

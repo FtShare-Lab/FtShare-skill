@@ -5,7 +5,7 @@ description: "查询北向资金交易数据。当用户需要查询指定交易
 
 # 查询北向资金交易数据
 
-接口：`GET /api/v1/market/data/northbound`。在线文档：[《北向资金交易》](https://market.ft.tech/gateway/doc/pages/q89f0uwz.md)
+接口：`GET /api/v1/market/data/northbound`。在线文档：[《北向资金交易》](https://ftai.chat/ftshare-gateway/doc/pages/q89f0uwz.md)
 
 ## 接口说明
 

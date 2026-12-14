@@ -5,7 +5,7 @@ description: "获取所有有现金流量表数据的股票代码与名称列表
 
 # 现金流支持股票代码
 
-接口：GET `/api/v2/market/data/finance/cashflow-stock-code`。参数和响应以 [《现金流支持股票代码》](https://market.ft.tech/gateway/doc/pages/skukfb13.md) 为准。
+接口：GET `/api/v2/market/data/finance/cashflow-stock-code`。参数和响应以 [《现金流支持股票代码》](https://ftai.chat/ftshare-gateway/doc/pages/skukfb13.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 

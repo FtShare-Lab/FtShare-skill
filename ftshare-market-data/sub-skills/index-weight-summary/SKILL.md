@@ -5,7 +5,7 @@ description: 分页查询指数权重汇总（market.ft.tech）。可按 index_c
 
 # 分页查询指数权重汇总（index-weight-summary）
 
-接口：`GET /api/v1/market/data/index/index_weight_summary`。在线文档：[《指数权重汇总》](https://market.ft.tech/gateway/doc/pages/vezscfb4.md)
+接口：`GET /api/v1/market/data/index/index_weight_summary`。在线文档：[《指数权重汇总》](https://ftai.chat/ftshare-gateway/doc/pages/vezscfb4.md)
 
 ## 1. 接口描述
 

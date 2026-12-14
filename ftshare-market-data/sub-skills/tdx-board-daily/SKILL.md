@@ -5,7 +5,7 @@ description: "按日期范围查询通达信板块日线，返回板块标识、
 
 # 通达信板块日线
 
-接口：GET `/api/v1/market/data/tdx-board-daily`。参数和响应以 [《通达信板块日线》](https://market.ft.tech/gateway/doc/pages/otlferf5.md) 为准。
+接口：GET `/api/v1/market/data/tdx-board-daily`。参数和响应以 [《通达信板块日线》](https://ftai.chat/ftshare-gateway/doc/pages/otlferf5.md) 为准。
 
 请求必须从环境变量 `FTSHARE_API_KEY` 读取凭据，并通过请求头发送 `FTSHARE_API_KEY` 和 `Content-Type: application/json`；缺少凭据时不会发起请求。
 
