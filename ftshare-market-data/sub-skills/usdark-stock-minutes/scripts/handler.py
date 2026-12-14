@@ -75,7 +75,7 @@ def fetch(params):
 def main():
     _require_api_key()
     parser = argparse.ArgumentParser(description="查询单只暗盘标的的历史分钟 K 线")
-    parser.add_argument("--symbol", required=True, help="暗盘标的代码，如 AAPL 或 AAPLUSDT")
+    parser.add_argument("--symbol", required=True, help="暗盘标的代码，如 AAPL")
     parser.add_argument("--since-ts-millis", dest="since_ts_millis", required=True, type=int,
                         help="查询起点，Unix 毫秒时间戳")
     parser.add_argument("--until-ts-millis", dest="until_ts_millis", required=True, type=int,

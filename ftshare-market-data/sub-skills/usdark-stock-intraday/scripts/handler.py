@@ -69,7 +69,7 @@ def fetch(params):
 def main():
     _require_api_key()
     parser = argparse.ArgumentParser(description="查询单只暗盘标的的分时数据")
-    parser.add_argument("--symbol", required=True, help="暗盘标的代码，如 AAPL 或 AAPLUSDT")
+    parser.add_argument("--symbol", required=True, help="暗盘标的代码，如 AAPL")
     parser.add_argument("--range", choices=("Today", "FiveDays"), default=None,
                         help="查询范围：Today 当日 / FiveDays 最近五个自然日，默认 FiveDays")
     parser.add_argument("--days", type=int, choices=range(1, 6), default=None,

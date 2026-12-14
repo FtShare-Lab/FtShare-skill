@@ -5,7 +5,7 @@ description: 查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks
 
 # 暗盘历史日 K 线
 
-接口：`GET /api/v1/market/data/usdark/stock-candlesticks`。文档《暗盘历史日K线》尚未发布，暂无公开在线链接。
+接口：`GET /api/v1/market/data/usdark/stock-candlesticks`。在线文档：[《暗盘历史日K线》](https://market.ft.tech/gateway/doc/pages/ipormkux.md)
 
 ## 1. 接口描述
 
@@ -22,7 +22,7 @@ description: 查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks
 
 | 参数名 | 类型 | 是否必填 | 描述 | 取值示例 | 备注 |
 |--------|------|----------|------|----------|------|
-| symbol | string | 是 | 暗盘标的代码 | AAPL | 支持裸 base 代码，也兼容 `AAPLUSDT` |
+| symbol | string | 是 | 暗盘标的代码 | AAPL | 标的代码，例如 `AAPL` |
 | interval_unit | string | 是 | 周期单位 | day | 一期仅支持 `day`，大小写不敏感 |
 | until_ts_millis | integer | 是 | 查询终点 | 1796572800000 | Unix 毫秒时间戳，终点日期包含在查询范围内 |
 | since_ts_millis | integer | 否 | 查询起点 | 1796486400000 | Unix 毫秒时间戳；与 `limit` 至少提供一个 |
@@ -35,12 +35,12 @@ description: 查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
-| symbol | string | 对外裸 base 代码，不含 `USDT` 后缀 |
+| symbol | string | 标的代码 |
 | name_cn | string | 中文简称；缺失时为空字符串 |
-| open / high / low / close | string | 开高低收，USDT 计价，字符串保留源精度 |
+| open / high / low / close | string | 开高低收，字符串保留源精度 |
 | ts_millis_open | integer | 北京时间当天 `00:00:00.000` 对应的 Unix 毫秒时间戳 |
 | ts_millis | integer | 北京时间当天 `23:59:59.999` 对应的 Unix 毫秒时间戳 |
-| turnover | string | 成交额，USDT 计价，字符串保留源精度 |
+| turnover | string | 成交额，字符串保留源精度 |
 | volume | number | 基础资产成交量，JSON 数字，可能包含小数 |
 
 ## 4. 调用方式

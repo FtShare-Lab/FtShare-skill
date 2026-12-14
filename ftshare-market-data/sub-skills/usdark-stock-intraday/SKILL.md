@@ -5,7 +5,7 @@ description: 查询单只暗盘标的分钟分时数据（usdark_stock_intraday�
 
 # 暗盘分时
 
-接口：`GET /api/v4/market/data/usdark/stock-intraday`。文档《暗盘分时》尚未发布，暂无公开在线链接。
+接口：`GET /api/v4/market/data/usdark/stock-intraday`。在线文档：[《暗盘分时》](https://market.ft.tech/gateway/doc/pages/e8oqv9ko.md)
 
 ## 1. 接口描述
 
@@ -22,7 +22,7 @@ description: 查询单只暗盘标的分钟分时数据（usdark_stock_intraday�
 
 | 参数名 | 类型 | 是否必填 | 描述 | 取值示例 | 备注 |
 |--------|------|----------|------|----------|------|
-| symbol | string | 是 | 暗盘标的代码 | AAPL | 支持裸 base 代码，也兼容 `AAPLUSDT` |
+| symbol | string | 是 | 暗盘标的代码 | AAPL | 标的代码，例如 `AAPL` |
 | range | string | 否 | 查询范围 | Today | `Today` / `FiveDays`，大小写敏感，默认 `FiveDays`；`days` 存在时不生效 |
 | days | integer | 否 | 最近自然日数 | 1 | 范围 1～5，`1` 表示当日；优先于 `range` |
 | ts_ms | integer | 否 | 输出过滤起点 | 1796543220000 | Unix 毫秒时间戳；只过滤返回点，不影响当日累计起点 |
@@ -33,13 +33,13 @@ description: 查询单只暗盘标的分钟分时数据（usdark_stock_intraday�
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
-| symbol | string | 对外裸 base 代码，不含 `USDT` 后缀 |
+| symbol | string | 标的代码 |
 | name_cn | string | 中文简称；缺失时为空字符串 |
 | ts_ms | integer | 分钟起点，Unix 毫秒时间戳 |
-| price | number | 当前分钟收盘价，USDT 计价 |
+| price | number | 当前分钟收盘价 |
 | avg_price | number / null | 当日累计均价；累计成交量为 0 时为 `null` |
 | volume | number | 从北京时间当天零点开始累计的基础资产成交量 |
-| turnover | number | 从北京时间当天零点开始累计的成交额，USDT 计价 |
+| turnover | number | 从北京时间当天零点开始累计的成交额 |
 
 ## 4. 调用方式
 

@@ -2628,7 +2628,7 @@
       "doc_md": "https://market.ft.tech/gateway/doc/pages/rdjcadn9.md",
       "tier": "免费版",
       "category": "暗盘数据",
-      "description": "分页查询暗盘支持的 USDT 永续合约目录（usdark_symbols，GET /api/v1/market/data/usdark/symbols）。用户问暗盘有哪些标的、按市场筛选暗盘标的、按代码前缀搜索，或查询标的上线日期与首末分钟行情时间时使用。支持 --page、--page-size、--market、--q 与 --all 自动翻页。"
+      "description": "分页查询暗盘支持的标的目录（usdark_symbols，GET /api/v1/market/data/usdark/symbols）。用户问暗盘有哪些标的、按市场筛选暗盘标的、按代码前缀搜索，或查询标的上线日期与首末分钟行情时间时使用。支持 --page、--page-size、--market、--q 与 --all 自动翻页。"
     },
     {
       "skill": "wallstreetcn-financial-calendar",

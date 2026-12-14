@@ -330,4 +330,4 @@
 | `usdark-stock-candlesticks` | 暗盘历史日K线 | `/api/v1/market/data/usdark/stock-candlesticks` | 查询单只暗盘标的历史日 K 线（usdark_stock_candlesticks，GET /api/v1/market/data/usd… | 免费版 | [暗盘历史日K线](https://market.ft.tech/gateway/doc/pages/ipormkux.md) |
 | `usdark-stock-intraday` | 暗盘分时 | `/api/v4/market/data/usdark/stock-intraday` | 查询单只暗盘标的分钟分时数据（usdark_stock_intraday，GET /api/v4/market/data/usdark/s… | 专业版 | [暗盘分时](https://market.ft.tech/gateway/doc/pages/e8oqv9ko.md) |
 | `usdark-stock-minutes` | 暗盘历史分钟K线 | `/api/v2/market/data/usdark/stock_minutes` | 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes，GET /api/v2/market/data/usdark/… | 基础版 | [暗盘历史分钟K线](https://market.ft.tech/gateway/doc/pages/uu1j0o4n.md) |
-| `usdark-symbols` | 暗盘标的列表 | `/api/v1/market/data/usdark/symbols` | 分页查询暗盘支持的 USDT 永续合约目录（usdark_symbols，GET /api/v1/market/data/usdark/s… | 免费版 | [暗盘标的列表](https://market.ft.tech/gateway/doc/pages/rdjcadn9.md) |
+| `usdark-symbols` | 暗盘标的列表 | `/api/v1/market/data/usdark/symbols` | 分页查询暗盘支持的标的目录（usdark_symbols，GET /api/v1/market/data/usdark/symbols）。… | 免费版 | [暗盘标的列表](https://market.ft.tech/gateway/doc/pages/rdjcadn9.md) |

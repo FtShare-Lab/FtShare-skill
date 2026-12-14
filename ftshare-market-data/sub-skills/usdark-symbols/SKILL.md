@@ -1,11 +1,11 @@
 ---
 name: usdark-symbols
-description: 分页查询暗盘支持的 USDT 永续合约目录（usdark_symbols，GET /api/v1/market/data/usdark/symbols）。用户问暗盘有哪些标的、按市场筛选暗盘标的、按代码前缀搜索，或查询标的上线日期与首末分钟行情时间时使用。支持 --page、--page-size、--market、--q 与 --all 自动翻页。
+description: 分页查询暗盘支持的标的目录（usdark_symbols，GET /api/v1/market/data/usdark/symbols）。用户问暗盘有哪些标的、按市场筛选暗盘标的、按代码前缀搜索，或查询标的上线日期与首末分钟行情时间时使用。支持 --page、--page-size、--market、--q 与 --all 自动翻页。
 ---
 
 # 暗盘标的列表
 
-接口：`GET /api/v1/market/data/usdark/symbols`。文档《暗盘标的列表》尚未发布，暂无公开在线链接。
+接口：`GET /api/v1/market/data/usdark/symbols`。在线文档：[《暗盘标的列表》](https://market.ft.tech/gateway/doc/pages/rdjcadn9.md)
 
 ## 1. 接口描述
 
@@ -35,7 +35,7 @@ description: 分页查询暗盘支持的 USDT 永续合约目录（usdark_symbol
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
-| symbol | string | 对外裸 base 代码，不含 `USDT` 后缀 |
+| symbol | string | 标的代码 |
 | name_cn | string | 中文简称；缺失时为空字符串 |
 | market | string | 市场分类 |
 | onboard_date | string | 上线日期，北京时间自然日，格式 `YYYYMMDD` |
@@ -62,5 +62,5 @@ python <RUN_PY> usdark-symbols --all
 
 - `--all` 忽略 `--page` 指定的起始页，始终从第 1 页请求，按 `total_pages` 翻页，并在原响应信封的 `data.items` 中合并全部记录。
 - `--all` 遇到首页 `data=null` 时原样返回完整响应，不改写为空分页对象。
-- `symbol` 为裸 base 代码，例如 `AAPL`、`TENCENT`、`XAU`。
+- `symbol` 为标的代码，例如 `AAPL`、`TENCENT`、`XAU`。
 - `has_data=false` 时，`first_bar` 与 `last_bar` 均为 `null`。

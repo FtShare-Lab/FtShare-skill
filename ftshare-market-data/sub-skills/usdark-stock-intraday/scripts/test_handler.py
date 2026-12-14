@@ -67,9 +67,9 @@ def test_v4_route_parameters_and_array_passthrough(monkeypatch, capsys):
 
 def test_optional_parameters_are_omitted(monkeypatch):
     module = load_handler()
-    requests = run_main(module, monkeypatch, ["--symbol", "AAPLUSDT"],
+    requests = run_main(module, monkeypatch, ["--symbol", "AAPL"],
                         {"code": 200, "message": "success", "data": []})
-    assert parse_qs(urlparse(requests[0].full_url).query) == {"symbol": ["AAPLUSDT"]}
+    assert parse_qs(urlparse(requests[0].full_url).query) == {"symbol": ["AAPL"]}
 
 
 def test_symbol_is_required(monkeypatch):

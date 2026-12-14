@@ -5,7 +5,7 @@ description: 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes�
 
 # 暗盘历史分钟 K 线
 
-接口：`GET /api/v2/market/data/usdark/stock_minutes`。文档《暗盘历史分钟K线》尚未发布，暂无公开在线链接。
+接口：`GET /api/v2/market/data/usdark/stock_minutes`。在线文档：[《暗盘历史分钟K线》](https://market.ft.tech/gateway/doc/pages/uu1j0o4n.md)
 
 ## 1. 接口描述
 
@@ -22,7 +22,7 @@ description: 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes�
 
 | 参数名 | 类型 | 是否必填 | 描述 | 取值示例 | 备注 |
 |--------|------|----------|------|----------|------|
-| symbol | string | 是 | 暗盘标的代码 | AAPL | 支持裸 base 代码，也兼容 `AAPLUSDT` |
+| symbol | string | 是 | 暗盘标的代码 | AAPL | 标的代码，例如 `AAPL` |
 | since_ts_millis | integer | 是 | 查询起点 | 1796486400000 | Unix 毫秒时间戳，按精确毫秒过滤 |
 | until_ts_millis | integer | 是 | 查询终点 | 1796572800000 | Unix 毫秒时间戳，按精确毫秒过滤 |
 | interval_value | integer | 否 | 分钟周期 | 1 | 仅支持 `1` / `5` / `15` / `30` / `60`，默认 1 |
@@ -35,7 +35,7 @@ description: 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes�
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
-| symbol | string | 对外裸 base 代码，不含 `USDT` 后缀 |
+| symbol | string | 标的代码 |
 | name_cn | string | 中文简称；缺失时为空字符串 |
 | total | integer | 当前分组经过 `limit` 截取后实际返回的 K 线数量 |
 | items | array | 按 `ts_millis_open` 升序排列的 K 线 |
@@ -44,10 +44,10 @@ description: 查询单只暗盘标的历史分钟 K 线（usdark_stock_minutes�
 
 | 字段名 | 类型 | 说明 |
 |--------|------|------|
-| open / high / low / close | string | 开高低收，USDT 计价，字符串保留源精度 |
+| open / high / low / close | string | 开高低收，字符串保留源精度 |
 | ts_millis_open | integer | K 线开始时间，Unix 毫秒时间戳 |
 | ts_millis | integer | K 线结束时间，等于开始时间加周期减 1 毫秒 |
-| turnover | string | 成交额，USDT 计价，字符串保留源精度 |
+| turnover | string | 成交额，字符串保留源精度 |
 | volume | number | 基础资产成交量，JSON 数字，可能包含小数 |
 
 ## 4. 调用方式
