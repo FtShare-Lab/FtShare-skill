@@ -21,13 +21,13 @@ description: "查询期货主要品种的周成交量、成交额、持仓量和
 | `--end-week` | 否 | 结束统计周期，格式 `YYYYWW`。 |
 | `--exchange` | 否 | 交易所代码：`SHFE`、`INE`、`CZCE`、`CFFEX`、`DCE`、`GFEX`。 |
 | `--page` | 否 | 页码，从 `1` 开始，默认 `1`。 |
-| `--page-size` | 否 | 每页条数，默认 `50`，最大 `200`。 |
+| `--page-size` | 否 | 每页条数，默认 `50`，最大 `4000`。 |
 
 ## 返回
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`exchange`、`prd`、`name`、`vol`、`vol_yoy`、`amount`、`amout_yoy`、`cumvol`、`cumvol_yoy`、`cumamt`、`cumamt_yoy`、`open_interest`、`interest_wow`、`mc_close`、`close_wow`、`week`、`week_date`
+- 记录字段：`exchange`、`prd`、`name`、`vol`、`vol_yoy`、`vol_yoy_num`、`amount`、`amount_num`、`amount_yoy`、`amout_yoy`、`amout_yoy_num`、`cumvol`、`cumvol_yoy`、`cumvol_yoy_num`、`cumamt`、`cumamt_num`、`cumamt_yoy`、`cumamt_yoy_num`、`open_interest`、`interest_wow`、`interest_wow_num`、`mc_close`、`mc_close_num`、`close_wow`、`close_wow_num`、`week`、`week_date`
 
 ## 调用示例
 

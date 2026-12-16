@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 267 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 268 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -233,10 +233,11 @@
 | `sw-industry-daily-metrics` | 申万行业日度指标 | `/api/v1/market/data/sw-industry/daily-metrics` | 查询单个申万行业的日频估值/资金/量价指标时间序列，包含 PE（LYR/TTM 及分位/中位数）、PB、股息率、换手率、总市值、收盘价、破… | 免费版 | [申万行业日度指标](https://ftai.chat/ftshare-gateway/doc/pages/9p19gdz0.md) |
 | `sw-industry-overview` | 申万行业总览 | `/api/v1/market/data/sw-industry/overview` | 按交易日查询申万行业全部层级（一、二、三级行业）的估值概况快照，含成份股数、PE（LYR/TTM）及历史分位、PB 及分位、股息率及分位。… | 免费版 | [申万行业总览](https://ftai.chat/ftshare-gateway/doc/pages/x1q1shn7.md) |
 
-## 期货数据（20）
+## 期货数据（21）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
+| `a50-realtime-minute-kline` | A50实时分钟K线 | `/api/v4/market/data/a50-realtime-minute-kline` | 查询 SGX A50 期货合约当前 SGX 交易日的实时分钟 K 线（a50_realtime_minute_kline，GET /api… | 专业版 | [A50实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/lydukh9q.md) |
 | `eastmoney-futures-position` | 东方财富期货持仓 | `/api/v1/market/data/eastmoney-futures-position` | 获取东方财富期货每日成交持仓排行榜数据，按合约/会员维度给出成交量、多头、空头、净多头、净空头的排名与持仓量及变化，含多头增/减仓、空头增… | 免费版 | [东方财富期货持仓](https://ftai.chat/ftshare-gateway/doc/pages/7al9wvew.md) |
 | `eastmoney-futures-strange` | 东方财富期货龙虎榜 | `/api/v1/market/data/eastmoney-futures-strange` | 查询东方财富期货龙虎榜面板（成交量/持仓量多空排名等）。用户提到「东财期货龙虎榜」「期货龙虎榜面板」「期货会员排名」「eastmoney … | 免费版 | [东方财富期货龙虎榜](https://ftai.chat/ftshare-gateway/doc/pages/h5s1a7oc.md) |
 | `futures-base-data` | 中国期货基础数据 | `/api/v1/market/data/futures/futures-base-data` | 查询指定交易日的期货合约要素，包括交易单位、最小变动价位、保证金、合约乘数、上市日、最后交易日和交割信息。可用参数：--trade-dat… | 免费版 | [中国期货基础数据](https://ftai.chat/ftshare-gateway/doc/pages/qd32szq6.md) |
