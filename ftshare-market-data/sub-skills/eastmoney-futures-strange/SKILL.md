@@ -57,15 +57,16 @@ python <RUN_PY> eastmoney-futures-strange --exchange gfex --variety 多晶硅 --
 
 | 字段 | 类型 | 是否可为空 | 说明 |
 |------|------|------------|------|
-| key | string | 否 | 面板标识 |
+| key | string | 否 | 面板标识；第 13 个面板固定为 `member_positions` |
 | title | string | 否 | 面板标题 |
-| slices | array/null | 是 | 饼图切片；每项含 `name`/`value`/`percent` |
-| rows | array/null | 是 | 排名记录；每项含 `rank`/`member_id`/`member_name`/`value`/`change` |
-| summary | object/null | 是 | 汇总；含 `today_total`/`previous_total`/`total_change` |
+| slices | array / null | 是 | 饼图切片；每项含 `name`/`value`/`percent`；非比例面板及 `member_positions` 为 `null` |
+| rows | array / null | 是 | 排名记录；每项含 `rank`/`member_id`/`member_name`/`value`/`change`；`member_positions` 为 `null` |
+| summary | object / null | 是 | 汇总；含 `today_total`/`previous_total`/`total_change`；`member_positions` 为 `null` |
+| positions | array / null | 是 | 仅第 13 个 `member_positions` 面板返回；逐会员持仓明细数组（含成交/多头/空头/净持仓排名与变化、官方结算价与估算均价等） |
 
 ## 注意事项
 
 - 所有参数均为必填，缺一返回 400。
-- 单次返回该合约对应的完整面板数组，不分页。
+- 单次返回该合约对应的完整面板数组（12 个龙虎榜面板 + 第 13 个 `member_positions` 会员持仓明细面板），不分页。
 - `variety` 为中文品种名称，调用时通过 URL 编码传入。
 - HTTP 恒为 200，业务错误通过 `code`/`message` 携带。

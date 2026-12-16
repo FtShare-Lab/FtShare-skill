@@ -11,6 +11,16 @@
       "description": "Get all THS board list (同花顺板块列表). Use when user asks about 同花顺板块列表、概念板块、行业板块、地域板块、证监会板块、有哪些板块。同义：打板。"
     },
     {
+      "skill": "a50-realtime-minute-kline",
+      "route": "/api/v4/market/data/a50-realtime-minute-kline",
+      "doc_title": "A50实时分钟K线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/lydukh9q",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/lydukh9q.md",
+      "tier": "专业版",
+      "category": "期货数据",
+      "description": "查询 SGX A50 期货合约当前 SGX 交易日的实时分钟 K 线（a50_realtime_minute_kline，GET /api/v4/market/data/a50-realtime-minute-kline）。用户问 A50 实时分钟行情、富时中国 A50 期货盘中走势、CN2612 实时分钟 K 线时使用。必填 --futures-code，可选 --market-id；无分页，原样输出按时间升序排列的分钟 K 线数组。"
+    },
+    {
       "skill": "abnormal-trading-details",
       "route": "/api/v1/market/data/abnormal-trading-details",
       "doc_title": "龙虎榜明细",

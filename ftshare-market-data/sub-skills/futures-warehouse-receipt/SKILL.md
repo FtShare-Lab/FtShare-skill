@@ -19,14 +19,15 @@ description: "查询商品期货交易所发布的仓单日报明细。接口：
 | `--start-date` | 否 | 开始交易日，格式 `YYYYMMDD`。 |
 | `--end-date` | 否 | 结束交易日，格式 `YYYYMMDD`。 |
 | `--symbol` | 否 | 品种代码，例如 `CU`、`A`、`SR`。 |
+| `--exchange` | 否 | 交易所代码：`SHFE`、`INE`、`CZCE`、`DCE`、`GFEX`。 |
 | `--page` | 否 | 页码，从 `1` 开始，默认 `1`。 |
-| `--page-size` | 否 | 每页条数，默认 `50`，最大 `200`。 |
+| `--page-size` | 否 | 每页条数，默认 `50`，最大 `4000`。 |
 
 ## 返回
 
 - 记录容器：`data.records`
 - 分页字段：`pageNum`、`pageSize`、`total`、`pages`
-- 记录字段：`trade_date`、`symbol`、`fut_name`、`warehouse`、`wh_id`、`pre_vol`、`vol`、`vol_chg`、`area`、`year`、`grade`、`brand`
+- 记录字段：`trade_date`、`symbol`、`fut_name`、`warehouse`、`wh_id`、`pre_vol`、`vol`、`vol_chg`、`vol_tax`、`vol_bonded`、`area`、`year`、`grade`、`brand`、`place`、`pd`、`is_ct`、`unit`、`exchange`
 
 ## 调用示例
 

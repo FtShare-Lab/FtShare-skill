@@ -23,6 +23,7 @@ def main():
     parser.add_argument("--start-date", dest="start_date", type=int)
     parser.add_argument("--end-date", dest="end_date", type=int)
     parser.add_argument("--symbol", dest="symbol")
+    parser.add_argument("--exchange", dest="exchange")
     parser.add_argument("--page", dest="page", type=int)
     parser.add_argument("--page-size", dest="page_size", type=int)
     ns=parser.parse_args(); params={}
