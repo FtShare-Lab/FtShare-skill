@@ -7,7 +7,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://market.ft.tech/gateway").rstrip("/")
+BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 ENDPOINT = "/api/v2/market/data/intraday-auction-volume"
 _REQUEST_HEADERS = {"FTSHARE_API_KEY": os.environ.get("FTSHARE_API_KEY", ""), "Content-Type": "application/json"}
 

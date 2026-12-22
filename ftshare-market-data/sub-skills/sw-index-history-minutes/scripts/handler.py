@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import argparse,json,os,sys,urllib.parse,urllib.request
-BASE_URL=os.environ.get("FTSHARE_BASE_URL","https://market.ft.tech/gateway").rstrip("/");_REQUEST_HEADERS={"FTSHARE_API_KEY":os.environ.get("FTSHARE_API_KEY", ""),"Content-Type":"application/json"}; ENDPOINT="/api/v1/market/data/sw-index/history-minutes"
+BASE_URL=os.environ.get("FTSHARE_BASE_URL","https://ftai.chat/ftshare-gateway").rstrip("/");_REQUEST_HEADERS={"FTSHARE_API_KEY":os.environ.get("FTSHARE_API_KEY", ""),"Content-Type":"application/json"}; ENDPOINT="/api/v1/market/data/sw-index/history-minutes"
 def fetch(params):
  key=os.environ.get("FTSHARE_API_KEY")
  if not key: print("FTSHARE_API_KEY environment variable is required",file=sys.stderr);raise SystemExit(2)

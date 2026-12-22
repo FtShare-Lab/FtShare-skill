@@ -20,7 +20,7 @@ python <RUN_PY> <子skill名> [参数...]
 - 所有请求必须提供 `FTSHARE_API_KEY` 环境变量。
 - handler 将其作为 `FTSHARE_API_KEY` 请求头发送，并设置 `Content-Type: application/json`。
 - 未设置凭据时，handler 在发起请求前以非零状态退出。
-- 默认基础地址为 `https://market.ft.tech/gateway`，可通过 `FTSHARE_BASE_URL` 覆盖。
+- 默认基础地址为 `https://ftai.chat/ftshare-gateway`，可通过 `FTSHARE_BASE_URL` 覆盖。
 - 请求使用各子 skill 文档声明的 `/api/v1`、`/api/v2`、`/api/v3`、`/api/v4` 或 `/options/...` 等公开路由；handler 会限制请求 scheme 和 host 与基础地址一致。
 
 ## 常用示例

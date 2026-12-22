@@ -83,7 +83,7 @@ python <RUN_PY> ashare-status-change --trade-code 600848.SH --change-type 上市
 python <RUN_PY> economic-china-cpi-monthly
 ```
 
-所有 `market.ft.tech` handler 默认使用 `https://market.ft.tech/gateway`。认证 key 从环境变量 `FTSHARE_API_KEY` 读取，并作为 `FTSHARE_API_KEY` 请求头发送；同时发送 `Content-Type: application/json`。缺少凭据时 handler 不会发起请求。本地或内网服务可通过环境变量切换 API 地址：
+所有 `market.ft.tech` handler 默认使用 `https://ftai.chat/ftshare-gateway`。认证 key 从环境变量 `FTSHARE_API_KEY` 读取，并作为 `FTSHARE_API_KEY` 请求头发送；同时发送 `Content-Type: application/json`。缺少凭据时 handler 不会发起请求。本地或内网服务可通过环境变量切换 API 地址：
 
 ```bash
 FTSHARE_BASE_URL=http://127.0.0.1:8000/ python <RUN_PY> stock-list-all-stocks
@@ -167,7 +167,7 @@ cat sub-skills/stock-list-all-stocks/SKILL.md
 
 ## Base URL 配置
 
-`market.ft.tech` 接口默认以 `https://market.ft.tech/gateway` 为基础地址，使用 HTTP GET；每个请求均需在请求头携带 `FTSHARE_API_KEY` 和 `Content-Type: application/json`：
+`market.ft.tech` 接口默认以 `https://ftai.chat/ftshare-gateway` 为基础地址，使用 HTTP GET；每个请求均需在请求头携带 `FTSHARE_API_KEY` 和 `Content-Type: application/json`：
 
 ```text
 /api/v1/market/data/<接口路径>
