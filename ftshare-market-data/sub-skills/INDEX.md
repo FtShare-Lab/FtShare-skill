@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 268 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 274 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -233,10 +233,11 @@
 | `sw-industry-daily-metrics` | 申万行业日度指标 | `/api/v1/market/data/sw-industry/daily-metrics` | 查询单个申万行业的日频估值/资金/量价指标时间序列，包含 PE（LYR/TTM 及分位/中位数）、PB、股息率、换手率、总市值、收盘价、破… | 免费版 | [申万行业日度指标](https://ftai.chat/ftshare-gateway/doc/pages/9p19gdz0.md) |
 | `sw-industry-overview` | 申万行业总览 | `/api/v1/market/data/sw-industry/overview` | 按交易日查询申万行业全部层级（一、二、三级行业）的估值概况快照，含成份股数、PE（LYR/TTM）及历史分位、PB 及分位、股息率及分位。… | 免费版 | [申万行业总览](https://ftai.chat/ftshare-gateway/doc/pages/x1q1shn7.md) |
 
-## 期货数据（21）
+## 期货数据（22）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
+| `a50-history-minute-kline` | A50历史分钟K线 | `/api/v2/market/data/a50-history-minute-kline` | 查询 SGX A50 期货合约的历史分钟 K 线（a50_history_minute_kline，GET /api/v2/market/… | — | A50历史分钟K线 |
 | `a50-realtime-minute-kline` | A50实时分钟K线 | `/api/v4/market/data/a50-realtime-minute-kline` | 查询 SGX A50 期货合约当前 SGX 交易日的实时分钟 K 线（a50_realtime_minute_kline，GET /api… | 专业版 | [A50实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/lydukh9q.md) |
 | `eastmoney-futures-position` | 东方财富期货持仓 | `/api/v1/market/data/eastmoney-futures-position` | 获取东方财富期货每日成交持仓排行榜数据，按合约/会员维度给出成交量、多头、空头、净多头、净空头的排名与持仓量及变化，含多头增/减仓、空头增… | 免费版 | [东方财富期货持仓](https://ftai.chat/ftshare-gateway/doc/pages/7al9wvew.md) |
 | `eastmoney-futures-strange` | 东方财富期货龙虎榜 | `/api/v1/market/data/eastmoney-futures-strange` | 查询东方财富期货龙虎榜面板（成交量/持仓量多空排名等）。用户提到「东财期货龙虎榜」「期货龙虎榜面板」「期货会员排名」「eastmoney … | 免费版 | [东方财富期货龙虎榜](https://ftai.chat/ftshare-gateway/doc/pages/h5s1a7oc.md) |
@@ -259,6 +260,14 @@
 | `member-position-ranking` | 会员持仓排名 | `/api/v2/market/data/member-position-ranking` | 查询指定交易日/交易所/合约/方向的期货会员成交量与持仓排名（品种/合约/方向/会员/成交量或持仓量及变化/净持仓）。用户提到「会员持仓排… | 基础版 | [会员持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/aftwyj12.md) |
 | `nanhua-index-kline` | 南华期货指数日K线 | `/api/v1/market/data/futures/nanhua-index-kline` | 查询南华期货指数日 K 线，覆盖南华系列商品指数（`AD_NH`、`AG_NH`、`AL_NH`、`AO_NH`、`AP_NH` 等）。接… | 免费版 | [南华期货指数日K线](https://ftai.chat/ftshare-gateway/doc/pages/45cmhmre.md) |
 
+## 期权数据（3）
+
+| 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
+|---|---|---|---|---|---|
+| `options-daily-kline` | 期权日线行情 | `/options/daily-kline` | 分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权… | — | 期权日线行情 |
+| `options-greeks` | 期权风险指标 | `/options/greeks` | 分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、D… | — | 期权风险指标 |
+| `options-member-volume-position-rankings` | 期权会员成交持仓排名 | `/options/member-volume-position-rankings` | 查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/me… | — | 期权会员成交持仓排名 |
+
 ## 现货数据（2）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
@@ -275,12 +284,14 @@
 | `hk-periodic-announcements` | 港股定期公告列表 | `/api/v1/market/data/announcements/hk-periodic-announcements` | 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v1/mar… | 免费版 | [港股定期公告列表](https://ftai.chat/ftshare-gateway/doc/pages/cek5eg8i.md) |
 | `hsi-daily-weight` | 恒生指数每日权重 | `/api/v1/market/data/hk/hsi-daily-weight` | 查询恒生系列指数成份股权重（HSI 恒生指数 / HSCEI 国企指数 / HSAIT 等）。按交易日 + 指数/股票过滤（交易日必填）。… | 免费版 | [恒生指数每日权重](https://ftai.chat/ftshare-gateway/doc/pages/99ty9ak0.md) |
 
-## 美股数据（2）
+## 美股数据（4）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `eastmoney-us-stock-daily-ohlc` | 东方财富美股日OHLC | `/api/v1/market/data/eastmoney-us-stock-daily-ohlc` | 查询东财美股历史日 K 线。当用户需要查询东财美股历史日 K 线；有日期范围时按 3 天窗口分批请求，无日期范围时全量拉取，或了解东财美股… | 免费版 | [东方财富美股日OHLC](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md) |
 | `eastmoney-us-stock-list` | 东方财富美股列表 | `/api/v1/market/data/eastmoney-us-stock-list` | 查询东方财富美股列表。Use when user asks for 美股列表、东财美股股票清单或美股代码。 | 免费版 | [东方财富美股列表](https://ftai.chat/ftshare-gateway/doc/pages/h5azbbob.md) |
+| `us-bbo-all` | 美股BBO全市场行情 | `/api/v3/market/data/us-bbo/all` | 查询全部美股标的最新一条 BBO 行情记录中的最新成交价（us_bbo_all，GET /api/v3/market/data/us-bb… | — | 美股BBO全市场行情 |
+| `us-bbo-batch` | 美股BBO批量行情 | `/api/v3/market/data/us-bbo/batch` | 按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价（us_bbo_batch，GET /api/v3/market/… | — | 美股BBO批量行情 |
 
 ## 宏观经济（23）
 

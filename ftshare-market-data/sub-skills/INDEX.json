@@ -11,6 +11,16 @@
       "description": "Get all THS board list (同花顺板块列表). Use when user asks about 同花顺板块列表、概念板块、行业板块、地域板块、证监会板块、有哪些板块。同义：打板。"
     },
     {
+      "skill": "a50-history-minute-kline",
+      "route": "/api/v2/market/data/a50-history-minute-kline",
+      "doc_title": "A50历史分钟K线",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "期货数据",
+      "description": "查询 SGX A50 期货合约的历史分钟 K 线（a50_history_minute_kline，GET /api/v2/market/data/a50-history-minute-kline）。用户问 A50 历史分钟行情、富时中国 A50 期货历史分钟走势、CN2612 指定毫秒时间段分钟 K 线时使用。必填 --futures-code、--since-ts-millis、--until-ts-millis，可选 --market-id、--limit、--interval-value；无分页，原样输出按时间升序排列的分钟 K 线数组。"
+    },
+    {
       "skill": "a50-realtime-minute-kline",
       "route": "/api/v4/market/data/a50-realtime-minute-kline",
       "doc_title": "A50实时分钟K线",
@@ -1561,6 +1571,36 @@
       "description": "查询第 N 个交易日。Use when user asks for 前 N 个交易日、某日期对应的第 N 个交易日或交易日倒推。"
     },
     {
+      "skill": "options-daily-kline",
+      "route": "/options/daily-kline",
+      "doc_title": "期权日线行情",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "期权数据",
+      "description": "分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权、股指期权或商品期权的日线行情、某交易日全部期权收盘/结算/持仓量、某合约历史日线时使用。支持 --security-id、--trade-date、--start-date/--end-date、--exchange、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-greeks",
+      "route": "/options/greeks",
+      "doc_title": "期权风险指标",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "期权数据",
+      "description": "分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、Delta/Gamma/Theta/Vega/Rho，某交易日全部期权风险指标截面，或某合约风险指标时间序列时使用。支持 --trade-date 截面模式、--symbol/--symbols 时间序列模式，以及 --underlying、--exchange、--call-put、--since-date、--until-date、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-member-volume-position-rankings",
+      "route": "/options/member-volume-position-rankings",
+      "doc_title": "期权会员成交持仓排名",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "期权数据",
+      "description": "查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/member-volume-position-rankings）。用户问期权会员成交量排名、多头/空头持仓排名、期货公司期权席位排名、某交易日或某系列期权会员明细与榜单汇总时使用。必填 --series 或 --exchange 二选一，可选 --trade-date；无分页，原样输出含 items 与 summaries 的完整响应。"
+    },
+    {
       "skill": "parsed-industry-reports",
       "route": "/api/v3/market/data/industry-reports",
       "doc_title": "解析后行业研报",
@@ -2599,6 +2639,26 @@
       "tier": "免费版",
       "category": "股票数据",
       "description": "查询中国内地（cn）或香港（hk）市场在指定闭区间内的交易日列表。用户提到「交易日历」「A 股交易日」「港股交易日」「某区间内的交易日」「trading calendar」时使用。返回裸 JSON 对象（market/start_date/end_date/trade_dates），不使用通用 code/message/data 信封。"
+    },
+    {
+      "skill": "us-bbo-all",
+      "route": "/api/v3/market/data/us-bbo/all",
+      "doc_title": "美股BBO全市场行情",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "美股数据",
+      "description": "查询全部美股标的最新一条 BBO 行情记录中的最新成交价（us_bbo_all，GET /api/v3/market/data/us-bbo/all）。用户问美股全市场 BBO、全部美股最新成交价快照、美股标的 BBO 最新价格时使用。无入参、无分页，原样输出按标的代码升序排列的行情数组。"
+    },
+    {
+      "skill": "us-bbo-batch",
+      "route": "/api/v3/market/data/us-bbo/batch",
+      "doc_title": "美股BBO批量行情",
+      "doc_url": "",
+      "doc_md": "",
+      "tier": "",
+      "category": "美股数据",
+      "description": "按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价（us_bbo_batch，GET /api/v3/market/data/us-bbo/batch）。用户问指定美股代码的 BBO 最新成交价、批量查询 AAPL/MSFT/NVDA 最新行情快照时使用。必填 --symbols（逗号分隔，1～20 个），无分页，原样输出按请求标的顺序排列的行情数组。"
     },
     {
       "skill": "usdark-stock-candlesticks",

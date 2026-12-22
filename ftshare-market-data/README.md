@@ -49,7 +49,7 @@ python <RUN_PY> stock-realtime-minute-kline --symbols 600519.SH 000001.SZ
 python <RUN_PY> hk-candlesticks --trade-code 00700.HK --interval-unit day --until-date 2026-03-24
 ```
 
-`<RUN_PY>` 是本目录下 `run.py` 的绝对路径。当前子 skill 仅对应《FtShare 四档套餐全量接口表》及其在线文档（`https://ftai.chat/ftshare-gateway/doc/`）；已下线、未发布和暂不支持的接口不在范围内。
+`<RUN_PY>` 是本目录下 `run.py` 的绝对路径。当前子 skill 对应《FtShare 四档套餐全量接口表》及已发布的公开接口，参数与字段以各子 skill 的 `SKILL.md` 及其在线文档（`https://ftai.chat/ftshare-gateway/doc/`）为准；已下线、未发布和暂不支持的接口不在范围内。
 
 ```json
 {
@@ -134,10 +134,11 @@ python run.py stock-ipos --all
 | **债券专题** | 9 | `cb-lists`、`convertible-bond-candlesticks`、`convertible-bond-candlesticks-batch`、`convertible-bond-minutes`、`convertible-bond-realtime-day-kline`、`convertible-bond-realtime-minute-kline`、`convertible-bond-szse-directed-trades`、`convertible-bond-szse-matching-trades` 等 9 个 |
 | **公募基金** | 18 | `fund-asset-allocation-single-fund-paginated`、`fund-basicinfo-single-fund`、`fund-cal-return-single-fund-specific-period`、`fund-classification-single-fund`、`fund-company-list-paginated`、`fund-fee-single-fund-paginated`、`fund-holder-structure-single-fund`、`fund-index-tracking-funds` 等 18 个 |
 | **指数专题** | 16 | `global-index-daily-kline`、`index-candlesticks`、`index-candlesticks-batch`、`index-description-all`、`index-description-paginated`、`index-minutes`、`index-minutes-batch`、`index-realtime-day-kline` 等 16 个 |
-| **期货数据** | 21 | `a50-realtime-minute-kline`、`eastmoney-futures-position`、`eastmoney-futures-strange`、`futures-base-data`、`futures-daily-kline`、`futures-dominant-mapping`、`futures-kline`、`futures-kline-batch` 等 21 个 |
+| **期货数据** | 22 | `a50-history-minute-kline`、`a50-realtime-minute-kline`、`eastmoney-futures-position`、`eastmoney-futures-strange`、`futures-base-data`、`futures-daily-kline`、`futures-dominant-mapping`、`futures-kline` 等 22 个 |
+| **期权数据** | 3 | `options-daily-kline`、`options-greeks`、`options-member-volume-position-rankings` |
 | **现货数据** | 2 | `bullion-price`、`sge-spot-description-all` |
 | **港股数据** | 4 | `hk-candlesticks`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
-| **美股数据** | 2 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list` |
+| **美股数据** | 4 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-bbo-all`、`us-bbo-batch` |
 | **宏观经济** | 23 | `chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly`、`economic-china-industrial-added-value-monthly` 等 23 个 |
 | **大模型语料** | 9 | `market-announcements`、`parsed-industry-reports`、`parsed-stock-reports`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses` 等 9 个 |
 | **暗盘数据** | 4 | `usdark-stock-candlesticks`、`usdark-stock-intraday`、`usdark-stock-minutes`、`usdark-symbols` |

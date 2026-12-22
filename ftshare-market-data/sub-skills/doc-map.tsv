@@ -267,3 +267,9 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/usdark/stock-candlesticks	暗盘历史日K线	https://ftai.chat/ftshare-gateway/doc/p/ipormkux	免费版	暗盘数据
 /api/v2/market/data/usdark/stock_minutes	暗盘历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/uu1j0o4n	基础版	暗盘数据
 /api/v4/market/data/a50-realtime-minute-kline	A50实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/lydukh9q	专业版	期货数据
+/api/v2/market/data/a50-history-minute-kline	A50历史分钟K线			期货数据
+/options/daily-kline	期权日线行情			期权数据
+/options/greeks	期权风险指标			期权数据
+/options/member-volume-position-rankings	期权会员成交持仓排名			期权数据
+/api/v3/market/data/us-bbo/all	美股BBO全市场行情			美股数据
+/api/v3/market/data/us-bbo/batch	美股BBO批量行情			美股数据
