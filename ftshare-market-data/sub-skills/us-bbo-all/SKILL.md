@@ -5,7 +5,7 @@ description: 查询全部美股标的最新一条 BBO 行情记录中的最新�
 
 # 美股BBO全市场行情
 
-接口：`GET /api/v3/market/data/us-bbo/all`。
+接口：`GET /api/v3/market/data/us-bbo/all`。在线文档：[《美股BBO全市场行情》](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md)
 
 ## 1. 接口描述
 

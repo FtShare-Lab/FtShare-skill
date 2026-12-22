@@ -5,7 +5,7 @@ description: 查询 SGX A50 期货合约的历史分钟 K 线（a50_history_minu
 
 # A50历史分钟K线
 
-接口：`GET /api/v2/market/data/a50-history-minute-kline`。
+接口：`GET /api/v2/market/data/a50-history-minute-kline`。在线文档：[《A50历史分钟K线》](https://ftai.chat/ftshare-gateway/doc/pages/luyvae4i.md)
 
 ## 1. 接口描述
 

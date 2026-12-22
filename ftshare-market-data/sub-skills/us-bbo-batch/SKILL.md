@@ -5,7 +5,7 @@ description: 按一个或多个美股标的批量查询各自最新一条 BBO �
 
 # 美股BBO批量行情
 
-接口：`GET /api/v3/market/data/us-bbo/batch`。
+接口：`GET /api/v3/market/data/us-bbo/batch`。在线文档：[《美股BBO批量行情》](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md)
 
 ## 1. 接口描述
 

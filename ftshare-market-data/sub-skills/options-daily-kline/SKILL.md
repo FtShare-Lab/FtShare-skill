@@ -5,7 +5,7 @@ description: 分页查询 8 个交易所的期权日线行情（options_daily，
 
 # 期权日线行情
 
-接口：`GET /options/daily-kline`。
+接口：`GET /options/daily-kline`。在线文档：[《期权日线行情》](https://ftai.chat/ftshare-gateway/doc/pages/7utwl06n.md)
 
 ## 1. 接口描述
 

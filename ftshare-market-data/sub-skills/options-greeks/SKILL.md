@@ -5,7 +5,7 @@ description: 分页查询沪深 ETF 期权风险指标（options_greeks，GET /o
 
 # 期权风险指标
 
-接口：`GET /options/greeks`。
+接口：`GET /options/greeks`。在线文档：[《期权风险指标》](https://ftai.chat/ftshare-gateway/doc/pages/bp0abn67.md)
 
 ## 1. 接口描述
 

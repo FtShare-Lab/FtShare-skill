@@ -5,7 +5,7 @@ description: 查询期权会员成交与持仓排名（options_member_volume_pos
 
 # 期权会员成交持仓排名
 
-接口：`GET /options/member-volume-position-rankings`。
+接口：`GET /options/member-volume-position-rankings`。在线文档：[《期权会员成交持仓排名》](https://ftai.chat/ftshare-gateway/doc/pages/ngfauaqx.md)
 
 ## 1. 接口描述
 

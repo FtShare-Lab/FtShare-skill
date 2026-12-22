@@ -237,7 +237,7 @@
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
-| `a50-history-minute-kline` | A50历史分钟K线 | `/api/v2/market/data/a50-history-minute-kline` | 查询 SGX A50 期货合约的历史分钟 K 线（a50_history_minute_kline，GET /api/v2/market/… | — | A50历史分钟K线 |
+| `a50-history-minute-kline` | A50历史分钟K线 | `/api/v2/market/data/a50-history-minute-kline` | 查询 SGX A50 期货合约的历史分钟 K 线（a50_history_minute_kline，GET /api/v2/market/… | 基础版 | [A50历史分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/luyvae4i.md) |
 | `a50-realtime-minute-kline` | A50实时分钟K线 | `/api/v4/market/data/a50-realtime-minute-kline` | 查询 SGX A50 期货合约当前 SGX 交易日的实时分钟 K 线（a50_realtime_minute_kline，GET /api… | 专业版 | [A50实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/lydukh9q.md) |
 | `eastmoney-futures-position` | 东方财富期货持仓 | `/api/v1/market/data/eastmoney-futures-position` | 获取东方财富期货每日成交持仓排行榜数据，按合约/会员维度给出成交量、多头、空头、净多头、净空头的排名与持仓量及变化，含多头增/减仓、空头增… | 免费版 | [东方财富期货持仓](https://ftai.chat/ftshare-gateway/doc/pages/7al9wvew.md) |
 | `eastmoney-futures-strange` | 东方财富期货龙虎榜 | `/api/v1/market/data/eastmoney-futures-strange` | 查询东方财富期货龙虎榜面板（成交量/持仓量多空排名等）。用户提到「东财期货龙虎榜」「期货龙虎榜面板」「期货会员排名」「eastmoney … | 免费版 | [东方财富期货龙虎榜](https://ftai.chat/ftshare-gateway/doc/pages/h5s1a7oc.md) |
@@ -264,9 +264,9 @@
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
-| `options-daily-kline` | 期权日线行情 | `/options/daily-kline` | 分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权… | — | 期权日线行情 |
-| `options-greeks` | 期权风险指标 | `/options/greeks` | 分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、D… | — | 期权风险指标 |
-| `options-member-volume-position-rankings` | 期权会员成交持仓排名 | `/options/member-volume-position-rankings` | 查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/me… | — | 期权会员成交持仓排名 |
+| `options-daily-kline` | 期权日线行情 | `/options/daily-kline` | 分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权… | 免费版 | [期权日线行情](https://ftai.chat/ftshare-gateway/doc/pages/7utwl06n.md) |
+| `options-greeks` | 期权风险指标 | `/options/greeks` | 分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、D… | 免费版 | [期权风险指标](https://ftai.chat/ftshare-gateway/doc/pages/bp0abn67.md) |
+| `options-member-volume-position-rankings` | 期权会员成交持仓排名 | `/options/member-volume-position-rankings` | 查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/me… | 免费版 | [期权会员成交持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/ngfauaqx.md) |
 
 ## 现货数据（2）
 
@@ -290,8 +290,8 @@
 |---|---|---|---|---|---|
 | `eastmoney-us-stock-daily-ohlc` | 东方财富美股日OHLC | `/api/v1/market/data/eastmoney-us-stock-daily-ohlc` | 查询东财美股历史日 K 线。当用户需要查询东财美股历史日 K 线；有日期范围时按 3 天窗口分批请求，无日期范围时全量拉取，或了解东财美股… | 免费版 | [东方财富美股日OHLC](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md) |
 | `eastmoney-us-stock-list` | 东方财富美股列表 | `/api/v1/market/data/eastmoney-us-stock-list` | 查询东方财富美股列表。Use when user asks for 美股列表、东财美股股票清单或美股代码。 | 免费版 | [东方财富美股列表](https://ftai.chat/ftshare-gateway/doc/pages/h5azbbob.md) |
-| `us-bbo-all` | 美股BBO全市场行情 | `/api/v3/market/data/us-bbo/all` | 查询全部美股标的最新一条 BBO 行情记录中的最新成交价（us_bbo_all，GET /api/v3/market/data/us-bb… | — | 美股BBO全市场行情 |
-| `us-bbo-batch` | 美股BBO批量行情 | `/api/v3/market/data/us-bbo/batch` | 按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价（us_bbo_batch，GET /api/v3/market/… | — | 美股BBO批量行情 |
+| `us-bbo-all` | 美股BBO全市场行情 | `/api/v3/market/data/us-bbo/all` | 查询全部美股标的最新一条 BBO 行情记录中的最新成交价（us_bbo_all，GET /api/v3/market/data/us-bb… | 进阶版 | [美股BBO全市场行情](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md) |
+| `us-bbo-batch` | 美股BBO批量行情 | `/api/v3/market/data/us-bbo/batch` | 按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价（us_bbo_batch，GET /api/v3/market/… | 进阶版 | [美股BBO批量行情](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md) |
 
 ## 宏观经济（23）
 
