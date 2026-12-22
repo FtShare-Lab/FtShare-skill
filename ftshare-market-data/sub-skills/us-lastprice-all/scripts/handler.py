@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""查询全部美股标的最新一条 BBO 行情记录中的最新成交价。"""
+"""查询全部美股标的最新价，返回通过公开渠道获取的数据。"""
 import argparse
 import json
 import os
@@ -12,7 +12,7 @@ SAFE_URLOPENER = urllib.request.build_opener()
 
 BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 _REQUEST_HEADERS = {"FTSHARE_API_KEY": os.environ["FTSHARE_API_KEY"], "Content-Type": "application/json"} if os.environ.get("FTSHARE_API_KEY") else {}
-ENDPOINT = "/api/v3/market/data/us-bbo/all"
+ENDPOINT = "/api/v1/market/data/us-lastprice/all"
 
 
 def _require_api_key():
@@ -60,7 +60,7 @@ def fetch():
 
 def main():
     _require_api_key()
-    parser = argparse.ArgumentParser(description="查询全部美股标的最新 BBO 最新成交价")
+    parser = argparse.ArgumentParser(description="查询全部美股标的最新价")
     parser.parse_args()
 
     payload = fetch()

@@ -1,20 +1,20 @@
 ---
-name: us-bbo-batch
-description: 按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价（us_bbo_batch，GET /api/v3/market/data/us-bbo/batch）。用户问指定美股代码的 BBO 最新成交价、批量查询 AAPL/MSFT/NVDA 最新行情快照时使用。必填 --symbols（逗号分隔，1～20 个），无分页，原样输出按请求标的顺序排列的行情数组。
+name: us-lastprice-batch
+description: 按一个或多个美股标的批量查询最新价，返回通过公开渠道获取的数据（us_lastprice_batch，GET /api/v1/market/data/us-lastprice/batch）。用户问指定美股代码的最新价、批量查询 AAPL/MSFT/NVDA 最新行情快照时使用。必填 --symbols（逗号分隔，1～20 个），无分页，原样输出按请求标的顺序排列的行情数组。
 ---
 
-# 美股BBO批量行情
+# 美股最新价批量行情
 
-接口：`GET /api/v3/market/data/us-bbo/batch`。在线文档：[《美股BBO批量行情》](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md)
+接口：`GET /api/v1/market/data/us-lastprice/batch`。在线文档：[《美股最新价批量行情》](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
-| 接口名称 | 美股BBO批量行情（us_bbo_batch） |
-| 外部接口 | `GET /api/v3/market/data/us-bbo/batch` |
+| 接口名称 | 美股最新价批量行情（us_lastprice_batch） |
+| 外部接口 | `GET /api/v1/market/data/us-lastprice/batch` |
 | 请求方式 | GET（query 参数，`symbols` 使用逗号分隔） |
-| 适用场景 | 按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价 |
+| 适用场景 | 按一个或多个美股标的批量查询最新价，数据通过公开渠道获取 |
 | 数据范围 | 最新交易日快照，无历史时间维度；非交易日请求返回最近交易日的数据 |
 | 单次限量 | `symbols` 必填，去重后 1～20 个标的；每个标的最多返回 1 条，无分页 |
 
@@ -39,8 +39,8 @@ description: 按一个或多个美股标的批量查询各自最新一条 BBO �
 ## 4. 调用方式
 
 ```bash
-python <RUN_PY> us-bbo-batch --symbols AAPL,MSFT,NVDA
-python <RUN_PY> us-bbo-batch --symbols AAPL
+python <RUN_PY> us-lastprice-batch --symbols AAPL,MSFT,NVDA
+python <RUN_PY> us-lastprice-batch --symbols AAPL
 ```
 
 > `<RUN_PY>` 为主 `SKILL.md` 同级的 `run.py` 绝对路径。

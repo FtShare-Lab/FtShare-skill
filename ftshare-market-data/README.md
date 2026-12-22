@@ -138,7 +138,7 @@ python run.py stock-ipos --all
 | **期权数据** | 3 | `options-daily-kline`、`options-greeks`、`options-member-volume-position-rankings` |
 | **现货数据** | 2 | `bullion-price`、`sge-spot-description-all` |
 | **港股数据** | 4 | `hk-candlesticks`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
-| **美股数据** | 4 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-bbo-all`、`us-bbo-batch` |
+| **美股数据** | 4 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-lastprice-all`、`us-lastprice-batch` |
 | **宏观经济** | 23 | `chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly`、`economic-china-industrial-added-value-monthly` 等 23 个 |
 | **大模型语料** | 9 | `market-announcements`、`parsed-industry-reports`、`parsed-stock-reports`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses` 等 9 个 |
 | **暗盘数据** | 4 | `usdark-stock-candlesticks`、`usdark-stock-intraday`、`usdark-stock-minutes`、`usdark-symbols` |

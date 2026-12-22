@@ -271,5 +271,5 @@ route	doc_title	doc_url	tier	category
 /options/daily-kline	期权日线行情	https://ftai.chat/ftshare-gateway/doc/p/7utwl06n	免费版	期权数据
 /options/greeks	期权风险指标	https://ftai.chat/ftshare-gateway/doc/p/bp0abn67	免费版	期权数据
 /options/member-volume-position-rankings	期权会员成交持仓排名	https://ftai.chat/ftshare-gateway/doc/p/ngfauaqx	免费版	期权数据
-/api/v3/market/data/us-bbo/all	美股BBO全市场行情	https://ftai.chat/ftshare-gateway/doc/p/s346juox	进阶版	美股数据
-/api/v3/market/data/us-bbo/batch	美股BBO批量行情	https://ftai.chat/ftshare-gateway/doc/p/i84yejgh	进阶版	美股数据
+/api/v1/market/data/us-lastprice/all	美股最新价全市场行情	https://ftai.chat/ftshare-gateway/doc/p/s346juox	免费版	美股数据
+/api/v1/market/data/us-lastprice/batch	美股最新价批量行情	https://ftai.chat/ftshare-gateway/doc/p/i84yejgh	免费版	美股数据

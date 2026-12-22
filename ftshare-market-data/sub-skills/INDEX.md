@@ -290,8 +290,8 @@
 |---|---|---|---|---|---|
 | `eastmoney-us-stock-daily-ohlc` | 东方财富美股日OHLC | `/api/v1/market/data/eastmoney-us-stock-daily-ohlc` | 查询东财美股历史日 K 线。当用户需要查询东财美股历史日 K 线；有日期范围时按 3 天窗口分批请求，无日期范围时全量拉取，或了解东财美股… | 免费版 | [东方财富美股日OHLC](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md) |
 | `eastmoney-us-stock-list` | 东方财富美股列表 | `/api/v1/market/data/eastmoney-us-stock-list` | 查询东方财富美股列表。Use when user asks for 美股列表、东财美股股票清单或美股代码。 | 免费版 | [东方财富美股列表](https://ftai.chat/ftshare-gateway/doc/pages/h5azbbob.md) |
-| `us-bbo-all` | 美股BBO全市场行情 | `/api/v3/market/data/us-bbo/all` | 查询全部美股标的最新一条 BBO 行情记录中的最新成交价（us_bbo_all，GET /api/v3/market/data/us-bb… | 进阶版 | [美股BBO全市场行情](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md) |
-| `us-bbo-batch` | 美股BBO批量行情 | `/api/v3/market/data/us-bbo/batch` | 按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价（us_bbo_batch，GET /api/v3/market/… | 进阶版 | [美股BBO批量行情](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md) |
+| `us-lastprice-all` | 美股最新价全市场行情 | `/api/v1/market/data/us-lastprice/all` | 查询全部美股标的最新价，返回通过公开渠道获取的数据（us_lastprice_all，GET /api/v1/market/data/us… | 免费版 | [美股最新价全市场行情](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md) |
+| `us-lastprice-batch` | 美股最新价批量行情 | `/api/v1/market/data/us-lastprice/batch` | 按一个或多个美股标的批量查询最新价，返回通过公开渠道获取的数据（us_lastprice_batch，GET /api/v1/market… | 免费版 | [美股最新价批量行情](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md) |
 
 ## 宏观经济（23）
 

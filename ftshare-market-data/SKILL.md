@@ -78,8 +78,8 @@ python <RUN_PY> a50-history-minute-kline --futures-code CN2612 --since-ts-millis
 python <RUN_PY> options-daily-kline --trade-date 20261218 --exchange SSE --page 1 --page-size 5
 python <RUN_PY> options-greeks --trade-date 20261218 --exchange SSE --page 1 --page-size 5
 python <RUN_PY> options-member-volume-position-rankings --exchange CFFEX --trade-date 20261218
-python <RUN_PY> us-bbo-all
-python <RUN_PY> us-bbo-batch --symbols AAPL,MSFT,NVDA
+python <RUN_PY> us-lastprice-all
+python <RUN_PY> us-lastprice-batch --symbols AAPL,MSFT,NVDA
 ```
 
 下载类：

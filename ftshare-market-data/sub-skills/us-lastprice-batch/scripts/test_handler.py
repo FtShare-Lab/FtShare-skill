@@ -12,7 +12,7 @@ HANDLER = Path(__file__).with_name("handler.py")
 
 
 def load_handler():
-    spec = importlib.util.spec_from_file_location("us_bbo_batch_handler", HANDLER)
+    spec = importlib.util.spec_from_file_location("us_lastprice_batch_handler", HANDLER)
     module = importlib.util.module_from_spec(spec)
     assert spec.loader is not None
     spec.loader.exec_module(module)
@@ -60,7 +60,7 @@ def test_v3_route_forwards_symbols_and_passes_through_envelope(monkeypatch, caps
     requests = run_main(module, monkeypatch, ["--symbols", "AAPL, MSFT"], response)
 
     url = urlparse(requests[0].full_url)
-    assert url.path.endswith("/api/v3/market/data/us-bbo/batch")
+    assert url.path.endswith("/api/v1/market/data/us-lastprice/batch")
     assert parse_qs(url.query) == {"symbols": ["AAPL,MSFT"]}
     assert json.loads(capsys.readouterr().out) == response
 

@@ -12,7 +12,7 @@ HANDLER = Path(__file__).with_name("handler.py")
 
 
 def load_handler():
-    spec = importlib.util.spec_from_file_location("us_bbo_all_handler", HANDLER)
+    spec = importlib.util.spec_from_file_location("us_lastprice_all_handler", HANDLER)
     module = importlib.util.module_from_spec(spec)
     assert spec.loader is not None
     spec.loader.exec_module(module)
@@ -55,7 +55,7 @@ def test_v3_route_has_no_query_and_passes_through_envelope(monkeypatch, capsys):
     module.main()
 
     url = urlparse(requests[0].full_url)
-    assert url.path.endswith("/api/v3/market/data/us-bbo/all")
+    assert url.path.endswith("/api/v1/market/data/us-lastprice/all")
     assert url.query == ""
     assert json.loads(capsys.readouterr().out) == response
 

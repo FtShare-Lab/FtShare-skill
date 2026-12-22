@@ -1,20 +1,20 @@
 ---
-name: us-bbo-all
-description: 查询全部美股标的最新一条 BBO 行情记录中的最新成交价（us_bbo_all，GET /api/v3/market/data/us-bbo/all）。用户问美股全市场 BBO、全部美股最新成交价快照、美股标的 BBO 最新价格时使用。无入参、无分页，原样输出按标的代码升序排列的行情数组。
+name: us-lastprice-all
+description: 查询全部美股标的最新价，返回通过公开渠道获取的数据（us_lastprice_all，GET /api/v1/market/data/us-lastprice/all）。用户问美股全市场最新价、全部美股最新价快照、美股标的最新价时使用。无入参、无分页，原样输出按标的代码升序排列的行情数组。
 ---
 
-# 美股BBO全市场行情
+# 美股最新价全市场行情
 
-接口：`GET /api/v3/market/data/us-bbo/all`。在线文档：[《美股BBO全市场行情》](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md)
+接口：`GET /api/v1/market/data/us-lastprice/all`。在线文档：[《美股最新价全市场行情》](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
-| 接口名称 | 美股BBO全市场行情（us_bbo_all） |
-| 外部接口 | `GET /api/v3/market/data/us-bbo/all` |
+| 接口名称 | 美股最新价全市场行情（us_lastprice_all） |
+| 外部接口 | `GET /api/v1/market/data/us-lastprice/all` |
 | 请求方式 | GET（无 query 参数） |
-| 适用场景 | 获取全部美股标的各自最新一条 BBO 行情记录中的最新成交价 |
+| 适用场景 | 查询全部美股标的最新价，数据通过公开渠道获取 |
 | 数据范围 | 最新交易日快照，无历史时间维度；非交易日请求返回最近交易日的数据 |
 | 单次限量 | 无入参，无分页，一次返回最新交易日全部标的；每个标的最多一条 |
 
@@ -37,7 +37,7 @@ description: 查询全部美股标的最新一条 BBO 行情记录中的最新�
 ## 4. 调用方式
 
 ```bash
-python <RUN_PY> us-bbo-all
+python <RUN_PY> us-lastprice-all
 ```
 
 > `<RUN_PY>` 为主 `SKILL.md` 同级的 `run.py` 绝对路径。

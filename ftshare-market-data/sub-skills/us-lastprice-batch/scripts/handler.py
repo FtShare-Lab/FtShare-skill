@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""按一个或多个美股标的批量查询各自最新一条 BBO 行情记录中的最新成交价。"""
+"""按一个或多个美股标的批量查询最新价，返回通过公开渠道获取的数据。"""
 import argparse
 import json
 import os
@@ -13,7 +13,7 @@ SAFE_URLOPENER = urllib.request.build_opener()
 
 BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 _REQUEST_HEADERS = {"FTSHARE_API_KEY": os.environ["FTSHARE_API_KEY"], "Content-Type": "application/json"} if os.environ.get("FTSHARE_API_KEY") else {}
-ENDPOINT = "/api/v3/market/data/us-bbo/batch"
+ENDPOINT = "/api/v1/market/data/us-lastprice/batch"
 MAX_SYMBOLS = 20
 SYMBOL_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9.-]{0,19}$")
 
@@ -74,7 +74,7 @@ def fetch(params):
 
 def main():
     _require_api_key()
-    parser = argparse.ArgumentParser(description="批量查询多个美股标的最新 BBO 最新成交价")
+    parser = argparse.ArgumentParser(description="批量查询多个美股标的最新价")
     parser.add_argument("--symbols", required=True,
                         help="美股代码列表，逗号分隔，1～20 个，例如 AAPL,MSFT,NVDA")
     args = parser.parse_args()
