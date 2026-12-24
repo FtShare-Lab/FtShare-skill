@@ -1071,6 +1071,16 @@
       "description": "批量查询多个期货合约的历史 K 线（futures_kline_batch，GET /api/v2/market/data/futures/kline/batch）。用户问多只期货合约日/周/月/季 K 线、批量期货开高低收、期货批量行情、多合约对比 K 线时使用。"
     },
     {
+      "skill": "futures-kline-pattern-annotations",
+      "route": "/api/v3/market/data/futures/kline-pattern-annotations",
+      "doc_title": "期货K线形态标注",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/lvfth2n7",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/lvfth2n7.md",
+      "tier": "进阶版",
+      "category": "期货数据",
+      "description": "分页查询期货 K 线形态标注（futures_kline_pattern_annotations，GET /api/v3/market/data/futures/kline-pattern-annotations）。用户问期货 K 线形态识别、某合约形态标注、形态窗口/方向/状态/置信度/关键点位时使用。支持 --date、--futures-code、--pattern、--version、--page、--page-size；无必填参数。"
+    },
+    {
       "skill": "futures-limit",
       "route": "/api/v1/market/data/futures/ft-limit",
       "doc_title": "期货合约涨跌停价",
@@ -1431,6 +1441,46 @@
       "description": "查询指定标的的对外涨停归因报告，成功时 `data.text` 为报告 Markdown 原文。可用参数：--date、--security_code。接口：GET /api/v3/market/data/limit-up-reports/public-report。同义：打板。"
     },
     {
+      "skill": "lof-candlesticks",
+      "route": "/api/v1/market/data/lof-candlesticks",
+      "doc_title": "LOFK线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/shq99pr9",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/shq99pr9.md",
+      "tier": "免费版",
+      "category": "LOF专题",
+      "description": "查询单只 LOF 历史日/周/月/年 K 线（lof_candlesticks，GET /api/v1/market/data/lof-candlesticks）。用户问某只 LOF 的日/周/月/年 K 线、开高低收、前/后复权时使用。必填 --symbol、--interval-unit、--since-ts-millis、--until-ts-millis；可选 --adjust-kind、--limit。"
+    },
+    {
+      "skill": "lof-candlesticks-batch",
+      "route": "/api/v2/market/data/lof-candlesticks/batch",
+      "doc_title": "批量LOFK线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/h6li47nc",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/h6li47nc.md",
+      "tier": "基础版",
+      "category": "LOF专题",
+      "description": "批量查询多只 LOF 历史日/周/月/年 K 线（lof_candlesticks_batch，GET /api/v2/market/data/lof-candlesticks/batch）。用户问多只 LOF 的日/周/月/年 K 线、批量 LOF 开高低收、多只 LOF 对比 K 线时使用。必填 --symbols、--interval-unit、--until-ts-millis；--since-ts-millis 与 --limit 至少提供一个；可选 --adjust-kind。"
+    },
+    {
+      "skill": "lof-realtime-day-kline",
+      "route": "/api/v4/market/data/lof-realtime-day-kline",
+      "doc_title": "LOF实时日K线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/y22c4t0o",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/y22c4t0o.md",
+      "tier": "专业版",
+      "category": "LOF专题",
+      "description": "查询 LOF 当前交易日的实时日 K 线（lof_realtime_day_kline，GET /api/v4/market/data/lof-realtime-day-kline）。用户问 LOF 实时日 K、LOF 今日开高低收、多只 LOF 当日行情时使用。必填 --symbols；无分页，原样输出按输入顺序分组的 symbol/items/total 数组。"
+    },
+    {
+      "skill": "lof-realtime-minute-kline",
+      "route": "/api/v4/market/data/lof-realtime-minute-kline",
+      "doc_title": "LOF实时分钟K线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/enpj04xy",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/enpj04xy.md",
+      "tier": "专业版",
+      "category": "LOF专题",
+      "description": "查询 LOF 当前交易日实时 1 分钟 K 线（lof_realtime_minute_kline，GET /api/v4/market/data/lof-realtime-minute-kline）。用户问 LOF 实时分钟行情、LOF 盘中走势、某只或多只 LOF 今日分钟 K 线时使用。必填 --symbols，1～20 个；无分页，原样输出按输入顺序分组的 symbol/items/total 数组。"
+    },
+    {
       "skill": "major-contract-by-date",
       "route": "/api/v1/market/data/corporate/contract",
       "doc_title": "重大合同",
@@ -1589,6 +1639,46 @@
       "tier": "免费版",
       "category": "期权数据",
       "description": "分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、Delta/Gamma/Theta/Vega/Rho，某交易日全部期权风险指标截面，或某合约风险指标时间序列时使用。支持 --trade-date 截面模式、--symbol/--symbols 时间序列模式，以及 --underlying、--exchange、--call-put、--since-date、--until-date、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-institution-position-ranking",
+      "route": "/options/institution-position-ranking",
+      "doc_title": "期权机构持仓量排名",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/jcwsvdq3",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/jcwsvdq3.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询沪深 ETF 期权机构持仓量排名（options_institution_position_ranking，GET /options/institution-position-ranking）。用户问期权机构持仓量排名、ETF 期权会员持仓前 5 名、某标的或某交易日机构持仓占比时使用。支持 --security-id、--exchange、--trade-date、--start-date/--end-date、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-institution-volume-ranking",
+      "route": "/options/institution-volume-ranking",
+      "doc_title": "期权机构成交量排名",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/wk16umza",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/wk16umza.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询沪深 ETF 期权机构成交量排名（options_institution_volume_ranking，GET /options/institution-volume-ranking）。用户问期权机构成交量排名、ETF 期权会员成交量前 5 名、某标的或某交易日机构成交占比时使用。支持 --security-id、--exchange、--trade-date、--start-date/--end-date、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-market-daily",
+      "route": "/options/market-daily",
+      "doc_title": "期权标的日成交持仓汇总",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/5jhn4lyw",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/5jhn4lyw.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询沪深 ETF 期权标的日成交持仓汇总（options_market_daily，GET /options/market-daily）。用户问 ETF 期权标的日成交额、成交量、认购认沽成交量、持仓量、PCR 认沽认购比率时使用。支持 --security-id、--trade-date、--start-date/--end-date、--exchange、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-market-monthly",
+      "route": "/options/market-monthly",
+      "doc_title": "期权标的月成交持仓汇总",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/116vc44y",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/116vc44y.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询沪深 ETF 期权标的月成交持仓汇总（options_market_monthly，GET /options/market-monthly）。用户问 ETF 期权标的月累计成交额、成交量、月末持仓量、PCR、当月交易日数与日均成交量时使用。支持 --month、--start-month/--end-month、--security-id、--exchange、--fields、--page、--page-size 与 --all 自动翻页。"
     },
     {
       "skill": "options-member-volume-position-rankings",

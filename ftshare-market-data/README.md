@@ -131,11 +131,12 @@ python run.py stock-ipos --all
 |---|---|---|
 | **股票数据** | 143 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-details-full`、`abnormal-trading-overview`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions`、`ashare-news-sentiment-factors` 等 143 个 |
 | **ETF专题** | 17 | `etf-adjust-factor`、`etf-announcements`、`etf-candlesticks`、`etf-candlesticks-batch`、`etf-component-details`、`etf-components-all`、`etf-description-all`、`etf-minutes` 等 17 个 |
+| **LOF专题** | 4 | `lof-candlesticks`、`lof-candlesticks-batch`、`lof-realtime-day-kline`、`lof-realtime-minute-kline` |
 | **债券专题** | 9 | `cb-lists`、`convertible-bond-candlesticks`、`convertible-bond-candlesticks-batch`、`convertible-bond-minutes`、`convertible-bond-realtime-day-kline`、`convertible-bond-realtime-minute-kline`、`convertible-bond-szse-directed-trades`、`convertible-bond-szse-matching-trades` 等 9 个 |
 | **公募基金** | 18 | `fund-asset-allocation-single-fund-paginated`、`fund-basicinfo-single-fund`、`fund-cal-return-single-fund-specific-period`、`fund-classification-single-fund`、`fund-company-list-paginated`、`fund-fee-single-fund-paginated`、`fund-holder-structure-single-fund`、`fund-index-tracking-funds` 等 18 个 |
 | **指数专题** | 16 | `global-index-daily-kline`、`index-candlesticks`、`index-candlesticks-batch`、`index-description-all`、`index-description-paginated`、`index-minutes`、`index-minutes-batch`、`index-realtime-day-kline` 等 16 个 |
-| **期货数据** | 22 | `a50-history-minute-kline`、`a50-realtime-minute-kline`、`eastmoney-futures-position`、`eastmoney-futures-strange`、`futures-base-data`、`futures-daily-kline`、`futures-dominant-mapping`、`futures-kline` 等 22 个 |
-| **期权数据** | 3 | `options-daily-kline`、`options-greeks`、`options-member-volume-position-rankings` |
+| **期货数据** | 23 | `a50-history-minute-kline`、`a50-realtime-minute-kline`、`eastmoney-futures-position`、`eastmoney-futures-strange`、`futures-base-data`、`futures-daily-kline`、`futures-dominant-mapping`、`futures-kline` 等 23 个 |
+| **期权数据** | 7 | `options-daily-kline`、`options-greeks`、`options-institution-position-ranking`、`options-institution-volume-ranking`、`options-market-daily`、`options-market-monthly`、`options-member-volume-position-rankings` |
 | **现货数据** | 2 | `bullion-price`、`sge-spot-description-all` |
 | **港股数据** | 4 | `hk-candlesticks`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
 | **美股数据** | 4 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-lastprice-all`、`us-lastprice-batch` |

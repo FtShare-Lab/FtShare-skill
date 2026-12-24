@@ -29,7 +29,7 @@ README = ROOT / "README.md"
 README_BEGIN = "<!-- BEGIN: skills-table -->"
 README_END = "<!-- END: skills-table -->"
 CATEGORY_ORDER = [
-    "股票数据", "ETF专题", "债券专题", "公募基金", "指数专题", "期货数据",
+    "股票数据", "ETF专题", "LOF专题", "债券专题", "公募基金", "指数专题", "期货数据",
     "期权数据", "现货数据", "港股数据", "美股数据", "宏观经济", "大模型语料",
 ]
 
