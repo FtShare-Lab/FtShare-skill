@@ -1,6 +1,6 @@
 ---
 name: ftshare-market-data
-description: FtShare 市场数据技能集。根据用户对股票、ETF、指数、基金、可转债、期货、港股、美股、资金流、财务数据或宏观数据的查询意图，匹配并执行对应子 skill。
+description: FtShare 市场数据技能集。根据用户对股票、ETF、LOF、指数、基金、可转债、期货、期权、港股、美股、资金流、财务数据或宏观数据的查询意图，匹配并执行对应子 skill。
 ---
 
 # FtShare Market Data Skills
@@ -20,8 +20,8 @@ python <RUN_PY> <子skill名> [参数...]
 - 所有请求必须提供 `FTSHARE_API_KEY` 环境变量。
 - handler 将其作为 `FTSHARE_API_KEY` 请求头发送，并设置 `Content-Type: application/json`。
 - 未设置凭据时，handler 在发起请求前以非零状态退出。
-- 默认基础地址为 `https://market.ft.tech/gateway`，可通过 `FTSHARE_BASE_URL` 覆盖。
-- 请求使用各子 skill 文档声明的 `/api/v1`、`/api/v2`、`/api/v3` 或 `/api/v4` 路由；handler 会限制请求 scheme 和 host 与基础地址一致。
+- 默认基础地址为 `https://ftai.chat/ftshare-gateway`，可通过 `FTSHARE_BASE_URL` 覆盖。
+- 请求使用各子 skill 文档声明的 `/api/v1`、`/api/v2`、`/api/v3`、`/api/v4` 或 `/options/...` 等公开路由；handler 会限制请求 scheme 和 host 与基础地址一致。
 
 ## 常用示例
 
@@ -74,6 +74,20 @@ python <RUN_PY> sector-knowledge-facts --sector-name A股半导体 --fact-catego
 python <RUN_PY> sector-knowledge-insights --sector-name A股半导体 --insight-category 产业景气研判 --min-confidence 0.8 --sort confidence
 python <RUN_PY> futures-dominant-mapping --trade-date 20261123 --rule-version v2
 python <RUN_PY> a50-realtime-minute-kline --futures-code CN2612
+python <RUN_PY> a50-history-minute-kline --futures-code CN2612 --since-ts-millis 1797296400000 --until-ts-millis 1797296700000 --limit 5
+python <RUN_PY> options-daily-kline --trade-date 20261218 --exchange SSE --page 1 --page-size 5
+python <RUN_PY> options-greeks --trade-date 20261218 --exchange SSE --page 1 --page-size 5
+python <RUN_PY> options-member-volume-position-rankings --exchange CFFEX --trade-date 20261218
+python <RUN_PY> lof-candlesticks --symbol 161725.SZ --interval-unit day --since-ts-millis 1782748800000 --until-ts-millis 1785427200000 --limit 5
+python <RUN_PY> lof-candlesticks-batch --symbols 161725.SZ,501018.SH --interval-unit day --until-ts-millis 1785427200000 --limit 5
+python <RUN_PY> lof-realtime-minute-kline --symbols 161725.SZ,501018.SH
+python <RUN_PY> lof-realtime-day-kline --symbols 161725.SZ,501018.SH
+python <RUN_PY> options-institution-volume-ranking --trade-date 20261218 --page 1 --page-size 5
+python <RUN_PY> options-market-daily --trade-date 20261218 --page 1 --page-size 5
+python <RUN_PY> options-market-monthly --month 202611 --page 1 --page-size 5
+python <RUN_PY> futures-kline-pattern-annotations --date 20261218 --page 1 --page-size 5
+python <RUN_PY> us-lastprice-all
+python <RUN_PY> us-lastprice-batch --symbols AAPL,MSFT,NVDA
 ```
 
 下载类：
@@ -100,13 +114,13 @@ python <RUN_PY> periodic-reports --url-hash 37801609...68090432 --output ./repor
 定位顺序：
 
 1. **快速路由**：`python <RUN_PY> --index` 输出「名称 + 触发场景」一行一个；`--index --json` 输出结构化 JSON（含 route / doc_url / tier），便于程序化匹配。
-2. **完整索引**：`sub-skills/INDEX.md`，268 个子技能按业务域分组，含「子技能 / 接口 / 路由 / 触发场景 / 套餐 / 在线文档」；按需读取，不必整体加载。
+2. **完整索引**：`sub-skills/INDEX.md`，283 个子技能按业务域分组，含「子技能 / 接口 / 路由 / 触发场景 / 套餐 / 在线文档」；按需读取，不必整体加载。
 3. **机器可读映射**：`sub-skills/manifest.tsv`（`skill / route / doc_title / doc_url / tier / category / description`）；`sub-skills/doc-map.tsv` 保存路由到文档标题/链接/套餐的映射。
 4. **单接口细节**：读对应 `sub-skills/<名称>/SKILL.md`；完整字段与示例见其指向的在线文档（markdown 链接可直接抓取）。
 
 索引与映射由 `python tools/index_skills.py --write` 从仓库自身生成（路由取 handler、文档标题与链接取 `sub-skills/doc-map.tsv`），不要手改；`--check` 校验是否过期并检查路由与文档映射是否齐全。
 
-各业务域子技能数量（以 `INDEX.md` 为准）：股票 143、宏观 23、基金 18、期货 21、ETF 17、指数 16、债券 9、大模型语料 9、美股 2、现货 2、港股 4、暗盘 4。
+各业务域子技能数量（以 `INDEX.md` 为准）：股票 143、宏观 23、基金 18、期货 23、期权 7、ETF 17、LOF 4、指数 16、债券 9、大模型语料 9、美股 4、现货 2、港股 4、暗盘 4。
 
 ## 输出与错误
 

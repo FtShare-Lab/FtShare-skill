@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 268 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 283 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -175,6 +175,15 @@
 | `etf-realtime-minute-kline` | ETF实时分钟K线 | `/api/v4/market/data/etf-realtime-minute-kline` | 查询 ETF 当前交易日实时 1 分钟 K 线。必填 --symbols，按空格分隔，单次最多 20 个。接口：GET /api/v4/m… | 专业版 | [ETF实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/rytblp5v.md) |
 | `etf-share` | ETF份额 | `/api/v2/market/data/etf-share` | 查询 ETF 份额变动（etf_share）。用户问 ETF 份额、期末份额、申购赎回份额、份额净变动、份额变动率、ETF 份额历史时使用。 | 基础版 | [ETF份额](https://ftai.chat/ftshare-gateway/doc/pages/1bwbos96.md) |
 
+## LOF专题（4）
+
+| 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
+|---|---|---|---|---|---|
+| `lof-candlesticks` | LOFK线 | `/api/v1/market/data/lof-candlesticks` | 查询单只 LOF 历史日/周/月/年 K 线（lof_candlesticks，GET /api/v1/market/data/lof-c… | 免费版 | [LOFK线](https://ftai.chat/ftshare-gateway/doc/pages/shq99pr9.md) |
+| `lof-candlesticks-batch` | 批量LOFK线 | `/api/v2/market/data/lof-candlesticks/batch` | 批量查询多只 LOF 历史日/周/月/年 K 线（lof_candlesticks_batch，GET /api/v2/market/da… | 基础版 | [批量LOFK线](https://ftai.chat/ftshare-gateway/doc/pages/h6li47nc.md) |
+| `lof-realtime-day-kline` | LOF实时日K线 | `/api/v4/market/data/lof-realtime-day-kline` | 查询 LOF 当前交易日的实时日 K 线（lof_realtime_day_kline，GET /api/v4/market/data/l… | 专业版 | [LOF实时日K线](https://ftai.chat/ftshare-gateway/doc/pages/y22c4t0o.md) |
+| `lof-realtime-minute-kline` | LOF实时分钟K线 | `/api/v4/market/data/lof-realtime-minute-kline` | 查询 LOF 当前交易日实时 1 分钟 K 线（lof_realtime_minute_kline，GET /api/v4/market/… | 专业版 | [LOF实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/enpj04xy.md) |
+
 ## 债券专题（9）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
@@ -233,10 +242,11 @@
 | `sw-industry-daily-metrics` | 申万行业日度指标 | `/api/v1/market/data/sw-industry/daily-metrics` | 查询单个申万行业的日频估值/资金/量价指标时间序列，包含 PE（LYR/TTM 及分位/中位数）、PB、股息率、换手率、总市值、收盘价、破… | 免费版 | [申万行业日度指标](https://ftai.chat/ftshare-gateway/doc/pages/9p19gdz0.md) |
 | `sw-industry-overview` | 申万行业总览 | `/api/v1/market/data/sw-industry/overview` | 按交易日查询申万行业全部层级（一、二、三级行业）的估值概况快照，含成份股数、PE（LYR/TTM）及历史分位、PB 及分位、股息率及分位。… | 免费版 | [申万行业总览](https://ftai.chat/ftshare-gateway/doc/pages/x1q1shn7.md) |
 
-## 期货数据（21）
+## 期货数据（23）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
+| `a50-history-minute-kline` | A50历史分钟K线 | `/api/v2/market/data/a50-history-minute-kline` | 查询 SGX A50 期货合约的历史分钟 K 线（a50_history_minute_kline，GET /api/v2/market/… | 基础版 | [A50历史分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/luyvae4i.md) |
 | `a50-realtime-minute-kline` | A50实时分钟K线 | `/api/v4/market/data/a50-realtime-minute-kline` | 查询 SGX A50 期货合约当前 SGX 交易日的实时分钟 K 线（a50_realtime_minute_kline，GET /api… | 专业版 | [A50实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/lydukh9q.md) |
 | `eastmoney-futures-position` | 东方财富期货持仓 | `/api/v1/market/data/eastmoney-futures-position` | 获取东方财富期货每日成交持仓排行榜数据，按合约/会员维度给出成交量、多头、空头、净多头、净空头的排名与持仓量及变化，含多头增/减仓、空头增… | 免费版 | [东方财富期货持仓](https://ftai.chat/ftshare-gateway/doc/pages/7al9wvew.md) |
 | `eastmoney-futures-strange` | 东方财富期货龙虎榜 | `/api/v1/market/data/eastmoney-futures-strange` | 查询东方财富期货龙虎榜面板（成交量/持仓量多空排名等）。用户提到「东财期货龙虎榜」「期货龙虎榜面板」「期货会员排名」「eastmoney … | 免费版 | [东方财富期货龙虎榜](https://ftai.chat/ftshare-gateway/doc/pages/h5s1a7oc.md) |
@@ -245,6 +255,7 @@
 | `futures-dominant-mapping` | 期货主力合约映射 | `/api/v1/market/data/futures/dominant-mapping` | 查询指定生效交易日的期货主力合约映射，返回各交易所各品种的主力合约代码与规则版本。当用户询问期货主力合约、主连对应真实合约、某日主力是哪个… | — | 期货主力合约映射 |
 | `futures-kline` | 期货合约历史K线 | `/api/v1/market/data/futures/kline` | 查询期货合约历史 K 线（期货合约日/周/月/季 K 线，futures_kline）。用户问期货合约 K 线、期货日K/周K/月K、合约… | 免费版 | [期货合约历史K线](https://ftai.chat/ftshare-gateway/doc/pages/j3w50zz7.md) |
 | `futures-kline-batch` | 批量期货合约历史K线 | `/api/v2/market/data/futures/kline/batch` | 批量查询多个期货合约的历史 K 线（futures_kline_batch，GET /api/v2/market/data/futures… | 基础版 | [批量期货合约历史K线](https://ftai.chat/ftshare-gateway/doc/pages/0ausz81h.md) |
+| `futures-kline-pattern-annotations` | 期货K线形态标注 | `/api/v3/market/data/futures/kline-pattern-annotations` | 分页查询期货 K 线形态标注（futures_kline_pattern_annotations，GET /api/v3/market/d… | 进阶版 | [期货K线形态标注](https://ftai.chat/ftshare-gateway/doc/pages/lvfth2n7.md) |
 | `futures-limit` | 期货合约涨跌停价 | `/api/v1/market/data/futures/ft-limit` | 查询期货合约每日涨停价、跌停价。接口：GET /api/v1/market/data/futures/ft-limit。 | 免费版 | [期货合约涨跌停价](https://ftai.chat/ftshare-gateway/doc/pages/5nbz5zdb.md) |
 | `futures-lists` | 中国期货列表 | `/api/v1/market/data/futures/futures-lists` | 查询指定交易日的期货合约列表，包括合约代码、交易所、品种、中文名称和合约类型。可用参数：--trade-date。接口：GET /api/… | 免费版 | [中国期货列表](https://ftai.chat/ftshare-gateway/doc/pages/rffbd7ih.md) |
 | `futures-minutes` | 期货历史分钟K线 | `/api/v2/market/data/futures_minutes` | 期货历史分钟 K 线，单合约或批量（futures_minutes，GET /api/v2/market/data/futures_min… | 基础版 | [期货历史分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/6je0p1c6.md) |
@@ -258,6 +269,18 @@
 | `member-build-process` | 会员建仓过程 | `/api/v2/market/data/member-build-process` | 查询单个期货会员在指定合约/日期区间的持仓变化，并结合合约行情估算每日及自然年累计盈亏。用户提到「会员建仓过程」「期货会员持仓盈亏」「会员… | 基础版 | [会员建仓过程](https://ftai.chat/ftshare-gateway/doc/pages/h32opb6k.md) |
 | `member-position-ranking` | 会员持仓排名 | `/api/v2/market/data/member-position-ranking` | 查询指定交易日/交易所/合约/方向的期货会员成交量与持仓排名（品种/合约/方向/会员/成交量或持仓量及变化/净持仓）。用户提到「会员持仓排… | 基础版 | [会员持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/aftwyj12.md) |
 | `nanhua-index-kline` | 南华期货指数日K线 | `/api/v1/market/data/futures/nanhua-index-kline` | 查询南华期货指数日 K 线，覆盖南华系列商品指数（`AD_NH`、`AG_NH`、`AL_NH`、`AO_NH`、`AP_NH` 等）。接… | 免费版 | [南华期货指数日K线](https://ftai.chat/ftshare-gateway/doc/pages/45cmhmre.md) |
+
+## 期权数据（7）
+
+| 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
+|---|---|---|---|---|---|
+| `options-daily-kline` | 期权日线行情 | `/options/daily-kline` | 分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权… | 免费版 | [期权日线行情](https://ftai.chat/ftshare-gateway/doc/pages/7utwl06n.md) |
+| `options-greeks` | 期权风险指标 | `/options/greeks` | 分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、D… | 免费版 | [期权风险指标](https://ftai.chat/ftshare-gateway/doc/pages/bp0abn67.md) |
+| `options-institution-position-ranking` | 期权机构持仓量排名 | `/options/institution-position-ranking` | 分页查询沪深 ETF 期权机构持仓量排名（options_institution_position_ranking，GET /option… | 免费版 | [期权机构持仓量排名](https://ftai.chat/ftshare-gateway/doc/pages/jcwsvdq3.md) |
+| `options-institution-volume-ranking` | 期权机构成交量排名 | `/options/institution-volume-ranking` | 分页查询沪深 ETF 期权机构成交量排名（options_institution_volume_ranking，GET /options/… | 免费版 | [期权机构成交量排名](https://ftai.chat/ftshare-gateway/doc/pages/wk16umza.md) |
+| `options-market-daily` | 期权标的日成交持仓汇总 | `/options/market-daily` | 分页查询沪深 ETF 期权标的日成交持仓汇总（options_market_daily，GET /options/market-daily… | 免费版 | [期权标的日成交持仓汇总](https://ftai.chat/ftshare-gateway/doc/pages/5jhn4lyw.md) |
+| `options-market-monthly` | 期权标的月成交持仓汇总 | `/options/market-monthly` | 分页查询沪深 ETF 期权标的月成交持仓汇总（options_market_monthly，GET /options/market-mon… | 免费版 | [期权标的月成交持仓汇总](https://ftai.chat/ftshare-gateway/doc/pages/116vc44y.md) |
+| `options-member-volume-position-rankings` | 期权会员成交持仓排名 | `/options/member-volume-position-rankings` | 查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/me… | 免费版 | [期权会员成交持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/ngfauaqx.md) |
 
 ## 现货数据（2）
 
@@ -275,12 +298,14 @@
 | `hk-periodic-announcements` | 港股定期公告列表 | `/api/v1/market/data/announcements/hk-periodic-announcements` | 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v1/mar… | 免费版 | [港股定期公告列表](https://ftai.chat/ftshare-gateway/doc/pages/cek5eg8i.md) |
 | `hsi-daily-weight` | 恒生指数每日权重 | `/api/v1/market/data/hk/hsi-daily-weight` | 查询恒生系列指数成份股权重（HSI 恒生指数 / HSCEI 国企指数 / HSAIT 等）。按交易日 + 指数/股票过滤（交易日必填）。… | 免费版 | [恒生指数每日权重](https://ftai.chat/ftshare-gateway/doc/pages/99ty9ak0.md) |
 
-## 美股数据（2）
+## 美股数据（4）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `eastmoney-us-stock-daily-ohlc` | 东方财富美股日OHLC | `/api/v1/market/data/eastmoney-us-stock-daily-ohlc` | 查询东财美股历史日 K 线。当用户需要查询东财美股历史日 K 线；有日期范围时按 3 天窗口分批请求，无日期范围时全量拉取，或了解东财美股… | 免费版 | [东方财富美股日OHLC](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md) |
 | `eastmoney-us-stock-list` | 东方财富美股列表 | `/api/v1/market/data/eastmoney-us-stock-list` | 查询东方财富美股列表。Use when user asks for 美股列表、东财美股股票清单或美股代码。 | 免费版 | [东方财富美股列表](https://ftai.chat/ftshare-gateway/doc/pages/h5azbbob.md) |
+| `us-lastprice-all` | 美股最新价全市场行情 | `/api/v1/market/data/us-lastprice/all` | 查询全部美股标的最新价，返回通过公开渠道获取的数据（us_lastprice_all，GET /api/v1/market/data/us… | 免费版 | [美股最新价全市场行情](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md) |
+| `us-lastprice-batch` | 美股最新价批量行情 | `/api/v1/market/data/us-lastprice/batch` | 按一个或多个美股标的批量查询最新价，返回通过公开渠道获取的数据（us_lastprice_batch，GET /api/v1/market… | 免费版 | [美股最新价批量行情](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md) |
 
 ## 宏观经济（23）
 

@@ -178,7 +178,7 @@ ftshare-market-data/sub-skills/<子 Skill 名称>/SKILL.md
 
 - `run.py` 只执行 `sub-skills/<名称>/scripts/handler.py` 形式的已发现子 Skill。
 - handler 会校验请求协议和主机与当前 Base URL 一致。
-- 默认 Base URL 为 `https://market.ft.tech/gateway`。
+- 默认 Base URL 为 `https://ftai.chat/ftshare-gateway`。
 - 如需切换本地或内网环境，可使用 `FTSHARE_BASE_URL`；不要把内部服务地址写入公开文档。
 - 下载类接口只允许输出到当前工作目录及其子目录。
 - Skill 不应读取、记录或输出用户的 API Key。

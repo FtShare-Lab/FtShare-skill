@@ -176,7 +176,7 @@ ftshare-market-data/sub-skills/<sub-skill-name>/SKILL.md
 
 - `run.py` only executes discovered `sub-skills/<name>/scripts/handler.py` entries.
 - Handlers validate that request scheme and host match the configured Base URL.
-- The default Base URL is `https://market.ft.tech/gateway`.
+- The default Base URL is `https://ftai.chat/ftshare-gateway`.
 - Use `FTSHARE_BASE_URL` for local or internal environments; never publish internal service addresses.
 - Download handlers only write inside the current working directory.
 - A Skill must not read, log, or reveal a user's API key.

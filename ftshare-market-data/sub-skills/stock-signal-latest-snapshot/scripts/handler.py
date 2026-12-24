@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import argparse, json, os, sys, urllib.error, urllib.parse, urllib.request
-BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://market.ft.tech/gateway").rstrip("/")
+BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 _REQUEST_HEADERS = {"FTSHARE_API_KEY": os.environ["FTSHARE_API_KEY"], "Content-Type": "application/json"} if os.environ.get("FTSHARE_API_KEY") else {}
 ENDPOINT = "/api/v3/market/data/stock-signal-latest-snapshot"
 TYPES = {"new_high_month","new_high_60d","new_high_120d","new_high_250d","new_low_month","new_low_60d","new_low_120d","new_low_250d","consecutive_up","consecutive_down","consecutive_vol_up","consecutive_vol_down","break_up_ma5","break_up_ma10","break_up_ma20","break_down_ma5","break_down_ma10","break_down_ma20","vol_price_rise","vol_price_fall"}

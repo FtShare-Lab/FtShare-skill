@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import argparse, json, os, sys, urllib.error, urllib.parse, urllib.request
-BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://market.ft.tech/gateway").rstrip("/")
+BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 ENDPOINT = "/api/v1/market/data/holder/stock-ggcg-em"
 _REQUEST_HEADERS = {"Content-Type": "application/json"}
 def safe_urlopen(request):

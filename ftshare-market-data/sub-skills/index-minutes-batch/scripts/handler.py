@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import argparse,json,os,sys,urllib.parse,urllib.request
-BASE_URL=os.environ.get("FTSHARE_BASE_URL","https://market.ft.tech/gateway").rstrip("/");_REQUEST_HEADERS={"FTSHARE_API_KEY":os.environ.get("FTSHARE_API_KEY", ""),"Content-Type":"application/json"}; ENDPOINT="/api/v2/market/data/index_minutes/batch"
+BASE_URL=os.environ.get("FTSHARE_BASE_URL","https://ftai.chat/ftshare-gateway").rstrip("/");_REQUEST_HEADERS={"FTSHARE_API_KEY":os.environ.get("FTSHARE_API_KEY", ""),"Content-Type":"application/json"}; ENDPOINT="/api/v2/market/data/index_minutes/batch"
 def main():
  p=argparse.ArgumentParser(); p.add_argument("--symbols",required=True); p.add_argument("--since-ts-millis",required=True,type=int); p.add_argument("--until-ts-millis",required=True,type=int); p.add_argument("--interval-value",type=int,default=1); p.add_argument("--adjust-kind",type=str.lower,choices=["none","forward","backward"],default="none"); p.add_argument("--limit",type=int,default=None); a=p.parse_args()
  if a.interval_value<1 or (a.limit is not None and not 1<=a.limit<=1000):p.error("interval-value 须大于 0，limit 须在 1～1000 之间")

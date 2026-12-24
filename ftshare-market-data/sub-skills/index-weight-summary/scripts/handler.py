@@ -19,7 +19,7 @@ def _require_api_key():
 SAFE_URLOPENER = urllib.request.build_opener()
 _REQUEST_HEADERS = {"FTSHARE_API_KEY": os.environ["FTSHARE_API_KEY"], "Content-Type": "application/json"} if os.environ.get("FTSHARE_API_KEY") else {}
 
-DEFAULT_BASE_URL = "https://market.ft.tech/gateway/"
+DEFAULT_BASE_URL = "https://ftai.chat/ftshare-gateway/"
 ENDPOINT = "api/v1/market/data/index/index_weight_summary"
 
 

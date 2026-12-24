@@ -9,7 +9,7 @@ import urllib.request
 import os
 SAFE_URLOPENER = urllib.request.build_opener()
 
-BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://market.ft.tech/gateway").rstrip("/")
+BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 ENDPOINT = "/api/v2/market/data/member-position-ranking"
 
 

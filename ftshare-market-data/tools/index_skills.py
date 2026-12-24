@@ -29,8 +29,8 @@ README = ROOT / "README.md"
 README_BEGIN = "<!-- BEGIN: skills-table -->"
 README_END = "<!-- END: skills-table -->"
 CATEGORY_ORDER = [
-    "股票数据", "ETF专题", "债券专题", "公募基金", "指数专题", "期货数据",
-    "现货数据", "港股数据", "美股数据", "宏观经济", "大模型语料",
+    "股票数据", "ETF专题", "LOF专题", "债券专题", "公募基金", "指数专题", "期货数据",
+    "期权数据", "现货数据", "港股数据", "美股数据", "宏观经济", "大模型语料",
 ]
 
 
@@ -39,7 +39,7 @@ def handler_route(handler: Path) -> str | None:
         text = handler.read_text(encoding="utf-8")
     except OSError:
         return None
-    found = re.findall(r"api/v[1-4]/market/[A-Za-z0-9_\-/{}.]+", text)
+    found = re.findall(r"(?:api/v[1-4]/market|options)/[A-Za-z0-9_\-/{}.]+", text)
     return "/" + found[0].rstrip("?/") if found else None
 
 

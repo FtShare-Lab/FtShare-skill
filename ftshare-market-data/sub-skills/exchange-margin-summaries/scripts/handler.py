@@ -15,7 +15,7 @@ def _require_api_key():
     return key
 
 
-BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://market.ft.tech/gateway").rstrip("/")
+BASE_URL = os.environ.get("FTSHARE_BASE_URL", "https://ftai.chat/ftshare-gateway").rstrip("/")
 ENDPOINT = "/api/v1/market/data/exchange-margin-summaries"
 _REQUEST_HEADERS = {"X-Client-Name": "ft-claw", "Content-Type": "application/json"}
 if os.environ.get("FTSHARE_API_KEY"):
