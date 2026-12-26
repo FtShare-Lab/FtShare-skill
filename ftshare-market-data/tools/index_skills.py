@@ -39,7 +39,7 @@ def handler_route(handler: Path) -> str | None:
         text = handler.read_text(encoding="utf-8")
     except OSError:
         return None
-    found = re.findall(r"(?:api/v[1-4]/market|options)/[A-Za-z0-9_\-/{}.]+", text)
+    found = re.findall(r"(?:api/v[1-4]/market|options|fzt/data)/[A-Za-z0-9_\-/{}.]+", text)
     return "/" + found[0].rstrip("?/") if found else None
 
 

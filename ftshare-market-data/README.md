@@ -129,7 +129,7 @@ python run.py stock-ipos --all
 <!-- BEGIN: skills-table -->
 | 域 | 子技能数 | 代表子 skill |
 |---|---|---|
-| **股票数据** | 143 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-details-full`、`abnormal-trading-overview`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions`、`ashare-news-sentiment-factors` 等 143 个 |
+| **股票数据** | 150 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-details-full`、`abnormal-trading-overview`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions`、`ashare-news-sentiment-factors` 等 150 个 |
 | **ETF专题** | 17 | `etf-adjust-factor`、`etf-announcements`、`etf-candlesticks`、`etf-candlesticks-batch`、`etf-component-details`、`etf-components-all`、`etf-description-all`、`etf-minutes` 等 17 个 |
 | **LOF专题** | 4 | `lof-candlesticks`、`lof-candlesticks-batch`、`lof-realtime-day-kline`、`lof-realtime-minute-kline` |
 | **债券专题** | 9 | `cb-lists`、`convertible-bond-candlesticks`、`convertible-bond-candlesticks-batch`、`convertible-bond-minutes`、`convertible-bond-realtime-day-kline`、`convertible-bond-realtime-minute-kline`、`convertible-bond-szse-directed-trades`、`convertible-bond-szse-matching-trades` 等 9 个 |
@@ -139,8 +139,8 @@ python run.py stock-ipos --all
 | **期权数据** | 7 | `options-daily-kline`、`options-greeks`、`options-institution-position-ranking`、`options-institution-volume-ranking`、`options-market-daily`、`options-market-monthly`、`options-member-volume-position-rankings` |
 | **现货数据** | 2 | `bullion-price`、`sge-spot-description-all` |
 | **港股数据** | 4 | `hk-candlesticks`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
-| **美股数据** | 4 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-lastprice-all`、`us-lastprice-batch` |
-| **宏观经济** | 23 | `chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly`、`economic-china-industrial-added-value-monthly` 等 23 个 |
+| **美股数据** | 8 | `congress-trades`、`eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-lastprice-all`、`us-lastprice-batch`、`us-sec-balance-sheet`、`us-sec-cash-flow`、`us-sec-income-statement` |
+| **宏观经济** | 24 | `china-macro-reserves`、`chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly` 等 24 个 |
 | **大模型语料** | 9 | `market-announcements`、`parsed-industry-reports`、`parsed-stock-reports`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses` 等 9 个 |
 | **暗盘数据** | 4 | `usdark-stock-candlesticks`、`usdark-stock-intraday`、`usdark-stock-minutes`、`usdark-symbols` |
 <!-- END: skills-table -->

@@ -79,6 +79,7 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/fund/fund-share	基金份额	https://ftai.chat/ftshare-gateway/doc/p/0vi7kat2	免费版	公募基金
 /api/v1/market/data/fund/fund-support-symbols	基金支持标的	https://ftai.chat/ftshare-gateway/doc/p/87xbi3pr	免费版	公募基金
 /api/v1/market/data/futures/daily-kline	期货官方日K与9999主连	https://ftai.chat/ftshare-gateway/doc/p/g7x1q4wp	免费版	期货数据
+/api/v1/market/data/futures/dominant-mapping	期货主力合约映射			期货数据
 /api/v1/market/data/futures/ft-limit	期货合约涨跌停价	https://ftai.chat/ftshare-gateway/doc/p/5nbz5zdb	免费版	期货数据
 /api/v1/market/data/futures/fut-settle	期货每日结算参数	https://ftai.chat/ftshare-gateway/doc/p/hvux2jh0	免费版	期货数据
 /api/v1/market/data/futures/fut-weekly-detail	期货主要品种交易周报	https://ftai.chat/ftshare-gateway/doc/p/wao8q91z	免费版	期货数据
@@ -113,6 +114,7 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/limit-ladder/daily	连板天梯明细	https://ftai.chat/ftshare-gateway/doc/p/a1ewki79	免费版	股票数据
 /api/v1/market/data/limit-ladder/summary	连板天梯汇总	https://ftai.chat/ftshare-gateway/doc/p/cefvvhkh	免费版	股票数据
 /api/v1/market/data/limit-list	涨跌停池	https://ftai.chat/ftshare-gateway/doc/p/qt0y1loe	免费版	股票数据
+/api/v1/market/data/lof-candlesticks	LOFK线	https://ftai.chat/ftshare-gateway/doc/p/shq99pr9	免费版	LOF专题
 /api/v1/market/data/margin-trading-details	融资融券明细	https://ftai.chat/ftshare-gateway/doc/p/sx26v1nk	免费版	股票数据
 /api/v1/market/data/market-sentiment	市场情绪	https://ftai.chat/ftshare-gateway/doc/p/9g43i6ex	免费版	股票数据
 /api/v1/market/data/namechange	股票曾用名	https://ftai.chat/ftshare-gateway/doc/p/hcone123	免费版	股票数据
@@ -169,10 +171,15 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/time/get-nth-trade-date	第N个交易日	https://ftai.chat/ftshare-gateway/doc/p/ocqw0qc8	免费版	股票数据
 /api/v1/market/data/time/trading-calendar	交易日历	https://ftai.chat/ftshare-gateway/doc/p/uqsqvzyv	免费版	股票数据
 /api/v1/market/data/unlock/stock_unlock	限售解禁	https://ftai.chat/ftshare-gateway/doc/p/a3qlyxpp	免费版	股票数据
+/api/v1/market/data/us-lastprice/all	美股最新价全市场行情	https://ftai.chat/ftshare-gateway/doc/p/s346juox	免费版	美股数据
+/api/v1/market/data/us-lastprice/batch	美股最新价批量行情	https://ftai.chat/ftshare-gateway/doc/p/i84yejgh	免费版	美股数据
+/api/v1/market/data/usdark/stock-candlesticks	暗盘历史日K线	https://ftai.chat/ftshare-gateway/doc/p/ipormkux	免费版	暗盘数据
+/api/v1/market/data/usdark/symbols	暗盘标的列表	https://ftai.chat/ftshare-gateway/doc/p/rdjcadn9	免费版	暗盘数据
 /api/v1/market/data/wz-index-daily	温州民间融资综合利率指数日度	https://ftai.chat/ftshare-gateway/doc/p/e4w9tgm2	免费版	宏观经济
 /api/v1/market/data/xueqiu-rank	雪球股票排名	https://ftai.chat/ftshare-gateway/doc/p/kwt0flpu	免费版	股票数据
 /api/v1/market/data/yzxdr-detail	一致行动人明细	https://ftai.chat/ftshare-gateway/doc/p/zpyi79up	免费版	股票数据
 /api/v1/market/security/search	标的搜索			股票数据
+/api/v2/market/data/a50-history-minute-kline	A50历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/luyvae4i	基础版	期货数据
 /api/v2/market/data/announcements/etf-announcements	ETF公告列表	https://ftai.chat/ftshare-gateway/doc/p/azfxn177	基础版	ETF专题
 /api/v2/market/data/announcements/market-announcements	全市场公告列表	https://ftai.chat/ftshare-gateway/doc/p/3eyc3hn0	免费版	大模型语料
 /api/v2/market/data/announcements/periodic-reports	定期报告列表	https://ftai.chat/ftshare-gateway/doc/p/6ktm9ygz	免费版	大模型语料
@@ -209,6 +216,7 @@ route	doc_title	doc_url	tier	category
 /api/v2/market/data/institution/institution-share-holdings	机构股本持股	https://ftai.chat/ftshare-gateway/doc/p/9vj4t4f2	基础版	股票数据
 /api/v2/market/data/intraday-auction-volume	连续竞价成交量	https://ftai.chat/ftshare-gateway/doc/p/6xp6q54v	基础版	股票数据
 /api/v2/market/data/limit-event-timeline-3s	涨跌停事件时间线	https://ftai.chat/ftshare-gateway/doc/p/wykygobl	基础版	股票数据
+/api/v2/market/data/lof-candlesticks/batch	批量LOFK线	https://ftai.chat/ftshare-gateway/doc/p/h6li47nc	基础版	LOF专题
 /api/v2/market/data/market-distribution-intraday	市场涨跌分布分时	https://ftai.chat/ftshare-gateway/doc/p/c8hl03ku	基础版	股票数据
 /api/v2/market/data/member-build-process	会员建仓过程	https://ftai.chat/ftshare-gateway/doc/p/h32opb6k	基础版	期货数据
 /api/v2/market/data/member-position-ranking	会员持仓排名	https://ftai.chat/ftshare-gateway/doc/p/aftwyj12	基础版	期货数据
@@ -229,13 +237,19 @@ route	doc_title	doc_url	tier	category
 /api/v2/market/data/stock-minute-seal	股票分钟封单金额	https://ftai.chat/ftshare-gateway/doc/p/flxy83s5	基础版	股票数据
 /api/v2/market/data/stock_minutes	股票历史分钟行情	https://ftai.chat/ftshare-gateway/doc/p/z9lsvrvu	基础版	股票数据
 /api/v2/market/data/stock_minutes/batch	批量股票历史分钟行情	https://ftai.chat/ftshare-gateway/doc/p/n12sln7b	基础版	股票数据
+/api/v2/market/data/usdark/stock_minutes	暗盘历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/uu1j0o4n	基础版	暗盘数据
 /api/v3/market/data/ashare-news-sentiment-factors	A股新闻情绪因子	https://ftai.chat/ftshare-gateway/doc/p/zdxwn9lx	进阶版	股票数据
 /api/v3/market/data/ashare-rating-factor-snapshot	A股相关性 Top-K	https://ftai.chat/ftshare-gateway/doc/p/hdns2u7u	进阶版	股票数据
+/api/v3/market/data/futures/kline-pattern-annotations	期货K线形态标注	https://ftai.chat/ftshare-gateway/doc/p/lvfth2n7	进阶版	期货数据
 /api/v3/market/data/industry-reports	解析后行业研报	https://ftai.chat/ftshare-gateway/doc/p/gpmyqo4l	进阶版	大模型语料
 /api/v3/market/data/kline-pattern-annotations	K线形态标注	https://ftai.chat/ftshare-gateway/doc/p/l31zj3q1	进阶版	股票数据
 /api/v3/market/data/limit-up-reports/briefs	涨停简报	https://ftai.chat/ftshare-gateway/doc/p/ycngxjlu	进阶版	股票数据
 /api/v3/market/data/limit-up-reports/public-report	涨停对外归因报告	https://ftai.chat/ftshare-gateway/doc/p/thz9lvyg	进阶版	股票数据
 /api/v3/market/data/news-reaction-snapshot	消息量价共振	https://ftai.chat/ftshare-gateway/doc/p/96o5mbkw	进阶版	股票数据
+/api/v3/market/data/sector-knowledge/facts	板块事实检索			股票数据
+/api/v3/market/data/sector-knowledge/insights	板块洞察检索			股票数据
+/api/v3/market/data/sector-knowledge/search-options	板块知识检索选项			股票数据
+/api/v3/market/data/sector-knowledge/sectors	板块描述列表			股票数据
 /api/v3/market/data/semantic-search-news	新闻语义搜索	https://ftai.chat/ftshare-gateway/doc/p/kwjie41c	进阶版	大模型语料
 /api/v3/market/data/stock-reports	解析后个股研报	https://ftai.chat/ftshare-gateway/doc/p/md67yfpo	进阶版	大模型语料
 /api/v3/market/data/stock-signal-latest-snapshot	信号最新快照	https://ftai.chat/ftshare-gateway/doc/p/xhywfnzt	进阶版	股票数据
@@ -245,6 +259,7 @@ route	doc_title	doc_url	tier	category
 /api/v3/market/data/supply-chain/subindustry-supply-chain	供应链一跳关系	https://ftai.chat/ftshare-gateway/doc/p/6q0txaos	基础版	股票数据
 /api/v3/market/data/supply-chain/subsubindustry-companies	供应链子子行业公司映射	https://ftai.chat/ftshare-gateway/doc/p/64iwxu5j	基础版	股票数据
 /api/v3/market/data/supply-chain/subsubindustry-parent-subindustries	供应链子子行业父行业反查	https://ftai.chat/ftshare-gateway/doc/p/hqh0pm6q	基础版	股票数据
+/api/v4/market/data/a50-realtime-minute-kline	A50实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/lydukh9q	专业版	期货数据
 /api/v4/market/data/convertible-bond-realtime-day-kline	可转债实时日K线	https://ftai.chat/ftshare-gateway/doc/p/uzwf1a2t	专业版	债券专题
 /api/v4/market/data/convertible-bond-realtime-minute-kline	可转债实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/igkrpa9d	专业版	债券专题
 /api/v4/market/data/daec/history/prices	标的分时数据	https://ftai.chat/ftshare-gateway/doc/p/2fc0d5ut	专业版	股票数据
@@ -254,31 +269,28 @@ route	doc_title	doc_url	tier	category
 /api/v4/market/data/futures_minutes/realtime	期货实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/tvhg1858	专业版	期货数据
 /api/v4/market/data/index-realtime-day-kline	指数实时日K线	https://ftai.chat/ftshare-gateway/doc/p/g4mvoo8c	专业版	指数专题
 /api/v4/market/data/index-realtime-minute-kline	指数实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/bzo0v549	专业版	指数专题
+/api/v4/market/data/lof-realtime-day-kline	LOF实时日K线	https://ftai.chat/ftshare-gateway/doc/p/y22c4t0o	专业版	LOF专题
+/api/v4/market/data/lof-realtime-minute-kline	LOF实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/enpj04xy	专业版	LOF专题
 /api/v4/market/data/stock-intraday	标的分时数据 2.0	https://ftai.chat/ftshare-gateway/doc/p/yl2uyd8x	专业版	股票数据
 /api/v4/market/data/stock-realtime-day-kline	股票实时日K线	https://ftai.chat/ftshare-gateway/doc/p/pe9d82db	专业版	股票数据
 /api/v4/market/data/stock-realtime-minute-kline	股票实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/k4qem4nh	专业版	股票数据
-/api/v3/market/data/sector-knowledge/facts	板块事实检索			股票数据
-/api/v3/market/data/sector-knowledge/insights	板块洞察检索			股票数据
-/api/v3/market/data/sector-knowledge/sectors	板块描述列表			股票数据
-/api/v3/market/data/sector-knowledge/search-options	板块知识检索选项			股票数据
-/api/v1/market/data/futures/dominant-mapping	期货主力合约映射			期货数据
-/api/v1/market/data/usdark/symbols	暗盘标的列表	https://ftai.chat/ftshare-gateway/doc/p/rdjcadn9	免费版	暗盘数据
 /api/v4/market/data/usdark/stock-intraday	暗盘分时	https://ftai.chat/ftshare-gateway/doc/p/e8oqv9ko	专业版	暗盘数据
-/api/v1/market/data/usdark/stock-candlesticks	暗盘历史日K线	https://ftai.chat/ftshare-gateway/doc/p/ipormkux	免费版	暗盘数据
-/api/v2/market/data/usdark/stock_minutes	暗盘历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/uu1j0o4n	基础版	暗盘数据
-/api/v4/market/data/a50-realtime-minute-kline	A50实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/lydukh9q	专业版	期货数据
-/api/v2/market/data/a50-history-minute-kline	A50历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/luyvae4i	基础版	期货数据
+/fzt/data/congress/trades	美国国会议员交易披露明细	https://ftai.chat/ftshare-gateway/doc/p/39c4d812	免费版	美股数据
+/fzt/data/macro/reserves	中国黄金与外汇储备	https://ftai.chat/ftshare-gateway/doc/p/pgmo50rp	免费版	宏观经济
+/fzt/data/supply-chain/chains	产业链目录与节点	https://ftai.chat/ftshare-gateway/doc/p/356rqaf3	免费版	股票数据
+/fzt/data/supply-chain/companies	公司与行业关联	https://ftai.chat/ftshare-gateway/doc/p/rkm9uh5f	免费版	股票数据
+/fzt/data/supply-chain/exposure	个股产业链暴露与关联企业	https://ftai.chat/ftshare-gateway/doc/p/6y5g5gy3	进阶版	股票数据
+/fzt/data/supply-chain/heat	产业链热度、环节异动与排行榜	https://ftai.chat/ftshare-gateway/doc/p/qx6tmuu7	进阶版	股票数据
+/fzt/data/supply-chain/industries	行业检索与上下游	https://ftai.chat/ftshare-gateway/doc/p/56wl05hb	免费版	股票数据
+/fzt/data/supply-chain/products	公司主营产品	https://ftai.chat/ftshare-gateway/doc/p/q2k824hw	免费版	股票数据
+/fzt/data/supply-chain/statistics	每日统计与成分结构	https://ftai.chat/ftshare-gateway/doc/p/bawq6l89	基础版	股票数据
+/fzt/data/us-financials/balance-sheet	美股SEC资产负债表	https://ftai.chat/ftshare-gateway/doc/p/jtf1ovci	免费版	美股数据
+/fzt/data/us-financials/cash-flow	美股SEC现金流量表	https://ftai.chat/ftshare-gateway/doc/p/2a8ibt1q	免费版	美股数据
+/fzt/data/us-financials/income-statement	美股SEC利润表	https://ftai.chat/ftshare-gateway/doc/p/dqy5jkzr	免费版	美股数据
 /options/daily-kline	期权日线行情	https://ftai.chat/ftshare-gateway/doc/p/7utwl06n	免费版	期权数据
 /options/greeks	期权风险指标	https://ftai.chat/ftshare-gateway/doc/p/bp0abn67	免费版	期权数据
-/options/member-volume-position-rankings	期权会员成交持仓排名	https://ftai.chat/ftshare-gateway/doc/p/ngfauaqx	免费版	期权数据
-/api/v1/market/data/us-lastprice/all	美股最新价全市场行情	https://ftai.chat/ftshare-gateway/doc/p/s346juox	免费版	美股数据
-/api/v1/market/data/us-lastprice/batch	美股最新价批量行情	https://ftai.chat/ftshare-gateway/doc/p/i84yejgh	免费版	美股数据
-/api/v1/market/data/lof-candlesticks	LOFK线	https://ftai.chat/ftshare-gateway/doc/p/shq99pr9	免费版	LOF专题
-/api/v2/market/data/lof-candlesticks/batch	批量LOFK线	https://ftai.chat/ftshare-gateway/doc/p/h6li47nc	基础版	LOF专题
-/api/v4/market/data/lof-realtime-minute-kline	LOF实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/enpj04xy	专业版	LOF专题
-/api/v4/market/data/lof-realtime-day-kline	LOF实时日K线	https://ftai.chat/ftshare-gateway/doc/p/y22c4t0o	专业版	LOF专题
-/options/institution-volume-ranking	期权机构成交量排名	https://ftai.chat/ftshare-gateway/doc/p/wk16umza	免费版	期权数据
 /options/institution-position-ranking	期权机构持仓量排名	https://ftai.chat/ftshare-gateway/doc/p/jcwsvdq3	免费版	期权数据
+/options/institution-volume-ranking	期权机构成交量排名	https://ftai.chat/ftshare-gateway/doc/p/wk16umza	免费版	期权数据
 /options/market-daily	期权标的日成交持仓汇总	https://ftai.chat/ftshare-gateway/doc/p/5jhn4lyw	免费版	期权数据
 /options/market-monthly	期权标的月成交持仓汇总	https://ftai.chat/ftshare-gateway/doc/p/116vc44y	免费版	期权数据
-/api/v3/market/data/futures/kline-pattern-annotations	期货K线形态标注	https://ftai.chat/ftshare-gateway/doc/p/lvfth2n7	进阶版	期货数据
+/options/member-volume-position-rankings	期权会员成交持仓排名	https://ftai.chat/ftshare-gateway/doc/p/ngfauaqx	免费版	期权数据

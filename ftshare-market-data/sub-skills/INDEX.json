@@ -191,6 +191,16 @@
       "description": "可转债全量列表（market.ft.tech）。用户问可转债列表、全部可转债、转债代码列表、有哪些可转债时使用。"
     },
     {
+      "skill": "china-macro-reserves",
+      "route": "/fzt/data/macro/reserves",
+      "doc_title": "中国黄金与外汇储备",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/pgmo50rp",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/pgmo50rp.md",
+      "tier": "免费版",
+      "category": "宏观经济",
+      "description": "按月查询中国黄金储备持有量和美元价值，或中国外汇储备美元金额（fzt_macro_reserves，GET /fzt/data/macro/reserves）。必填 --reserve-type gold/foreign_exchange；可选 --period、--start-period/--end-period、--page、--page-size 与 --all。"
+    },
+    {
       "skill": "chinabond-yield-daily",
       "route": "/api/v1/market/data/chinabond-yield-daily",
       "doc_title": "中债收益率曲线日度",
@@ -209,6 +219,16 @@
       "tier": "免费版",
       "category": "股票数据",
       "description": "查询公司列表。可选 --page、--page-size。接口：GET /api/v1/market/data/company-list。"
+    },
+    {
+      "skill": "congress-trades",
+      "route": "/fzt/data/congress/trades",
+      "doc_title": "美国国会议员交易披露明细",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/39c4d812",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md",
+      "tier": "免费版",
+      "category": "美股数据",
+      "description": "分页查询美国国会议员披露的证券交易明细（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按议员、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。"
     },
     {
       "skill": "continuous-auction-volume",
@@ -2491,6 +2511,16 @@
       "description": "按证券代码查询限售解禁批次及股东明细，或按解禁日期范围查询全市场批次，批次维度分页。接口：GET /api/v1/market/data/unlock/stock_unlock。"
     },
     {
+      "skill": "supply-chain-chains",
+      "route": "/fzt/data/supply-chain/chains",
+      "doc_title": "产业链目录与节点",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/356rqaf3",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/356rqaf3.md",
+      "tier": "免费版",
+      "category": "股票数据",
+      "description": "查询产业链目录与链内节点结构（fzt_supply_chain_chains，GET /fzt/data/supply-chain/chains）。支持 --view list/nodes、--category-name、--chain-name、--segment、--snapshot-date 与 --all。"
+    },
+    {
       "skill": "supply-chain-companies",
       "route": "/api/v3/market/data/supply-chain/company-supply-chain-companies",
       "doc_title": "供应链公司候选",
@@ -2499,6 +2529,46 @@
       "tier": "基础版",
       "category": "股票数据",
       "description": "查询指定 A 股公司的上游或下游行业及其公司候选，并按相邻行业记录分页返回。可用参数：--trade_code、--direction、--page、--page_size。接口：GET /api/v3/market/data/supply-chain/company-supply-chain-companies。"
+    },
+    {
+      "skill": "supply-chain-company-roles",
+      "route": "/fzt/data/supply-chain/companies",
+      "doc_title": "公司与行业关联",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/rkm9uh5f",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/rkm9uh5f.md",
+      "tier": "免费版",
+      "category": "股票数据",
+      "description": "查询公司与行业关联角色（fzt_supply_chain_companies，GET /fzt/data/supply-chain/companies）。支持按行业或公司查询 main/related/supplement_tag 角色，支持 A 股和港股代码及 --all。"
+    },
+    {
+      "skill": "supply-chain-exposure",
+      "route": "/fzt/data/supply-chain/exposure",
+      "doc_title": "个股产业链暴露与关联企业",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/6y5g5gy3",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/6y5g5gy3.md",
+      "tier": "进阶版",
+      "category": "股票数据",
+      "description": "查询个股所属产业链、单链成分股及潜在上下游企业（fzt_supply_chain_exposure，GET /fzt/data/supply-chain/exposure）。支持 --view chains/members/neighbors、--stock-code、--chain-name、--direction、--group-by 与 --all。"
+    },
+    {
+      "skill": "supply-chain-heat",
+      "route": "/fzt/data/supply-chain/heat",
+      "doc_title": "产业链热度、环节异动与排行榜",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/qx6tmuu7",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/qx6tmuu7.md",
+      "tier": "进阶版",
+      "category": "股票数据",
+      "description": "查询产业链或环节的放量倍数、热度分数、日变化及单日热度排行榜（fzt_supply_chain_heat，GET /fzt/data/supply-chain/heat）。支持 --level、--ranking true/false、--sort-by、--order 与 --all。"
+    },
+    {
+      "skill": "supply-chain-industries",
+      "route": "/fzt/data/supply-chain/industries",
+      "doc_title": "行业检索与上下游",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/56wl05hb",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/56wl05hb.md",
+      "tier": "免费版",
+      "category": "股票数据",
+      "description": "查询产业链行业检索、父子层级与一跳上下游关系（fzt_supply_chain_industries，GET /fzt/data/supply-chain/industries）。支持 --view list/names/hierarchy/relations、--keyword、--industry-name、--industry-path、--side 与 --all。"
     },
     {
       "skill": "supply-chain-industry-names",
@@ -2529,6 +2599,26 @@
       "tier": "基础版",
       "category": "股票数据",
       "description": "查询指定子子行业对应的父行业名称列表。可用参数：--subindustry_name。接口：GET /api/v3/market/data/supply-chain/subsubindustry-parent-subindustries。"
+    },
+    {
+      "skill": "supply-chain-products",
+      "route": "/fzt/data/supply-chain/products",
+      "doc_title": "公司主营产品",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/q2k824hw",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/q2k824hw.md",
+      "tier": "免费版",
+      "category": "股票数据",
+      "description": "查询公司主营产品的收入、成本、毛利和金额单位（fzt_supply_chain_products，GET /fzt/data/supply-chain/products）。支持 --stock-code（A 股/港股）、--company-name、--snapshot-date 与 --all。"
+    },
+    {
+      "skill": "supply-chain-statistics",
+      "route": "/fzt/data/supply-chain/statistics",
+      "doc_title": "每日统计与成分结构",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/bawq6l89",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/bawq6l89.md",
+      "tier": "基础版",
+      "category": "股票数据",
+      "description": "按日统计产业链或环节的在市公司数、成交额、涨跌幅和样本覆盖率（fzt_supply_chain_statistics，GET /fzt/data/supply-chain/statistics）。支持 --level chain/segment、--trade-date 或区间查询及 --all。"
     },
     {
       "skill": "supply-chain-subsubindustries",
@@ -2749,6 +2839,36 @@
       "tier": "免费版",
       "category": "美股数据",
       "description": "按一个或多个美股标的批量查询最新价，返回通过公开渠道获取的数据（us_lastprice_batch，GET /api/v1/market/data/us-lastprice/batch）。用户问指定美股代码的最新价、批量查询 AAPL/MSFT/NVDA 最新行情快照时使用。必填 --symbols（逗号分隔，1～20 个），无分页，原样输出按请求标的顺序排列的行情数组。"
+    },
+    {
+      "skill": "us-sec-balance-sheet",
+      "route": "/fzt/data/us-financials/balance-sheet",
+      "doc_title": "美股SEC资产负债表",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/jtf1ovci",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/jtf1ovci.md",
+      "tier": "免费版",
+      "category": "美股数据",
+      "description": "查询美股 SEC 申报横向资产负债表（fzt_us_financials_balance_sheet，GET /fzt/data/us-financials/balance-sheet），覆盖 72 个可选财务指标。支持 --stock-code、--fiscal-year、--report-type、--basis point、--fields、--page、--page-size 与 --all。"
+    },
+    {
+      "skill": "us-sec-cash-flow",
+      "route": "/fzt/data/us-financials/cash-flow",
+      "doc_title": "美股SEC现金流量表",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/2a8ibt1q",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/2a8ibt1q.md",
+      "tier": "免费版",
+      "category": "美股数据",
+      "description": "查询美股 SEC 申报横向现金流量表（fzt_us_financials_cash_flow，GET /fzt/data/us-financials/cash-flow），覆盖 14 个可选财务指标。支持 --stock-code、--fiscal-year、--report-type、--basis、--fields、--page、--page-size 与 --all。"
+    },
+    {
+      "skill": "us-sec-income-statement",
+      "route": "/fzt/data/us-financials/income-statement",
+      "doc_title": "美股SEC利润表",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/dqy5jkzr",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/dqy5jkzr.md",
+      "tier": "免费版",
+      "category": "美股数据",
+      "description": "查询美股 SEC 申报横向利润表（fzt_us_financials_income_statement，GET /fzt/data/us-financials/income-statement），覆盖 68 个可选财务指标。支持 --stock-code、--fiscal-year、--report-type、--basis、--fields、--page、--page-size 与 --all。"
     },
     {
       "skill": "usdark-stock-candlesticks",

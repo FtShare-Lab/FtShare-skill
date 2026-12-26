@@ -1,11 +1,11 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 283 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 295 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
-## 股票数据（143）
+## 股票数据（150）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
@@ -131,10 +131,17 @@
 | `stock-st-history` | 股票历史ST状态 | `/api/v1/market/data/stock-st-history` | 查询 A 股股票历史风险警示（ST/*ST/PT/退市整理期）状态区间。Use when user asks about 股票历史ST状态… | 免费版 | [股票历史ST状态](https://ftai.chat/ftshare-gateway/doc/pages/hs1q3li4.md) |
 | `stock-tech-factor` | 股票技术面因子 | `/api/v2/market/data/stock-factor` | 查询单只沪深北 A 股在指定交易日的基础行情、估值、股本及技术面因子。用户问某只股票的技术面因子、技术指标（MACD、KDJ、RSI、BO… | 基础版 | [股票技术面因子](https://ftai.chat/ftshare-gateway/doc/pages/6dkil79o.md) |
 | `stock-unlock` | 限售解禁 | `/api/v1/market/data/unlock/stock_unlock` | 按证券代码查询限售解禁批次及股东明细，或按解禁日期范围查询全市场批次，批次维度分页。接口：GET /api/v1/market/data/… | 免费版 | [限售解禁](https://ftai.chat/ftshare-gateway/doc/pages/a3qlyxpp.md) |
+| `supply-chain-chains` | 产业链目录与节点 | `/fzt/data/supply-chain/chains` | 查询产业链目录与链内节点结构（fzt_supply_chain_chains，GET /fzt/data/supply-chain/cha… | 免费版 | [产业链目录与节点](https://ftai.chat/ftshare-gateway/doc/pages/356rqaf3.md) |
 | `supply-chain-companies` | 供应链公司候选 | `/api/v3/market/data/supply-chain/company-supply-chain-companies` | 查询指定 A 股公司的上游或下游行业及其公司候选，并按相邻行业记录分页返回。可用参数：--trade_code、--direction、-… | 基础版 | [供应链公司候选](https://ftai.chat/ftshare-gateway/doc/pages/jhcd4x3y.md) |
+| `supply-chain-company-roles` | 公司与行业关联 | `/fzt/data/supply-chain/companies` | 查询公司与行业关联角色（fzt_supply_chain_companies，GET /fzt/data/supply-chain/com… | 免费版 | [公司与行业关联](https://ftai.chat/ftshare-gateway/doc/pages/rkm9uh5f.md) |
+| `supply-chain-exposure` | 个股产业链暴露与关联企业 | `/fzt/data/supply-chain/exposure` | 查询个股所属产业链、单链成分股及潜在上下游企业（fzt_supply_chain_exposure，GET /fzt/data/suppl… | 进阶版 | [个股产业链暴露与关联企业](https://ftai.chat/ftshare-gateway/doc/pages/6y5g5gy3.md) |
+| `supply-chain-heat` | 产业链热度、环节异动与排行榜 | `/fzt/data/supply-chain/heat` | 查询产业链或环节的放量倍数、热度分数、日变化及单日热度排行榜（fzt_supply_chain_heat，GET /fzt/data/su… | 进阶版 | [产业链热度、环节异动与排行榜](https://ftai.chat/ftshare-gateway/doc/pages/qx6tmuu7.md) |
+| `supply-chain-industries` | 行业检索与上下游 | `/fzt/data/supply-chain/industries` | 查询产业链行业检索、父子层级与一跳上下游关系（fzt_supply_chain_industries，GET /fzt/data/supp… | 免费版 | [行业检索与上下游](https://ftai.chat/ftshare-gateway/doc/pages/56wl05hb.md) |
 | `supply-chain-industry-names` | 供应链行业名称 | `/api/v3/market/data/supply-chain/industry-names` | 查询供应链行业名称全集。接口：GET /api/v3/market/data/supply-chain/industry-names。 | 基础版 | [供应链行业名称](https://ftai.chat/ftshare-gateway/doc/pages/z5k1xvhk.md) |
 | `supply-chain-one-hop` | 供应链一跳关系 | `/api/v3/market/data/supply-chain/subindustry-supply-chain` | 查询指定行业的上游或下游相邻行业名称。可用参数：--industry_name、--direction。接口：GET /api/v3/ma… | 基础版 | [供应链一跳关系](https://ftai.chat/ftshare-gateway/doc/pages/6q0txaos.md) |
 | `supply-chain-parent-subindustries` | 供应链子子行业父行业反查 | `/api/v3/market/data/supply-chain/subsubindustry-parent-subindustries` | 查询指定子子行业对应的父行业名称列表。可用参数：--subindustry_name。接口：GET /api/v3/market/data… | 基础版 | [供应链子子行业父行业反查](https://ftai.chat/ftshare-gateway/doc/pages/hqh0pm6q.md) |
+| `supply-chain-products` | 公司主营产品 | `/fzt/data/supply-chain/products` | 查询公司主营产品的收入、成本、毛利和金额单位（fzt_supply_chain_products，GET /fzt/data/supply… | 免费版 | [公司主营产品](https://ftai.chat/ftshare-gateway/doc/pages/q2k824hw.md) |
+| `supply-chain-statistics` | 每日统计与成分结构 | `/fzt/data/supply-chain/statistics` | 按日统计产业链或环节的在市公司数、成交额、涨跌幅和样本覆盖率（fzt_supply_chain_statistics，GET /fzt/d… | 基础版 | [每日统计与成分结构](https://ftai.chat/ftshare-gateway/doc/pages/bawq6l89.md) |
 | `supply-chain-subsubindustries` | 供应链子行业层级展开 | `/api/v3/market/data/supply-chain/subindustry-subsubindustries` | 查询指定行业直接对应的子子行业名称列表。可用参数：--industry_name。接口：GET /api/v3/market/data/s… | 基础版 | [供应链子行业层级展开](https://ftai.chat/ftshare-gateway/doc/pages/j7xpe5zx.md) |
 | `supply-chain-subsubindustry-companies` | 供应链子子行业公司映射 | `/api/v3/market/data/supply-chain/subsubindustry-companies` | 查询指定子子行业对应的父行业、指数成分公司及公司明细。可用参数：--subindustry_name。接口：GET /api/v3/mar… | 基础版 | [供应链子子行业公司映射](https://ftai.chat/ftshare-gateway/doc/pages/64iwxu5j.md) |
 | `suspension-list` | 停牌列表 | `/api/v1/market/data/suspension-list` | 查询停牌股票列表。可选 --trade-date。接口：GET /api/v1/market/data/suspension-list。 | 免费版 | [停牌列表](https://ftai.chat/ftshare-gateway/doc/pages/e42u4fqk.md) |
@@ -298,19 +305,24 @@
 | `hk-periodic-announcements` | 港股定期公告列表 | `/api/v1/market/data/announcements/hk-periodic-announcements` | 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v1/mar… | 免费版 | [港股定期公告列表](https://ftai.chat/ftshare-gateway/doc/pages/cek5eg8i.md) |
 | `hsi-daily-weight` | 恒生指数每日权重 | `/api/v1/market/data/hk/hsi-daily-weight` | 查询恒生系列指数成份股权重（HSI 恒生指数 / HSCEI 国企指数 / HSAIT 等）。按交易日 + 指数/股票过滤（交易日必填）。… | 免费版 | [恒生指数每日权重](https://ftai.chat/ftshare-gateway/doc/pages/99ty9ak0.md) |
 
-## 美股数据（4）
+## 美股数据（8）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
+| `congress-trades` | 美国国会议员交易披露明细 | `/fzt/data/congress/trades` | 分页查询美国国会议员披露的证券交易明细（fzt_congress_trades，GET /fzt/data/congress/trades… | 免费版 | [美国国会议员交易披露明细](https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md) |
 | `eastmoney-us-stock-daily-ohlc` | 东方财富美股日OHLC | `/api/v1/market/data/eastmoney-us-stock-daily-ohlc` | 查询东财美股历史日 K 线。当用户需要查询东财美股历史日 K 线；有日期范围时按 3 天窗口分批请求，无日期范围时全量拉取，或了解东财美股… | 免费版 | [东方财富美股日OHLC](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md) |
 | `eastmoney-us-stock-list` | 东方财富美股列表 | `/api/v1/market/data/eastmoney-us-stock-list` | 查询东方财富美股列表。Use when user asks for 美股列表、东财美股股票清单或美股代码。 | 免费版 | [东方财富美股列表](https://ftai.chat/ftshare-gateway/doc/pages/h5azbbob.md) |
 | `us-lastprice-all` | 美股最新价全市场行情 | `/api/v1/market/data/us-lastprice/all` | 查询全部美股标的最新价，返回通过公开渠道获取的数据（us_lastprice_all，GET /api/v1/market/data/us… | 免费版 | [美股最新价全市场行情](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md) |
 | `us-lastprice-batch` | 美股最新价批量行情 | `/api/v1/market/data/us-lastprice/batch` | 按一个或多个美股标的批量查询最新价，返回通过公开渠道获取的数据（us_lastprice_batch，GET /api/v1/market… | 免费版 | [美股最新价批量行情](https://ftai.chat/ftshare-gateway/doc/pages/i84yejgh.md) |
+| `us-sec-balance-sheet` | 美股SEC资产负债表 | `/fzt/data/us-financials/balance-sheet` | 查询美股 SEC 申报横向资产负债表（fzt_us_financials_balance_sheet，GET /fzt/data/us-f… | 免费版 | [美股SEC资产负债表](https://ftai.chat/ftshare-gateway/doc/pages/jtf1ovci.md) |
+| `us-sec-cash-flow` | 美股SEC现金流量表 | `/fzt/data/us-financials/cash-flow` | 查询美股 SEC 申报横向现金流量表（fzt_us_financials_cash_flow，GET /fzt/data/us-finan… | 免费版 | [美股SEC现金流量表](https://ftai.chat/ftshare-gateway/doc/pages/2a8ibt1q.md) |
+| `us-sec-income-statement` | 美股SEC利润表 | `/fzt/data/us-financials/income-statement` | 查询美股 SEC 申报横向利润表（fzt_us_financials_income_statement，GET /fzt/data/us-… | 免费版 | [美股SEC利润表](https://ftai.chat/ftshare-gateway/doc/pages/dqy5jkzr.md) |
 
-## 宏观经济（23）
+## 宏观经济（24）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
+| `china-macro-reserves` | 中国黄金与外汇储备 | `/fzt/data/macro/reserves` | 按月查询中国黄金储备持有量和美元价值，或中国外汇储备美元金额（fzt_macro_reserves，GET /fzt/data/macro… | 免费版 | [中国黄金与外汇储备](https://ftai.chat/ftshare-gateway/doc/pages/pgmo50rp.md) |
 | `chinabond-yield-daily` | 中债收益率曲线日度 | `/api/v1/market/data/chinabond-yield-daily` | 按日期范围查询中债收益率曲线日度数据。接口：GET /api/v1/market/data/chinabond-yield-daily。 | 免费版 | [中债收益率曲线日度](https://ftai.chat/ftshare-gateway/doc/pages/fubopatp.md) |
 | `economic-china-cpi-monthly` | CPI | `/api/v1/market/data/economic/china-cpi` | Get China CPI monthly data (居民消费价格指数 月度). Use when user asks about CP… | 免费版 | [CPI](https://ftai.chat/ftshare-gateway/doc/pages/0v982m8z.md) |
 | `economic-china-credit-loans-monthly` | 社融信贷 | `/api/v1/market/data/economic/china-credit-loans` | Get China credit/loans monthly data (中国信贷数据 月度). Use when user asks a… | 免费版 | [社融信贷](https://ftai.chat/ftshare-gateway/doc/pages/89eo4u6b.md) |
