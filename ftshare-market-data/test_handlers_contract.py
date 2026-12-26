@@ -51,11 +51,12 @@ def _route_literals(path: Path) -> set[str]:
                 route = "/" + value[start:].split("?", 1)[0]
                 if route != "/api/":
                     routes.add(route.rstrip("/"))
-        options_start = value.find("/options/")
-        if options_start >= 0:
-            route = value[options_start:].split("?", 1)[0]
-            if route != "/options/":
-                routes.add(route.rstrip("/"))
+        for prefix in ("/options/", "/fzt/"):
+            p_start = value.find(prefix)
+            if p_start >= 0:
+                route = value[p_start:].split("?", 1)[0]
+                if route != prefix:
+                    routes.add(route.rstrip("/"))
     return routes
 
 
