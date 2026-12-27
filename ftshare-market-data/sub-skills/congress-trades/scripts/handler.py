@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""按议员、证券、院别、持有人、交易类型和日期查询美国国会议员披露的证券交易。"""
+"""查询项目固定十人精选名单内的美国国会议员证券交易披露。"""
 import argparse
 import json
 import os
@@ -121,8 +121,8 @@ def fetch_all(params):
 
 def main():
     _require_api_key()
-    parser = argparse.ArgumentParser(description="美国国会议员交易披露明细")
-    parser.add_argument("--member-name", dest="member_name", default=None, help='议员姓名（规范名或历史别名，最多 128 字符）')
+    parser = argparse.ArgumentParser(description="美国国会议员交易精选（固定十人精选名单）")
+    parser.add_argument("--member-name", dest="member_name", default=None, help='精选议员姓名（仅匹配当前十人精选名单，规范名或历史别名，最多 128 字符）')
     parser.add_argument("--stock-code", dest="stock_code", default=None, help='美股代码，如 AAPL.US、BRK.B.US')
     parser.add_argument("--chamber", dest="chamber", default=None, choices=('house', 'senator'), help='院别：house（众议院）或 senator（参议院）')
     parser.add_argument("--owner-type", dest="owner_type", default=None, help='持有人类型，如 Self、Spouse')
