@@ -314,7 +314,7 @@
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
-| `congress-trades` | 美国国会议员交易披露明细 | `/fzt/data/congress/trades` | 分页查询美国国会议员披露的证券交易明细（fzt_congress_trades，GET /fzt/data/congress/trades… | 免费版 | [美国国会议员交易披露明细](https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md) |
+| `congress-trades` | 美国国会议员交易精选 | `/fzt/data/congress/trades` | 分页查询固定十人精选名单内的美国国会议员证券交易披露（fzt_congress_trades，GET /fzt/data/congress… | 免费版 | [美国国会议员交易精选](https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md) |
 | `eastmoney-us-stock-daily-ohlc` | 东方财富美股日OHLC | `/api/v1/market/data/eastmoney-us-stock-daily-ohlc` | 查询东财美股历史日 K 线。当用户需要查询东财美股历史日 K 线；有日期范围时按 3 天窗口分批请求，无日期范围时全量拉取，或了解东财美股… | 免费版 | [东方财富美股日OHLC](https://ftai.chat/ftshare-gateway/doc/pages/q4fuvuxi.md) |
 | `eastmoney-us-stock-list` | 东方财富美股列表 | `/api/v1/market/data/eastmoney-us-stock-list` | 查询东方财富美股列表。Use when user asks for 美股列表、东财美股股票清单或美股代码。 | 免费版 | [东方财富美股列表](https://ftai.chat/ftshare-gateway/doc/pages/h5azbbob.md) |
 | `us-lastprice-all` | 美股最新价全市场行情 | `/api/v1/market/data/us-lastprice/all` | 查询全部美股标的最新价，返回通过公开渠道获取的数据（us_lastprice_all，GET /api/v1/market/data/us… | 免费版 | [美股最新价全市场行情](https://ftai.chat/ftshare-gateway/doc/pages/s346juox.md) |

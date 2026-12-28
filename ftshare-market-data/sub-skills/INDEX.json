@@ -223,12 +223,12 @@
     {
       "skill": "congress-trades",
       "route": "/fzt/data/congress/trades",
-      "doc_title": "美国国会议员交易披露明细",
+      "doc_title": "美国国会议员交易精选",
       "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/39c4d812",
       "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md",
       "tier": "免费版",
       "category": "美股数据",
-      "description": "分页查询美国国会议员披露的证券交易明细（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按议员、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。"
+      "description": "分页查询固定十人精选名单内的美国国会议员证券交易披露（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按精选议员、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。"
     },
     {
       "skill": "continuous-auction-volume",
