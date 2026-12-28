@@ -53,6 +53,7 @@ python <RUN_PY> us-sec-cash-flow --stock-code AAPL.US --fiscal-year 2024 --basis
 
 ## 5. 注意事项
 
+- 当前仅支持纳斯达克 100 指数或标普 500 指数成分股。
 - `--stock-code` 与 `--fiscal-year` 至少传一项。
 - 不支持 `report_type=Q4`；Q1～Q3 使用财年累计 `ytd`。
 - `--fields` 由服务端选列并始终保留公共字段。

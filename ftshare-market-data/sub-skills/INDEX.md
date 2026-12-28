@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 295 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 300 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -182,12 +182,14 @@
 | `etf-realtime-minute-kline` | ETF实时分钟K线 | `/api/v4/market/data/etf-realtime-minute-kline` | 查询 ETF 当前交易日实时 1 分钟 K 线。必填 --symbols，按空格分隔，单次最多 20 个。接口：GET /api/v4/m… | 专业版 | [ETF实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/rytblp5v.md) |
 | `etf-share` | ETF份额 | `/api/v2/market/data/etf-share` | 查询 ETF 份额变动（etf_share）。用户问 ETF 份额、期末份额、申购赎回份额、份额净变动、份额变动率、ETF 份额历史时使用。 | 基础版 | [ETF份额](https://ftai.chat/ftshare-gateway/doc/pages/1bwbos96.md) |
 
-## LOF专题（4）
+## LOF专题（6）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `lof-candlesticks` | LOFK线 | `/api/v1/market/data/lof-candlesticks` | 查询单只 LOF 历史日/周/月/年 K 线（lof_candlesticks，GET /api/v1/market/data/lof-c… | 免费版 | [LOFK线](https://ftai.chat/ftshare-gateway/doc/pages/shq99pr9.md) |
 | `lof-candlesticks-batch` | 批量LOFK线 | `/api/v2/market/data/lof-candlesticks/batch` | 批量查询多只 LOF 历史日/周/月/年 K 线（lof_candlesticks_batch，GET /api/v2/market/da… | 基础版 | [批量LOFK线](https://ftai.chat/ftshare-gateway/doc/pages/h6li47nc.md) |
+| `lof-minutes` | LOF历史分钟行情 | `/api/v2/market/data/lof_minutes` | 查询单只 LOF 历史分钟 K 线（lof_minutes，GET /api/v2/market/data/lof_minutes）。支持… | 基础版 | [LOF历史分钟行情](https://ftai.chat/ftshare-gateway/doc/pages/974u6qew.md) |
+| `lof-minutes-batch` | 批量LOF历史分钟行情 | `/api/v2/market/data/lof_minutes/batch` | 批量查询多只 LOF 历史分钟 K 线（lof_minutes_batch，GET /api/v2/market/data/lof_min… | 基础版 | [批量LOF历史分钟行情](https://ftai.chat/ftshare-gateway/doc/pages/6ytn4qb2.md) |
 | `lof-realtime-day-kline` | LOF实时日K线 | `/api/v4/market/data/lof-realtime-day-kline` | 查询 LOF 当前交易日的实时日 K 线（lof_realtime_day_kline，GET /api/v4/market/data/l… | 专业版 | [LOF实时日K线](https://ftai.chat/ftshare-gateway/doc/pages/y22c4t0o.md) |
 | `lof-realtime-minute-kline` | LOF实时分钟K线 | `/api/v4/market/data/lof-realtime-minute-kline` | 查询 LOF 当前交易日实时 1 分钟 K 线（lof_realtime_minute_kline，GET /api/v4/market/… | 专业版 | [LOF实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/enpj04xy.md) |
 
@@ -277,11 +279,14 @@
 | `member-position-ranking` | 会员持仓排名 | `/api/v2/market/data/member-position-ranking` | 查询指定交易日/交易所/合约/方向的期货会员成交量与持仓排名（品种/合约/方向/会员/成交量或持仓量及变化/净持仓）。用户提到「会员持仓排… | 基础版 | [会员持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/aftwyj12.md) |
 | `nanhua-index-kline` | 南华期货指数日K线 | `/api/v1/market/data/futures/nanhua-index-kline` | 查询南华期货指数日 K 线，覆盖南华系列商品指数（`AD_NH`、`AG_NH`、`AL_NH`、`AO_NH`、`AP_NH` 等）。接… | 免费版 | [南华期货指数日K线](https://ftai.chat/ftshare-gateway/doc/pages/45cmhmre.md) |
 
-## 期权数据（7）
+## 期权数据（10）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `options-daily-kline` | 期权日线行情 | `/options/daily-kline` | 分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权… | 免费版 | [期权日线行情](https://ftai.chat/ftshare-gateway/doc/pages/7utwl06n.md) |
+| `options-exercise-daily` | 期权行权日度数据 | `/options/exercise-daily` | 分页查询五家商品交易所期权逐合约每日行权数量（options_exercise_daily，GET /options/exercise-d… | 免费版 | [期权行权日度数据](https://ftai.chat/ftshare-gateway/doc/pages/mak3q9dw.md) |
+| `options-exercise-expiry` | 期权到期行权数据 | `/options/exercise-expiry` | 分页查询沪深 ETF 期权到期日行权数量（options_exercise_expiry，GET /options/exercise-ex… | 免费版 | [期权到期行权数据](https://ftai.chat/ftshare-gateway/doc/pages/6bh3ffmv.md) |
+| `options-exercise-monthly` | 期权行权月度汇总 | `/options/exercise-monthly` | 分页查询中金所股指期权（IO/HO/MO）月度行权汇总（options_exercise_monthly，GET /options/exe… | 免费版 | [期权行权月度汇总](https://ftai.chat/ftshare-gateway/doc/pages/xw46khqc.md) |
 | `options-greeks` | 期权风险指标 | `/options/greeks` | 分页查询沪深 ETF 期权风险指标（options_greeks，GET /options/greeks）。用户问期权隐含波动率 iv、D… | 免费版 | [期权风险指标](https://ftai.chat/ftshare-gateway/doc/pages/bp0abn67.md) |
 | `options-institution-position-ranking` | 期权机构持仓量排名 | `/options/institution-position-ranking` | 分页查询沪深 ETF 期权机构持仓量排名（options_institution_position_ranking，GET /option… | 免费版 | [期权机构持仓量排名](https://ftai.chat/ftshare-gateway/doc/pages/jcwsvdq3.md) |
 | `options-institution-volume-ranking` | 期权机构成交量排名 | `/options/institution-volume-ranking` | 分页查询沪深 ETF 期权机构成交量排名（options_institution_volume_ranking，GET /options/… | 免费版 | [期权机构成交量排名](https://ftai.chat/ftshare-gateway/doc/pages/wk16umza.md) |
