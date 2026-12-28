@@ -223,12 +223,12 @@
     {
       "skill": "congress-trades",
       "route": "/fzt/data/congress/trades",
-      "doc_title": "美国国会议员交易披露明细",
+      "doc_title": "美国国会议员交易精选",
       "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/39c4d812",
       "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md",
       "tier": "免费版",
       "category": "美股数据",
-      "description": "分页查询美国国会议员披露的证券交易明细（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按议员、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。"
+      "description": "分页查询固定十人精选名单内的美国国会议员证券交易披露（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按精选议员、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。"
     },
     {
       "skill": "continuous-auction-volume",
@@ -1481,6 +1481,26 @@
       "description": "批量查询多只 LOF 历史日/周/月/年 K 线（lof_candlesticks_batch，GET /api/v2/market/data/lof-candlesticks/batch）。用户问多只 LOF 的日/周/月/年 K 线、批量 LOF 开高低收、多只 LOF 对比 K 线时使用。必填 --symbols、--interval-unit、--until-ts-millis；--since-ts-millis 与 --limit 至少提供一个；可选 --adjust-kind。"
     },
     {
+      "skill": "lof-minutes",
+      "route": "/api/v2/market/data/lof_minutes",
+      "doc_title": "LOF历史分钟行情",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/974u6qew",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/974u6qew.md",
+      "tier": "基础版",
+      "category": "LOF专题",
+      "description": "查询单只 LOF 历史分钟 K 线（lof_minutes，GET /api/v2/market/data/lof_minutes）。支持 1/5/15/30/60 分钟周期及不复权/前复权/后复权，单次跨度不超过 30 个自然日。"
+    },
+    {
+      "skill": "lof-minutes-batch",
+      "route": "/api/v2/market/data/lof_minutes/batch",
+      "doc_title": "批量LOF历史分钟行情",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/6ytn4qb2",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/6ytn4qb2.md",
+      "tier": "基础版",
+      "category": "LOF专题",
+      "description": "批量查询多只 LOF 历史分钟 K 线（lof_minutes_batch，GET /api/v2/market/data/lof_minutes/batch）。支持 1～20 个标的、1/5/15/30/60 分钟周期及复权选项。"
+    },
+    {
       "skill": "lof-realtime-day-kline",
       "route": "/api/v4/market/data/lof-realtime-day-kline",
       "doc_title": "LOF实时日K线",
@@ -1649,6 +1669,36 @@
       "tier": "免费版",
       "category": "期权数据",
       "description": "分页查询 8 个交易所的期权日线行情（options_daily，GET /options/daily-kline）。用户问 ETF 期权、股指期权或商品期权的日线行情、某交易日全部期权收盘/结算/持仓量、某合约历史日线时使用。支持 --security-id、--trade-date、--start-date/--end-date、--exchange、--fields、--page、--page-size 与 --all 自动翻页。"
+    },
+    {
+      "skill": "options-exercise-daily",
+      "route": "/options/exercise-daily",
+      "doc_title": "期权行权日度数据",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/mak3q9dw",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/mak3q9dw.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询五家商品交易所期权逐合约每日行权数量（options_exercise_daily，GET /options/exercise-daily），支持合约、系列、品种及 fields 字段投影。"
+    },
+    {
+      "skill": "options-exercise-expiry",
+      "route": "/options/exercise-expiry",
+      "doc_title": "期权到期行权数据",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/6bh3ffmv",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/6bh3ffmv.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询沪深 ETF 期权到期日行权数量（options_exercise_expiry，GET /options/exercise-expiry），支持 SSE/SZSE、认购/认沽及 fields 字段投影。"
+    },
+    {
+      "skill": "options-exercise-monthly",
+      "route": "/options/exercise-monthly",
+      "doc_title": "期权行权月度汇总",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/xw46khqc",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/xw46khqc.md",
+      "tier": "免费版",
+      "category": "期权数据",
+      "description": "分页查询中金所股指期权（IO/HO/MO）月度行权汇总（options_exercise_monthly，GET /options/exercise-monthly），支持月份区间、系列及 fields 字段投影。"
     },
     {
       "skill": "options-greeks",

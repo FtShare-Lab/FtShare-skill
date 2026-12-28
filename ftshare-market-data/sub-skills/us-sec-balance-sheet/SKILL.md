@@ -53,6 +53,7 @@ python <RUN_PY> us-sec-balance-sheet --stock-code AAPL.US --fiscal-year 2024 --b
 
 ## 5. 注意事项
 
+- 当前仅支持纳斯达克 100 指数或标普 500 指数成分股。
 - `--stock-code` 与 `--fiscal-year` 至少传一项。
 - 固定为期末时点 `point`，`period_start` 始终为 `null`；不支持 `Q4`。
 - `--fields` 由服务端选列并始终保留公共字段。

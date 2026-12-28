@@ -53,6 +53,7 @@ python <RUN_PY> us-sec-income-statement --stock-code AAPL.US --fiscal-year 2024 
 
 ## 5. 注意事项
 
+- 当前仅支持纳斯达克 100 指数或标普 500 指数成分股。
 - `--stock-code` 与 `--fiscal-year` 至少传一项。
 - 不支持 `report_type=Q4`（年报请用 `FY`）；财务数值为保留 10 位小数的十进制字符串。
 - `--fields` 由服务端选列并始终保留公共字段。
