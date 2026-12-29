@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 300 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 302 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -230,7 +230,7 @@
 | `fund-share-single-fund-paginated` | 基金份额 | `/api/v1/market/data/fund/fund-share` | 按基金代码分页查询基金份额变动。当用户需要查询基金份额变动（期末/期初份额、申购赎回、份额变动率），按 stati_perd 统计周期（日… | 免费版 | [基金份额](https://ftai.chat/ftshare-gateway/doc/pages/0vi7kat2.md) |
 | `fund-support-symbols-all-funds-paginated` | 基金支持标的 | `/api/v1/market/data/fund/fund-support-symbols` | Get paginated list of all supported fund symbols with code and name. … | 免费版 | [基金支持标的](https://ftai.chat/ftshare-gateway/doc/pages/87xbi3pr.md) |
 
-## 指数专题（16）
+## 指数专题（17）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
@@ -241,6 +241,7 @@
 | `index-description-paginated` | 中证指数描述列表 | `/api/v1/market/data/index/index_description` | 含指数代码（纯 6 位 `index_code`）、名称、简介及其他描述字段。用户问指数描述分页、指数简介列表、某只指数简介、有哪些指数描… | 免费版 | [中证指数描述列表](https://ftai.chat/ftshare-gateway/doc/pages/y648z1s3.md) |
 | `index-minutes` | 指数历史分钟行情 | `/api/v2/market/data/index_minutes` | 指数历史分钟行情。必填 --symbol；可选日期和分页参数。 用户询问指数历史分钟行情时使用。 | 基础版 | [指数历史分钟行情](https://ftai.chat/ftshare-gateway/doc/pages/ls85mq5n.md) |
 | `index-minutes-batch` | 批量指数历史分钟行情 | `/api/v2/market/data/index_minutes/batch` | 批量查询多只 A 股指数的历史分钟 K 线（1 分钟及多分钟周期），含开高低收点位、成交量额；必填 --symbols（逗号分隔）与起止毫… | 基础版 | [批量指数历史分钟行情](https://ftai.chat/ftshare-gateway/doc/pages/5gbiz72k.md) |
+| `index-open-weights` | 指数成分股开盘权重估算 | `/fzt/data/index/open-weights` | 分页查询六个宽基指数成分股的估算开盘权重（fzt_index_open_weights，GET /fzt/data/index/open-… | 基础版 | [指数成分股开盘权重估算](https://ftai.chat/ftshare-gateway/doc/pages/l2sa3i5f.md) |
 | `index-realtime-day-kline` | 指数实时日K线 | `/api/v4/market/data/index-realtime-day-kline` | 查询指数当前交易日实时日 K 线。必填 --symbols，按空格分隔。接口：GET /api/v4/market/data/index-… | 专业版 | [指数实时日K线](https://ftai.chat/ftshare-gateway/doc/pages/g4mvoo8c.md) |
 | `index-realtime-minute-kline` | 指数实时分钟K线 | `/api/v4/market/data/index-realtime-minute-kline` | 查询指数当前交易日实时 1 分钟 K 线。必填 --symbols，按空格分隔，单次最多 20 个。接口：GET /api/v4/mark… | 专业版 | [指数实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/bzo0v549.md) |
 | `index-weight-list` | 指数权重列表 | `/api/v1/market/data/index/index_weight` | 分页查询指数成份权重明细（market.ft.tech）。必填 index_code；可选 date、分页。每条含成份代码、名称、权重及该… | 免费版 | [指数权重列表](https://ftai.chat/ftshare-gateway/doc/pages/xym4pwjo.md) |
@@ -279,7 +280,7 @@
 | `member-position-ranking` | 会员持仓排名 | `/api/v2/market/data/member-position-ranking` | 查询指定交易日/交易所/合约/方向的期货会员成交量与持仓排名（品种/合约/方向/会员/成交量或持仓量及变化/净持仓）。用户提到「会员持仓排… | 基础版 | [会员持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/aftwyj12.md) |
 | `nanhua-index-kline` | 南华期货指数日K线 | `/api/v1/market/data/futures/nanhua-index-kline` | 查询南华期货指数日 K 线，覆盖南华系列商品指数（`AD_NH`、`AG_NH`、`AL_NH`、`AO_NH`、`AP_NH` 等）。接… | 免费版 | [南华期货指数日K线](https://ftai.chat/ftshare-gateway/doc/pages/45cmhmre.md) |
 
-## 期权数据（10）
+## 期权数据（11）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
@@ -293,6 +294,7 @@
 | `options-market-daily` | 期权标的日成交持仓汇总 | `/options/market-daily` | 分页查询沪深 ETF 期权标的日成交持仓汇总（options_market_daily，GET /options/market-daily… | 免费版 | [期权标的日成交持仓汇总](https://ftai.chat/ftshare-gateway/doc/pages/5jhn4lyw.md) |
 | `options-market-monthly` | 期权标的月成交持仓汇总 | `/options/market-monthly` | 分页查询沪深 ETF 期权标的月成交持仓汇总（options_market_monthly，GET /options/market-mon… | 免费版 | [期权标的月成交持仓汇总](https://ftai.chat/ftshare-gateway/doc/pages/116vc44y.md) |
 | `options-member-volume-position-rankings` | 期权会员成交持仓排名 | `/options/member-volume-position-rankings` | 查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/me… | 免费版 | [期权会员成交持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/ngfauaqx.md) |
+| `options-minutes-kline` | 期权历史分钟K线 | `/options/minutes-kline` | 分页查询单个商品/股指期权合约历史 1 分钟 K 线（options_minutes_kline，GET /options/minutes… | 基础版 | [期权历史分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/x3ona91t.md) |
 
 ## 现货数据（2）
 
