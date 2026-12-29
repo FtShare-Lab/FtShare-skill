@@ -1321,6 +1321,16 @@
       "description": "批量查询多只 A 股指数的历史分钟 K 线（1 分钟及多分钟周期），含开高低收点位、成交量额；必填 --symbols（逗号分隔）与起止毫秒时间戳，单次时间跨度不超过 30 个自然日。"
     },
     {
+      "skill": "index-open-weights",
+      "route": "/fzt/data/index/open-weights",
+      "doc_title": "指数成分股开盘权重估算",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/l2sa3i5f",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/l2sa3i5f.md",
+      "tier": "基础版",
+      "category": "指数专题",
+      "description": "分页查询六个宽基指数成分股的估算开盘权重（fzt_index_open_weights，GET /fzt/data/index/open-weights），覆盖上证50、沪深300、中证500、中证800、中证1000、中证2000，支持单日/区间与单股筛选。"
+    },
+    {
       "skill": "index-realtime-day-kline",
       "route": "/api/v4/market/data/index-realtime-day-kline",
       "doc_title": "指数实时日K线",
@@ -1759,6 +1769,16 @@
       "tier": "免费版",
       "category": "期权数据",
       "description": "查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/member-volume-position-rankings）。用户问期权会员成交量排名、多头/空头持仓排名、期货公司期权席位排名、某交易日或某系列期权会员明细与榜单汇总时使用。必填 --series 或 --exchange 二选一，可选 --trade-date；无分页，原样输出含 items 与 summaries 的完整响应。"
+    },
+    {
+      "skill": "options-minutes-kline",
+      "route": "/options/minutes-kline",
+      "doc_title": "期权历史分钟K线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/x3ona91t",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/x3ona91t.md",
+      "tier": "基础版",
+      "category": "期权数据",
+      "description": "分页查询单个商品/股指期权合约历史 1 分钟 K 线（options_minutes_kline，GET /options/minutes-kline），支持单日或 30 天内区间、only_traded 及 fields 字段投影。"
     },
     {
       "skill": "parsed-industry-reports",

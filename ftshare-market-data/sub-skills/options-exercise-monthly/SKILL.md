@@ -29,13 +29,13 @@ description: 分页查询中金所股指期权（IO/HO/MO）月度行权汇总�
 | exchange | string | 否 | 交易所过滤：CFFEX，不能单独筛选 |
 | product | string | 否 | 产品代码：IO/HO/MO，须与月份条件同传 |
 | min_exercise_volume | integer | 否 | 行权量下限（非负整数） |
-| fields | string | 否 | 逗号分隔字段投影 |
+| fields | string | 否 | 逗号分隔字段投影；`*` 返回全部 9 列，缺省返回 8 列（不含 `unit`） |
 | page | integer | 否 | 页码，从 1 开始，默认 1 |
 | page_size | integer | 否 | 每页条数，取值 1～10000，默认 1000 |
 
 ## 3. 响应说明
 
-外层固定为 `code` / `message` / `data`。`data` 为分页对象，包含 `pageNum`、`pageSize`、`total`、`pages`、`records`。完整字段与数据样例请参考上方在线文档。
+外层固定为 `code` / `message` / `data`。`data` 为分页对象，包含 `pageNum`、`pageSize`、`total`、`pages`、`data_status`（`ok`/`degraded`/`pending`/`no_data`）、`warnings`、`records`。完整字段与数据样例请参考上方在线文档。
 
 ## 4. 调用方式
 
