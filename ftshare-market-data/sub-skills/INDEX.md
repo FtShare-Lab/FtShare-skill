@@ -1,7 +1,7 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 302 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 307 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
@@ -280,7 +280,7 @@
 | `member-position-ranking` | 会员持仓排名 | `/api/v2/market/data/member-position-ranking` | 查询指定交易日/交易所/合约/方向的期货会员成交量与持仓排名（品种/合约/方向/会员/成交量或持仓量及变化/净持仓）。用户提到「会员持仓排… | 基础版 | [会员持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/aftwyj12.md) |
 | `nanhua-index-kline` | 南华期货指数日K线 | `/api/v1/market/data/futures/nanhua-index-kline` | 查询南华期货指数日 K 线，覆盖南华系列商品指数（`AD_NH`、`AG_NH`、`AL_NH`、`AO_NH`、`AP_NH` 等）。接… | 免费版 | [南华期货指数日K线](https://ftai.chat/ftshare-gateway/doc/pages/45cmhmre.md) |
 
-## 期权数据（11）
+## 期权数据（13）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
@@ -294,7 +294,9 @@
 | `options-market-daily` | 期权标的日成交持仓汇总 | `/options/market-daily` | 分页查询沪深 ETF 期权标的日成交持仓汇总（options_market_daily，GET /options/market-daily… | 免费版 | [期权标的日成交持仓汇总](https://ftai.chat/ftshare-gateway/doc/pages/5jhn4lyw.md) |
 | `options-market-monthly` | 期权标的月成交持仓汇总 | `/options/market-monthly` | 分页查询沪深 ETF 期权标的月成交持仓汇总（options_market_monthly，GET /options/market-mon… | 免费版 | [期权标的月成交持仓汇总](https://ftai.chat/ftshare-gateway/doc/pages/116vc44y.md) |
 | `options-member-volume-position-rankings` | 期权会员成交持仓排名 | `/options/member-volume-position-rankings` | 查询期权会员成交与持仓排名（options_member_volume_position_rankings，GET /options/me… | 免费版 | [期权会员成交持仓排名](https://ftai.chat/ftshare-gateway/doc/pages/ngfauaqx.md) |
-| `options-minutes-kline` | 期权历史分钟K线 | `/options/minutes-kline` | 分页查询单个商品/股指期权合约历史 1 分钟 K 线（options_minutes_kline，GET /options/minutes… | 基础版 | [期权历史分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/x3ona91t.md) |
+| `options-minutes-kline` | 期权历史分钟K线 | `/options/minutes-kline` | 分页查询单个期权合约历史 1 分钟 K 线（options_minutes_kline，GET /options/minutes-klin… | 基础版 | [期权历史分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/x3ona91t.md) |
+| `options-realtime-daily-kline` | 期权实时日K线 | `/options/realtime-daily-kline` | 批量查询期权合约当前北京时间自然日的实时日 K 快照（options_realtime_daily_kline，GET /options/… | 专业版 | [期权实时日K线](https://ftai.chat/ftshare-gateway/doc/pages/qr9wn6zq.md) |
+| `options-realtime-minutes-kline` | 期权实时分钟K线 | `/options/realtime-minutes-kline` | 批量查询期权合约当前北京时间自然日的实时 1 分钟 K 线（options_realtime_minutes_kline，GET /opt… | 专业版 | [期权实时分钟K线](https://ftai.chat/ftshare-gateway/doc/pages/qkolq0jk.md) |
 
 ## 现货数据（2）
 
@@ -303,11 +305,14 @@
 | `bullion-price` | 贵金属价格 | `/api/v1/market/data/bullion/price` | 查询指定标的的贵金属行情（日期 + 值），按 `start_date`/`end_date` 区间分页返回。接口：GET /api/v1/… | 免费版 | [贵金属价格](https://ftai.chat/ftshare-gateway/doc/pages/sl79u72x.md) |
 | `sge-spot-description-all` | 上金所现货品种 | `/api/v1/market/data/sge-spot-description-all` | 查询上海黄金交易所（SGE）现货/延期品种主档全量列表（sge_spot_description_all，GET /api/v1/mark… | 免费版 | [上金所现货品种](https://ftai.chat/ftshare-gateway/doc/pages/jzxudwbp.md) |
 
-## 港股数据（4）
+## 港股数据（7）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `hk-candlesticks` | 港股K线 | `/api/v2/market/data/hk/hk-candlesticks` | 按港股代码查询日/月/季/年 K 线。用户问港股 K 线、日 K / 月 K / 季 K / 年 K、00700 历史行情、港股开高低收、… | 基础版 | [港股K线](https://ftai.chat/ftshare-gateway/doc/pages/k4v3vd8x.md) |
+| `hk-financials-balance-sheet` | 港股资产负债表 | `/fzt/data/hk-financials/balance-sheet` | 分页查询港股资产负债表（fzt_hk_financials_balance_sheet，GET /fzt/data/hk-financia… | 免费版 | [港股资产负债表](https://ftai.chat/ftshare-gateway/doc/pages/8xs7ph8v.md) |
+| `hk-financials-cash-flow` | 港股现金流量表 | `/fzt/data/hk-financials/cash-flow` | 分页查询港股现金流量表（fzt_hk_financials_cash_flow，GET /fzt/data/hk-financials/c… | 免费版 | [港股现金流量表](https://ftai.chat/ftshare-gateway/doc/pages/o9khtxck.md) |
+| `hk-financials-income-statement` | 港股利润表 | `/fzt/data/hk-financials/income-statement` | 分页查询港股利润表（fzt_hk_financials_income_statement，GET /fzt/data/hk-financi… | 免费版 | [港股利润表](https://ftai.chat/ftshare-gateway/doc/pages/kwfoh9u7.md) |
 | `hk-market-announcements` | 港股公告列表 | `/api/v1/market/data/announcements/hk-market-announcements` | 查询港股全量公告列表（hk_market_announcements，GET /api/v1/market/data/announceme… | 免费版 | [港股公告列表](https://ftai.chat/ftshare-gateway/doc/pages/tisql7mv.md) |
 | `hk-periodic-announcements` | 港股定期公告列表 | `/api/v1/market/data/announcements/hk-periodic-announcements` | 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v1/mar… | 免费版 | [港股定期公告列表](https://ftai.chat/ftshare-gateway/doc/pages/cek5eg8i.md) |
 | `hsi-daily-weight` | 恒生指数每日权重 | `/api/v1/market/data/hk/hsi-daily-weight` | 查询恒生系列指数成份股权重（HSI 恒生指数 / HSCEI 国企指数 / HSAIT 等）。按交易日 + 指数/股票过滤（交易日必填）。… | 免费版 | [恒生指数每日权重](https://ftai.chat/ftshare-gateway/doc/pages/99ty9ak0.md) |

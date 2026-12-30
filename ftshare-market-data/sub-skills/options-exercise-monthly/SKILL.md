@@ -25,7 +25,7 @@ description: 分页查询中金所股指期权（IO/HO/MO）月度行权汇总�
 | month | string | 否 | 单个到期合约月（YYYYMM），与月份区间互斥 |
 | start_month | string | 否 | 起始月份（含，YYYYMM），须与 --end-month 成对传入 |
 | end_month | string | 否 | 结束月份（含，YYYYMM），须与 --start-month 成对传入 |
-| series | string | 否 | 期权系列，如 IO2611.CFFEX |
+| series | string | 否 | 期权系列，如 IO2611.CFFEX；兼容 `.CFX`（归一为 `.CFFEX`） |
 | exchange | string | 否 | 交易所过滤：CFFEX，不能单独筛选 |
 | product | string | 否 | 产品代码：IO/HO/MO，须与月份条件同传 |
 | min_exercise_volume | integer | 否 | 行权量下限（非负整数） |
