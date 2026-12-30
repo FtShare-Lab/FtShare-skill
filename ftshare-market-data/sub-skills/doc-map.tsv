@@ -278,6 +278,9 @@ route	doc_title	doc_url	tier	category
 /api/v4/market/data/stock-realtime-minute-kline	股票实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/k4qem4nh	专业版	股票数据
 /api/v4/market/data/usdark/stock-intraday	暗盘分时	https://ftai.chat/ftshare-gateway/doc/p/e8oqv9ko	专业版	暗盘数据
 /fzt/data/congress/trades	美国国会议员交易精选	https://ftai.chat/ftshare-gateway/doc/p/39c4d812	免费版	美股数据
+/fzt/data/hk-financials/balance-sheet	港股资产负债表	https://ftai.chat/ftshare-gateway/doc/p/8xs7ph8v	免费版	港股数据
+/fzt/data/hk-financials/cash-flow	港股现金流量表	https://ftai.chat/ftshare-gateway/doc/p/o9khtxck	免费版	港股数据
+/fzt/data/hk-financials/income-statement	港股利润表	https://ftai.chat/ftshare-gateway/doc/p/kwfoh9u7	免费版	港股数据
 /fzt/data/index/open-weights	指数成分股开盘权重估算	https://ftai.chat/ftshare-gateway/doc/p/l2sa3i5f	基础版	指数专题
 /fzt/data/macro/reserves	中国黄金与外汇储备	https://ftai.chat/ftshare-gateway/doc/p/pgmo50rp	免费版	宏观经济
 /fzt/data/supply-chain/chains	产业链目录与节点	https://ftai.chat/ftshare-gateway/doc/p/356rqaf3	免费版	股票数据
@@ -301,3 +304,5 @@ route	doc_title	doc_url	tier	category
 /options/market-monthly	期权标的月成交持仓汇总	https://ftai.chat/ftshare-gateway/doc/p/116vc44y	免费版	期权数据
 /options/member-volume-position-rankings	期权会员成交持仓排名	https://ftai.chat/ftshare-gateway/doc/p/ngfauaqx	免费版	期权数据
 /options/minutes-kline	期权历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/x3ona91t	基础版	期权数据
+/options/realtime-daily-kline	期权实时日K线	https://ftai.chat/ftshare-gateway/doc/p/qr9wn6zq	专业版	期权数据
+/options/realtime-minutes-kline	期权实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/qkolq0jk	专业版	期权数据

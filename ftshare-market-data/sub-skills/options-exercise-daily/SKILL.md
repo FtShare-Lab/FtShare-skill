@@ -26,7 +26,7 @@ description: 分页查询五家商品交易所期权逐合约每日行权数量�
 | start_date | string | 否 | 起始交易日（含），须与 --end-date 成对传入 |
 | end_date | string | 否 | 结束交易日（含），须与 --start-date 成对传入 |
 | security_id | string | 否 | 商品期权合约代码，如 A2701-P-5200.DCE |
-| series | string | 否 | 期权系列，如 a2701.DCE、CJ2703.CZCE |
+| series | string | 否 | 期权系列，如 a2701.DCE、CJ2703.CZCE；兼容 `.ZCE`/`.ZCE2`/`.GFE`/`.GFE2`/`.SHF`（归一为全称） |
 | product | string | 否 | 品种代码，如 a、CJ、cu，须与日期条件同传 |
 | exchange | string | 否 | 交易所过滤，不能单独筛选 |
 | call_put | string | 否 | 方向：C（认购）或 P（认沽） |

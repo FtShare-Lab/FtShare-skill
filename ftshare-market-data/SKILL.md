@@ -120,7 +120,7 @@ python <RUN_PY> periodic-reports --url-hash 37801609...68090432 --output ./repor
 
 索引与映射由 `python tools/index_skills.py --write` 从仓库自身生成（路由取 handler、文档标题与链接取 `sub-skills/doc-map.tsv`），不要手改；`--check` 校验是否过期并检查路由与文档映射是否齐全。
 
-各业务域子技能数量（以 `INDEX.md` 为准）：股票 150、宏观 24、基金 18、期货 23、期权 11、ETF 17、LOF 6、指数 17、债券 9、大模型语料 9、美股 8、现货 2、港股 4、暗盘 4。
+各业务域子技能数量（以 `INDEX.md` 为准）：股票 150、宏观 24、基金 18、期货 23、期权 13、ETF 17、LOF 6、指数 17、债券 9、大模型语料 9、美股 8、现货 2、港股 7、暗盘 4。
 
 ## 输出与错误
 

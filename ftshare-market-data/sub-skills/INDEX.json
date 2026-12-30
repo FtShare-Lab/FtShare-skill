@@ -1221,6 +1221,36 @@
       "description": "按港股代码查询日/月/季/年 K 线。用户问港股 K 线、日 K / 月 K / 季 K / 年 K、00700 历史行情、港股开高低收、OHLC、成交量成交额、前复权不复权港股时使用。必填 trade_code、interval_unit、until_date；可选 since_date、adjust_kind、limit。"
     },
     {
+      "skill": "hk-financials-balance-sheet",
+      "route": "/fzt/data/hk-financials/balance-sheet",
+      "doc_title": "港股资产负债表",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/8xs7ph8v",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/8xs7ph8v.md",
+      "tier": "免费版",
+      "category": "港股数据",
+      "description": "分页查询港股资产负债表（fzt_hk_financials_balance_sheet，GET /fzt/data/hk-financials/balance-sheet），覆盖224 个可选财务指标。支持 --stock-code、--fiscal-year、--period-end、--basis、--fields、--page、--page-size 与 --all。"
+    },
+    {
+      "skill": "hk-financials-cash-flow",
+      "route": "/fzt/data/hk-financials/cash-flow",
+      "doc_title": "港股现金流量表",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/o9khtxck",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/o9khtxck.md",
+      "tier": "免费版",
+      "category": "港股数据",
+      "description": "分页查询港股现金流量表（fzt_hk_financials_cash_flow，GET /fzt/data/hk-financials/cash-flow），覆盖111 个可选财务指标。支持 --stock-code、--fiscal-year、--period-end、--basis、--fields、--page、--page-size 与 --all。"
+    },
+    {
+      "skill": "hk-financials-income-statement",
+      "route": "/fzt/data/hk-financials/income-statement",
+      "doc_title": "港股利润表",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/kwfoh9u7",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/kwfoh9u7.md",
+      "tier": "免费版",
+      "category": "港股数据",
+      "description": "分页查询港股利润表（fzt_hk_financials_income_statement，GET /fzt/data/hk-financials/income-statement），覆盖144 个可选财务指标。支持 --stock-code、--fiscal-year、--period-end、--basis、--fields、--page、--page-size 与 --all。"
+    },
+    {
       "skill": "hk-market-announcements",
       "route": "/api/v1/market/data/announcements/hk-market-announcements",
       "doc_title": "港股公告列表",
@@ -1778,7 +1808,27 @@
       "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/x3ona91t.md",
       "tier": "基础版",
       "category": "期权数据",
-      "description": "分页查询单个商品/股指期权合约历史 1 分钟 K 线（options_minutes_kline，GET /options/minutes-kline），支持单日或 30 天内区间、only_traded 及 fields 字段投影。"
+      "description": "分页查询单个期权合约历史 1 分钟 K 线（options_minutes_kline，GET /options/minutes-kline），覆盖全部 8 家交易所（含 SSE/SZSE），含 open_interest 字段，支持 only_traded 与 fields 字段投影。"
+    },
+    {
+      "skill": "options-realtime-daily-kline",
+      "route": "/options/realtime-daily-kline",
+      "doc_title": "期权实时日K线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/qr9wn6zq",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/qr9wn6zq.md",
+      "tier": "专业版",
+      "category": "期权数据",
+      "description": "批量查询期权合约当前北京时间自然日的实时日 K 快照（options_realtime_daily_kline，GET /options/realtime-daily-kline），支持 1～20 个合约，无分页，含 open_interest 字段。"
+    },
+    {
+      "skill": "options-realtime-minutes-kline",
+      "route": "/options/realtime-minutes-kline",
+      "doc_title": "期权实时分钟K线",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/qkolq0jk",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/qkolq0jk.md",
+      "tier": "专业版",
+      "category": "期权数据",
+      "description": "批量查询期权合约当前北京时间自然日的实时 1 分钟 K 线（options_realtime_minutes_kline，GET /options/realtime-minutes-kline），支持 1～20 个合约，无分页，含 open_interest 字段。"
     },
     {
       "skill": "parsed-industry-reports",

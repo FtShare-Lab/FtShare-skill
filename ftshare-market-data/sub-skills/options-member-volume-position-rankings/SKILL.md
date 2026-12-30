@@ -77,7 +77,7 @@ python <RUN_PY> options-member-volume-position-rankings --exchange GFEX
 
 - `series` 与 `exchange` 必须且只能提供一个。
 - 当前有数据的交易所：中金所（`CFFEX`）、郑商所（`CZCE`）、广期所（`GFEX`）；大商所（`DCE`）、上期所（`SHFE`）、能源中心（`INE`）返回 200 空结果且 `empty_reason=not_disclosed`；上交所（`SSE`）、深交所（`SZSE`）暂无数据返回 503。
-- `series` 为带市场后缀的标准排名系列，如 `510300.SH`、`SA2705.CZCE`、`IO2612.CFFEX`；品种榜与月份榜为不同层级，不做合并。
+- `series` 后缀大小写不敏感，兼容交易所全称及短后缀/别名 `.ZCE`/`.ZCE2`/`.GFE`/`.GFE2`/`.CFX`/`.SHF`（查询与响应统一归一为交易所全称，ETF 保持 `.SH`/`.SZ`）；品种榜与月份榜为不同层级，不做合并。
 - 指定日期早于 2026-12-15 返回 200 且 `empty_reason=out_of_coverage`；休市日返回 200 且 `empty_reason=non_trading_day`。
 - 指定日期无数据时 `items` 与 `summaries` 为空数组，并可能返回 `empty_reason`：`not_disclosed`、`non_trading_day` 或 `out_of_coverage`。
 - 命令行工具原样输出完整响应，不展平 `items` 或丢弃 `summaries`。

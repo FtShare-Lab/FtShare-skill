@@ -136,9 +136,9 @@ python run.py stock-ipos --all
 | **公募基金** | 18 | `fund-asset-allocation-single-fund-paginated`、`fund-basicinfo-single-fund`、`fund-cal-return-single-fund-specific-period`、`fund-classification-single-fund`、`fund-company-list-paginated`、`fund-fee-single-fund-paginated`、`fund-holder-structure-single-fund`、`fund-index-tracking-funds` 等 18 个 |
 | **指数专题** | 17 | `global-index-daily-kline`、`index-candlesticks`、`index-candlesticks-batch`、`index-description-all`、`index-description-paginated`、`index-minutes`、`index-minutes-batch`、`index-open-weights` 等 17 个 |
 | **期货数据** | 23 | `a50-history-minute-kline`、`a50-realtime-minute-kline`、`eastmoney-futures-position`、`eastmoney-futures-strange`、`futures-base-data`、`futures-daily-kline`、`futures-dominant-mapping`、`futures-kline` 等 23 个 |
-| **期权数据** | 11 | `options-daily-kline`、`options-exercise-daily`、`options-exercise-expiry`、`options-exercise-monthly`、`options-greeks`、`options-institution-position-ranking`、`options-institution-volume-ranking`、`options-market-daily` 等 11 个 |
+| **期权数据** | 13 | `options-daily-kline`、`options-exercise-daily`、`options-exercise-expiry`、`options-exercise-monthly`、`options-greeks`、`options-institution-position-ranking`、`options-institution-volume-ranking`、`options-market-daily` 等 13 个 |
 | **现货数据** | 2 | `bullion-price`、`sge-spot-description-all` |
-| **港股数据** | 4 | `hk-candlesticks`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
+| **港股数据** | 7 | `hk-candlesticks`、`hk-financials-balance-sheet`、`hk-financials-cash-flow`、`hk-financials-income-statement`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
 | **美股数据** | 8 | `congress-trades`、`eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list`、`us-lastprice-all`、`us-lastprice-batch`、`us-sec-balance-sheet`、`us-sec-cash-flow`、`us-sec-income-statement` |
 | **宏观经济** | 24 | `china-macro-reserves`、`chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly` 等 24 个 |
 | **大模型语料** | 9 | `market-announcements`、`parsed-industry-reports`、`parsed-stock-reports`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses` 等 9 个 |
