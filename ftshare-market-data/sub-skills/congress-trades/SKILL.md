@@ -1,20 +1,20 @@
 ---
 name: congress-trades
-description: 分页查询固定十人精选名单内的美国国会议员证券交易披露（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按精选议员、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。
+description: 分页查询当前已收录的全部美国国会议员证券交易披露明细（fzt_congress_trades，GET /fzt/data/congress/trades）。支持按议员姓名、美股代码、院别、持有人、交易类型、交易日及申报日筛选，支持 --all 自动翻页。
 ---
 
-# 美国国会议员交易精选
+# 美国国会议员交易披露明细
 
-接口：`GET /fzt/data/congress/trades`。在线文档：[《美国国会议员交易精选》](https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md)
+接口：`GET /fzt/data/congress/trades`。在线文档：[《美国国会议员交易披露明细》](https://ftai.chat/ftshare-gateway/doc/pages/39c4d812.md)
 
 ## 1. 接口描述
 
 | 项目 | 说明 |
 |------|------|
-| 接口名称 | 美国国会议员交易精选（fzt_congress_trades） |
+| 接口名称 | 美国国会议员交易披露明细（fzt_congress_trades） |
 | 外部接口 | `GET /fzt/data/congress/trades` |
 | 请求方式 | GET（query 参数） |
-| 适用场景 | 查询项目固定精选名单内（10 名）美国国会议员的证券交易披露，非全体议员完整名单。 |
+| 适用场景 | 按议员、证券代码、院别、持有人、交易类型、交易日或申报日查询当前已收录的全部美国国会议员证券交易披露明细（不限于固定名单）。 |
 | 套餐归属 | 免费版 |
 | 单次限量 | 分页；默认每页 50 条，最大 500 条 |
 
@@ -22,7 +22,7 @@ description: 分页查询固定十人精选名单内的美国国会议员证券�
 
 | 参数名 | 类型 | 是否必填 | 说明 |
 |--------|------|----------|------|
-| member_name | string | 否 | 精选议员姓名（仅匹配当前十人精选名单，支持规范名或历史别名，最多 128 字符） |
+| member_name | string | 否 | 议员姓名（覆盖当前已收录的全部非空姓名，支持历史写法归一化） |
 | stock_code | string | 否 | 美股代码，如 AAPL.US、BRK.B.US |
 | chamber | string | 否 | 院别：house（众议院）或 senator（参议院） |
 | owner_type | string | 否 | 持有人类型，如 Self、Spouse |
@@ -43,17 +43,17 @@ description: 分页查询固定十人精选名单内的美国国会议员证券�
 ## 4. 调用方式
 
 ```bash
-python <RUN_PY> congress-trades --member-name "Pete Sessions" --filing-start-date 20261001 --filing-end-date 20261031 --page-size 3
+python <RUN_PY> congress-trades --member-name "Nancy Pelosi" --start-date 20260101 --end-date 20261231 --page-size 3
 
 # 自动翻页合并全部 records
-python <RUN_PY> congress-trades --member-name "Pete Sessions" --filing-start-date 20261001 --filing-end-date 20261031 --page-size 3 --all
+python <RUN_PY> congress-trades --stock-code AAPL.US --page-size 50 --all
 ```
 
 > `<RUN_PY>` 为主 `SKILL.md` 同级的 `run.py` 绝对路径。
 
 ## 5. 注意事项
 
-- 本接口仅返回固定精选名单（10 名议员）内的披露记录；精选名单外议员不会返回。完整名单、选取依据与历史别名规则见上方在线文档。
+- 本接口查询范围已扩展为当前已收录的全部非空议员姓名（不代表美国国会议员全体成员）；如需保持原十人精选范围，请显式传入对应的 `--member-name`。
 - 至少传一个业务筛选条件，仅传分页参数时返回 HTTP 400（code=40001）。
 - 每个日期区间最多 366 个自然日；单日与区间互斥。
 - `--all` 始终从第 1 页开始按 `data.pages` 翻页并合并全部 `records`。
