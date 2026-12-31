@@ -278,7 +278,7 @@ route	doc_title	doc_url	tier	category
 /api/v4/market/data/stock-realtime-day-kline	股票实时日K线	https://ftai.chat/ftshare-gateway/doc/p/pe9d82db	专业版	股票数据
 /api/v4/market/data/stock-realtime-minute-kline	股票实时分钟K线	https://ftai.chat/ftshare-gateway/doc/p/k4qem4nh	专业版	股票数据
 /api/v4/market/data/usdark/stock-intraday	暗盘分时	https://ftai.chat/ftshare-gateway/doc/p/e8oqv9ko	专业版	暗盘数据
-/fzt/data/congress/trades	美国国会议员交易精选	https://ftai.chat/ftshare-gateway/doc/p/39c4d812	免费版	美股数据
+/fzt/data/congress/trades	美国国会议员交易披露明细	https://ftai.chat/ftshare-gateway/doc/p/39c4d812	免费版	美股数据
 /fzt/data/hk-financials/balance-sheet	港股资产负债表	https://ftai.chat/ftshare-gateway/doc/p/8xs7ph8v	免费版	港股数据
 /fzt/data/hk-financials/cash-flow	港股现金流量表	https://ftai.chat/ftshare-gateway/doc/p/o9khtxck	免费版	港股数据
 /fzt/data/hk-financials/income-statement	港股利润表	https://ftai.chat/ftshare-gateway/doc/p/kwfoh9u7	免费版	港股数据
