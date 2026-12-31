@@ -61,6 +61,16 @@
       "description": "查询龙虎榜总览，按交易日返回上榜标的的代码、名称、涨跌幅、收盘价、成交额和上榜原因。可用参数：--date、--page、--page_size。接口：GET /api/v1/market/data/abnormal-trading-overview。"
     },
     {
+      "skill": "alpha-factors",
+      "route": "/api/v2/market/data/alpha-factors",
+      "doc_title": "Alpha101与Alpha191因子数据",
+      "doc_url": "https://ftai.chat/ftshare-gateway/doc/p/lgu8kvcm",
+      "doc_md": "https://ftai.chat/ftshare-gateway/doc/pages/lgu8kvcm.md",
+      "tier": "基础版",
+      "category": "股票数据",
+      "description": "查询 Alpha101 或 Alpha191 因子数据（market_v2_alpha_factors，GET /api/v2/market/data/alpha-factors），支持按交易日全市场/多股或按单股同年区间查询，支持推荐版/模拟版、因子子集、分页、全量、JSON 与 CSV 输出。"
+    },
+    {
       "skill": "ashare-code-change",
       "route": "/api/v1/market/data/stk-code-change",
       "doc_title": "A股代码变更",
