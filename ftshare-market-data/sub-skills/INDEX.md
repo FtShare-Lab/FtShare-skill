@@ -1,11 +1,11 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 307 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 308 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
-## 股票数据（150）
+## 股票数据（151）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | `abnormal-trading-details` | 龙虎榜明细 | `/api/v1/market/data/abnormal-trading-details` | 查询龙虎榜明细，按交易日返回上榜标的的涨跌幅、收盘价、成交额、上榜原因，以及买入额/卖出额前 5 名营业部明细。可用参数：--date、-… | 免费版 | [龙虎榜明细](https://ftai.chat/ftshare-gateway/doc/pages/yxmc9f7y.md) |
 | `abnormal-trading-details-full` | 龙虎榜个股全量明细 | `/api/v1/market/data/abnormal-trading-details-full` | 查询指定交易日的龙虎榜个股全量明细（abnormal_trading_details_full，GET /api/v1/market/da… | 免费版 | [龙虎榜个股全量明细](https://ftai.chat/ftshare-gateway/doc/pages/p2yvau7v.md) |
 | `abnormal-trading-overview` | 龙虎榜总览 | `/api/v1/market/data/abnormal-trading-overview` | 查询龙虎榜总览，按交易日返回上榜标的的代码、名称、涨跌幅、收盘价、成交额和上榜原因。可用参数：--date、--page、--page_s… | 免费版 | [龙虎榜总览](https://ftai.chat/ftshare-gateway/doc/pages/9swt9vv8.md) |
+| `alpha-factors` | Alpha101与Alpha191因子数据 | `/api/v2/market/data/alpha-factors` | 查询 Alpha101 或 Alpha191 因子数据（market_v2_alpha_factors，GET /api/v2/marke… | 基础版 | [Alpha101与Alpha191因子数据](https://ftai.chat/ftshare-gateway/doc/pages/lgu8kvcm.md) |
 | `ashare-code-change` | A股代码变更 | `/api/v1/market/data/stk-code-change` | 查询 A 股代码变更历史。Use when user asks about 股票代码变更、改名换码、代码迁移或北交所升板代码历史。 | 免费版 | [A股代码变更](https://ftai.chat/ftshare-gateway/doc/pages/yuzopjw5.md) |
 | `ashare-code-change-timeline` | A股代码变更时间线 | `/api/v1/market/data/stk_code_change_timeline` | 查询 A 股代码变更时间线（全量）。Use when user asks about A 股代码变更时间线、换码事件全量列表、代码迁移对照… | 免费版 | [A股代码变更时间线](https://ftai.chat/ftshare-gateway/doc/pages/0a0mfc8k.md) |
 | `ashare-interactions` | e互动 | `/api/v2/market/data/ashare-interactions` | 按提问日期范围查询 A 股上市公司互动问答，返回公司、行业、问题、答复及其时间等业务信息。接口：GET /api/v2/market/da… | 基础版 | [e互动](https://ftai.chat/ftshare-gateway/doc/pages/wzxfo6gw.md) |

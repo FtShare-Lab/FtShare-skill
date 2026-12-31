@@ -180,6 +180,7 @@ route	doc_title	doc_url	tier	category
 /api/v1/market/data/yzxdr-detail	一致行动人明细	https://ftai.chat/ftshare-gateway/doc/p/zpyi79up	免费版	股票数据
 /api/v1/market/security/search	标的搜索			股票数据
 /api/v2/market/data/a50-history-minute-kline	A50历史分钟K线	https://ftai.chat/ftshare-gateway/doc/p/luyvae4i	基础版	期货数据
+/api/v2/market/data/alpha-factors	Alpha101与Alpha191因子数据	https://ftai.chat/ftshare-gateway/doc/p/lgu8kvcm	基础版	股票数据
 /api/v2/market/data/announcements/etf-announcements	ETF公告列表	https://ftai.chat/ftshare-gateway/doc/p/azfxn177	基础版	ETF专题
 /api/v2/market/data/announcements/market-announcements	全市场公告列表	https://ftai.chat/ftshare-gateway/doc/p/3eyc3hn0	免费版	大模型语料
 /api/v2/market/data/announcements/periodic-reports	定期报告列表	https://ftai.chat/ftshare-gateway/doc/p/6ktm9ygz	免费版	大模型语料

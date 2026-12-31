@@ -129,7 +129,7 @@ python run.py stock-ipos --all
 <!-- BEGIN: skills-table -->
 | 域 | 子技能数 | 代表子 skill |
 |---|---|---|
-| **股票数据** | 150 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-details-full`、`abnormal-trading-overview`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions`、`ashare-news-sentiment-factors` 等 150 个 |
+| **股票数据** | 151 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-details-full`、`abnormal-trading-overview`、`alpha-factors`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions` 等 151 个 |
 | **ETF专题** | 17 | `etf-adjust-factor`、`etf-announcements`、`etf-candlesticks`、`etf-candlesticks-batch`、`etf-component-details`、`etf-components-all`、`etf-description-all`、`etf-minutes` 等 17 个 |
 | **LOF专题** | 6 | `lof-candlesticks`、`lof-candlesticks-batch`、`lof-minutes`、`lof-minutes-batch`、`lof-realtime-day-kline`、`lof-realtime-minute-kline` |
 | **债券专题** | 9 | `cb-lists`、`convertible-bond-candlesticks`、`convertible-bond-candlesticks-batch`、`convertible-bond-minutes`、`convertible-bond-realtime-day-kline`、`convertible-bond-realtime-minute-kline`、`convertible-bond-szse-directed-trades`、`convertible-bond-szse-matching-trades` 等 9 个 |
